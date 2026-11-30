@@ -1,22 +1,45 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-11-30 11:09:49 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 49 | **Open issues:** 9
+**Generated:** 2026-11-30 11:13:29 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 47 | **Open issues:** 9
 
 ---
 
 
-## [relnotes](https://github.com/mojzis/relnotes)
+## [typer-agentic](https://github.com/mojzis/typer-agentic)
 
 Python | ★0 | 0 issues
 
 
-**Last commit:** `8449b88b` Bump gerenuk to 0.5.10 (#1) (Mojzis, 2026-11-30 11:06:59+00:00)
+**Last commit:** `603ab841` Bump gerenuk to 0.5.10 (#15) (Mojzis, 2026-11-30 11:07:21+00:00)
 
 
 > ⚠️ **Untagged release:** main has 1 commit without a tag.
 
 
 **CI:** UNKNOWN
+
+
+**Open PRs (1):** [#16](https://github.com/mojzis/typer-agentic/pull/16)
+
+
+
+
+---
+
+
+## [braindump](https://github.com/mojzis/braindump)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/braindump/)
+
+
+**Last commit:** `bb317c97` Bump gerenuk to 0.5.10 (#117) (Mojzis, 2026-11-30 11:10:34+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (10):** [#116](https://github.com/mojzis/braindump/pull/116), [#115](https://github.com/mojzis/braindump/pull/115), [#114](https://github.com/mojzis/braindump/pull/114), [#113](https://github.com/mojzis/braindump/pull/113), [#112](https://github.com/mojzis/braindump/pull/112), [#111](https://github.com/mojzis/braindump/pull/111), [#110](https://github.com/mojzis/braindump/pull/110), [#109](https://github.com/mojzis/braindump/pull/109), [#108](https://github.com/mojzis/braindump/pull/108), [#107](https://github.com/mojzis/braindump/pull/107)
 
 
 
@@ -34,6 +57,149 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
 
 
 **CI:** UNKNOWN
+
+
+
+
+---
+
+
+## [imgen](https://github.com/mojzis/imgen)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `b0f5f599` Bump gerenuk to 0.5.10 (#18) (Mojzis, 2026-11-30 11:05:57+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#19](https://github.com/mojzis/imgen/pull/19)
+
+
+
+
+---
+
+
+## [deedum](https://github.com/mojzis/deedum)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `46bf5aa5` Bump gerenuk to 0.5.10 (#4) (Mojzis, 2026-11-30 11:08:41+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [clauding](https://github.com/mojzis/clauding)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/clauding/)
+
+
+**Last commit:** `8a6702da` Bump gerenuk to 0.5.10 (#5) (Mojzis, 2026-11-30 11:08:31+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [catpin](https://github.com/mojzis/catpin)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `12718252` Bump gerenuk to 0.5.10 (#5) (Mojzis, 2026-11-30 11:08:14+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [aesop](https://github.com/mojzis/aesop)
+
+CSS | ★0 | 0 issues | [Pages](https://mojzis.github.io/aesop/)
+
+
+**Last commit:** `a5df4cea` Bump gerenuk to 0.5.10 (#13) (Mojzis, 2026-11-30 11:07:58+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [trains-de](https://github.com/mojzis/trains-de)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/trains-de/)
+
+
+**Last commit:** `e1d45186` Bump gerenuk to 0.5.10 (#7) (Mojzis, 2026-11-30 11:07:15+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
+
+
+---
+
+
+## [saints-calendar](https://github.com/mojzis/saints-calendar)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/saints-calendar/)
+
+
+**Last commit:** `b05d0edf` Bump gerenuk to 0.5.10 (#14) (Mojzis, 2026-11-30 11:07:04+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [relnotes](https://github.com/mojzis/relnotes)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `8449b88b` Bump gerenuk to 0.5.10 (#1) (Mojzis, 2026-11-30 11:06:59+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
 
 
 
@@ -214,28 +380,6 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/happytube/)
 ---
 
 
-## [imgen](https://github.com/mojzis/imgen)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `b0f5f599` Bump gerenuk to 0.5.10 (#18) (Mojzis, 2026-11-30 11:05:57+00:00)
-
-
-> ⚠️ **Untagged release:** main has 1 commit without a tag.
-
-
-**CI:** UNKNOWN
-
-
-**Open PRs (1):** [#17](https://github.com/mojzis/imgen/pull/17)
-
-
-
-
----
-
-
 ## [comicforge](https://github.com/mojzis/comicforge)
 
 Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/comicforge/)
@@ -251,136 +395,6 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/comicforge/)
 
 
 **Open PRs (1):** [#23](https://github.com/mojzis/comicforge/pull/23)
-
-
-
-
----
-
-
-## [typer-agentic](https://github.com/mojzis/typer-agentic)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `603ab841` Bump gerenuk to 0.5.10 (#15) (Mojzis, 2026-11-30 11:07:21+00:00)
-
-
-> ⚠️ **Untagged release:** main has 1 commit without a tag.
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#14](https://github.com/mojzis/typer-agentic/pull/14)
-
-
-
-
----
-
-
-## [trains-de](https://github.com/mojzis/trains-de)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/trains-de/)
-
-
-**Last commit:** `e1d45186` Bump gerenuk to 0.5.10 (#7) (Mojzis, 2026-11-30 11:07:15+00:00)
-
-
-
-**CI:** UNKNOWN
-
-
-
-
----
-
-
-## [saints-calendar](https://github.com/mojzis/saints-calendar)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/saints-calendar/)
-
-
-**Last commit:** `b05d0edf` Bump gerenuk to 0.5.10 (#14) (Mojzis, 2026-11-30 11:07:04+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [deedum](https://github.com/mojzis/deedum)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `96364897` Keep installed packages when forgetting app modules (#3) (Mojzis, 2026-11-22 23:53:37+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#4](https://github.com/mojzis/deedum/pull/4)
-
-
-
-
----
-
-
-## [clauding](https://github.com/mojzis/clauding)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/clauding/)
-
-
-**Last commit:** `ed432a66` Session handoff: trigger on hand-back, keep it short and clean (#4) (Mojzis, 2026-11-22 19:53:35+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#5](https://github.com/mojzis/clauding/pull/5)
-
-
-
-
----
-
-
-## [catpin](https://github.com/mojzis/catpin)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `12718252` Bump gerenuk to 0.5.10 (#5) (Mojzis, 2026-11-30 11:08:14+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [aesop](https://github.com/mojzis/aesop)
-
-CSS | ★0 | 0 issues | [Pages](https://mojzis.github.io/aesop/)
-
-
-**Last commit:** `a5df4cea` Bump gerenuk to 0.5.10 (#13) (Mojzis, 2026-11-30 11:07:58+00:00)
-
-
-
-**CI:** UNKNOWN
 
 
 
@@ -653,26 +667,6 @@ JavaScript | ★0 | 0 issues
 
 
 **Orphan branches (1):** `wip/exe-vm-2026-11-15`
-
-
----
-
-
-## [braindump](https://github.com/mojzis/braindump)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/braindump/)
-
-
-**Last commit:** `c5cbcafe` Bump biston to 0.7.7, gerenuk to 0.5.7, madoqua to 0.2.12, ty-find to 0.5.5, zorilla to 0.2.6 (#106) (Mojzis, 2026-11-17 21:48:13+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (10):** [#116](https://github.com/mojzis/braindump/pull/116), [#115](https://github.com/mojzis/braindump/pull/115), [#114](https://github.com/mojzis/braindump/pull/114), [#113](https://github.com/mojzis/braindump/pull/113), [#112](https://github.com/mojzis/braindump/pull/112), [#111](https://github.com/mojzis/braindump/pull/111), [#110](https://github.com/mojzis/braindump/pull/110), [#109](https://github.com/mojzis/braindump/pull/109), [#108](https://github.com/mojzis/braindump/pull/108), [#107](https://github.com/mojzis/braindump/pull/107)
-
-
 
 
 ---
