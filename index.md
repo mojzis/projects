@@ -1,25 +1,52 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-11-30 11:13:29 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 47 | **Open issues:** 9
+**Generated:** 2026-11-30 17:44:27 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 47 | **Open issues:** 9
 
 ---
 
 
-## [typer-agentic](https://github.com/mojzis/typer-agentic)
+## [zorilla](https://github.com/mojzis/zorilla)
 
-Python | ★0 | 0 issues
+Rust | ★0 | 2 issues | [Pages](https://mojzis.github.io/zorilla/)
 
 
-**Last commit:** `603ab841` Bump gerenuk to 0.5.10 (#15) (Mojzis, 2026-11-30 11:07:21+00:00)
+**Last commit:** `23df6eaf` Release v0.2.7 (mojzis, 2026-11-26 09:52:19+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (3):** [#53](https://github.com/mojzis/zorilla/pull/53), [#52](https://github.com/mojzis/zorilla/pull/52), [#48](https://github.com/mojzis/zorilla/pull/48)
+
+
+
+**Open issues (2):**
+
+- [#26](https://github.com/mojzis/zorilla/issues/26) Investigate suppression clutter and document stable multiline placement (78d)
+- [#23](https://github.com/mojzis/zorilla/issues/23) ZR004: make assertion-count policy practical for cohesive contract tests (78d)
+
+
+
+
+---
+
+
+## [pycoati](https://github.com/mojzis/pycoati)
+
+Rust | ★1 | 0 issues | [Pages](https://mojzis.github.io/pycoati/)
+
+
+**Last commit:** `46ef553a` Guide: unattended runs behind a merge request, and --format summary (#44) (Mojzis, 2026-11-30 16:21:53+00:00)
 
 
 > ⚠️ **Untagged release:** main has 1 commit without a tag.
 
 
-**CI:** UNKNOWN
+**CI:** PASS
 
 
-**Open PRs (1):** [#16](https://github.com/mojzis/typer-agentic/pull/16)
+**Open PRs (1):** [#42](https://github.com/mojzis/pycoati/pull/42)
 
 
 
@@ -39,7 +66,60 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/braindump/)
 **CI:** PASS
 
 
-**Open PRs (10):** [#116](https://github.com/mojzis/braindump/pull/116), [#115](https://github.com/mojzis/braindump/pull/115), [#114](https://github.com/mojzis/braindump/pull/114), [#113](https://github.com/mojzis/braindump/pull/113), [#112](https://github.com/mojzis/braindump/pull/112), [#111](https://github.com/mojzis/braindump/pull/111), [#110](https://github.com/mojzis/braindump/pull/110), [#109](https://github.com/mojzis/braindump/pull/109), [#108](https://github.com/mojzis/braindump/pull/108), [#107](https://github.com/mojzis/braindump/pull/107)
+**Open PRs (10):** [#120](https://github.com/mojzis/braindump/pull/120), [#119](https://github.com/mojzis/braindump/pull/119), [#118](https://github.com/mojzis/braindump/pull/118), [#115](https://github.com/mojzis/braindump/pull/115), [#114](https://github.com/mojzis/braindump/pull/114), [#113](https://github.com/mojzis/braindump/pull/113), [#111](https://github.com/mojzis/braindump/pull/111), [#110](https://github.com/mojzis/braindump/pull/110), [#109](https://github.com/mojzis/braindump/pull/109), [#107](https://github.com/mojzis/braindump/pull/107)
+
+
+
+
+---
+
+
+## [ty-find](https://github.com/mojzis/ty-find)
+
+Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
+
+
+**Last commit:** `2c6947ab` Release v0.5.6 (mojzis, 2026-11-26 09:52:29+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#161](https://github.com/mojzis/ty-find/pull/161), [#143](https://github.com/mojzis/ty-find/pull/143)
+
+
+
+**Open issues (3):**
+
+- [#158](https://github.com/mojzis/ty-find/issues/158) RUSTSEC-2026-0543: chrono is unmaintained (12d)
+- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (165d)
+- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (165d)
+
+
+
+
+**Orphan branches (3):** `bumpver`, `claude/inspiring-planck-oq7q47`, `claude/inspiring-thompson-b63rfp`
+
+
+---
+
+
+## [rust-template](https://github.com/mojzis/rust-template)
+
+Rust | ★0 | 0 issues
+
+
+**Last commit:** `47e705eb` Release notes with relnotes (#1) (Mojzis, 2026-11-21 21:21:01+00:00)
+
+
+> ⚠️ **Untagged release:** main has 2 commits without a tag.
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#3](https://github.com/mojzis/rust-template/pull/3)
 
 
 
@@ -57,6 +137,28 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
 
 
 **CI:** UNKNOWN
+
+
+
+
+---
+
+
+## [typer-agentic](https://github.com/mojzis/typer-agentic)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `603ab841` Bump gerenuk to 0.5.10 (#15) (Mojzis, 2026-11-30 11:07:21+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#16](https://github.com/mojzis/typer-agentic/pull/16)
 
 
 
@@ -163,7 +265,7 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/trains-de/)
 
 
 
-**CI:** UNKNOWN
+**CI:** PASS
 
 
 
@@ -262,7 +364,7 @@ Python | ★0 | 0 issues
 
 
 
-**CI:** PASS
+**CI:** UNKNOWN
 
 
 
@@ -468,26 +570,6 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/sketchpy/)
 ---
 
 
-## [pycoati](https://github.com/mojzis/pycoati)
-
-Rust | ★1 | 0 issues | [Pages](https://mojzis.github.io/pycoati/)
-
-
-**Last commit:** `5d492d68` Release v0.2.17 (mojzis, 2026-11-26 09:52:57+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#42](https://github.com/mojzis/pycoati/pull/42)
-
-
-
-
----
-
-
 ## [biston](https://github.com/mojzis/biston)
 
 Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
@@ -506,7 +588,7 @@ Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
 
 **Open issues (1):**
 
-- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (151d)
+- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (152d)
 
 
 
@@ -574,64 +656,6 @@ JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/bounceflow/)
 ---
 
 
-## [zorilla](https://github.com/mojzis/zorilla)
-
-Rust | ★0 | 2 issues | [Pages](https://mojzis.github.io/zorilla/)
-
-
-**Last commit:** `23df6eaf` Release v0.2.7 (mojzis, 2026-11-26 09:52:19+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (3):** [#52](https://github.com/mojzis/zorilla/pull/52), [#50](https://github.com/mojzis/zorilla/pull/50), [#48](https://github.com/mojzis/zorilla/pull/48)
-
-
-
-**Open issues (2):**
-
-- [#26](https://github.com/mojzis/zorilla/issues/26) Investigate suppression clutter and document stable multiline placement (78d)
-- [#23](https://github.com/mojzis/zorilla/issues/23) ZR004: make assertion-count policy practical for cohesive contract tests (78d)
-
-
-
-
----
-
-
-## [ty-find](https://github.com/mojzis/ty-find)
-
-Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
-
-
-**Last commit:** `2c6947ab` Release v0.5.6 (mojzis, 2026-11-26 09:52:29+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#160](https://github.com/mojzis/ty-find/pull/160), [#143](https://github.com/mojzis/ty-find/pull/143)
-
-
-
-**Open issues (3):**
-
-- [#158](https://github.com/mojzis/ty-find/issues/158) RUSTSEC-2026-0543: chrono is unmaintained (12d)
-- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (165d)
-- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (165d)
-
-
-
-
-**Orphan branches (3):** `bumpver`, `claude/inspiring-planck-oq7q47`, `claude/inspiring-thompson-b63rfp`
-
-
----
-
-
 ## [bookmaker-review](https://github.com/mojzis/bookmaker-review)
 
 HTML | ★0 | 0 issues | [Pages](https://mojzis.github.io/bookmaker-review/)
@@ -667,28 +691,6 @@ JavaScript | ★0 | 0 issues
 
 
 **Orphan branches (1):** `wip/exe-vm-2026-11-15`
-
-
----
-
-
-## [rust-template](https://github.com/mojzis/rust-template)
-
-Rust | ★0 | 0 issues
-
-
-**Last commit:** `47e705eb` Release notes with relnotes (#1) (Mojzis, 2026-11-21 21:21:01+00:00)
-
-
-> ⚠️ **Untagged release:** main has 2 commits without a tag.
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#2](https://github.com/mojzis/rust-template/pull/2)
-
-
 
 
 ---
