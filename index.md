@@ -1,6 +1,129 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-11-30 17:44:27 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 47 | **Open issues:** 9
+**Generated:** 2026-12-02 00:41:28 UTC | **Period:** Last 90 days | **Repos:** 39 | **Open PRs:** 48 | **Open issues:** 10
+
+---
+
+
+## [inkling-ikv](https://github.com/mojzis/inkling-ikv)
+
+Rust | ★0 | 0 issues
+
+
+**Last commit:** `47562866` feat(models): auto-download Inkling-2-Mini GGUF & DSpark MTP into ~/.inkling/models/, add download cmd (v0.2.1) (Eris, 2026-12-01 18:49:21+00:00)
+
+
+
+
+
+
+**Orphan branches (2):** `fix-stream-tool-calls`, `fix-tool-call-args`
+
+
+---
+
+
+## [dermestes](https://github.com/mojzis/dermestes)
+
+Rust | ★2 | 0 issues | [Pages](https://mojzis.github.io/dermestes/)
+
+
+**Last commit:** `8b04eb6b` Read Kotlin: a second extractor behind the same index (#20) (Mojzis, 2026-12-01 19:21:15+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#19](https://github.com/mojzis/dermestes/pull/19)
+
+
+
+
+**Orphan branches (1):** `claude/nifty-fermat-pg64gg`
+
+
+---
+
+
+## [newsparser](https://github.com/mojzis/newsparser)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
+
+
+**Last commit:** `a05e9acf` Evaluator: move to Claude Haiku 5.5 / Sonnet 5.5, record actual model (mojzis, 2026-11-21 21:40:29+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+**Orphan branches (1):** `wip/2026-09-19`
+
+
+---
+
+
+## [talkshape](https://github.com/mojzis/talkshape)
+
+JavaScript | ★0 | 0 issues
+
+
+**Last commit:** `2b4badf6` Bump the minor-and-patch group in /server with 2 updates (#22) (dependabot[bot], 2026-11-17 08:18:14+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#24](https://github.com/mojzis/talkshape/pull/24)
+
+
+
+
+**Orphan branches (1):** `wip/exe-vm-2026-11-15`
+
+
+---
+
+
+## [pycoati](https://github.com/mojzis/pycoati)
+
+Rust | ★1 | 0 issues | [Pages](https://mojzis.github.io/pycoati/)
+
+
+**Last commit:** `a97b164a` Release v0.2.18 (mojzis, 2026-11-30 18:20:06+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#42](https://github.com/mojzis/pycoati/pull/42)
+
+
+
+
+---
+
+
+## [projects](https://github.com/mojzis/projects)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
+
+
+**Last commit:** `746050a1` Bump gerenuk to 0.5.10 (#38) (Mojzis, 2026-11-30 11:06:54+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
+
 
 ---
 
@@ -23,30 +146,8 @@ Rust | ★0 | 2 issues | [Pages](https://mojzis.github.io/zorilla/)
 
 **Open issues (2):**
 
-- [#26](https://github.com/mojzis/zorilla/issues/26) Investigate suppression clutter and document stable multiline placement (78d)
-- [#23](https://github.com/mojzis/zorilla/issues/23) ZR004: make assertion-count policy practical for cohesive contract tests (78d)
-
-
-
-
----
-
-
-## [pycoati](https://github.com/mojzis/pycoati)
-
-Rust | ★1 | 0 issues | [Pages](https://mojzis.github.io/pycoati/)
-
-
-**Last commit:** `46ef553a` Guide: unattended runs behind a merge request, and --format summary (#44) (Mojzis, 2026-11-30 16:21:53+00:00)
-
-
-> ⚠️ **Untagged release:** main has 1 commit without a tag.
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#42](https://github.com/mojzis/pycoati/pull/42)
+- [#26](https://github.com/mojzis/zorilla/issues/26) Investigate suppression clutter and document stable multiline placement (79d)
+- [#23](https://github.com/mojzis/zorilla/issues/23) ZR004: make assertion-count policy practical for cohesive contract tests (79d)
 
 
 
@@ -92,9 +193,9 @@ Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
 
 **Open issues (3):**
 
-- [#158](https://github.com/mojzis/ty-find/issues/158) RUSTSEC-2026-0543: chrono is unmaintained (12d)
-- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (165d)
-- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (165d)
+- [#158](https://github.com/mojzis/ty-find/issues/158) RUSTSEC-2026-0543: chrono is unmaintained (13d)
+- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (166d)
+- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (166d)
 
 
 
@@ -120,23 +221,6 @@ Rust | ★0 | 0 issues
 
 
 **Open PRs (1):** [#3](https://github.com/mojzis/rust-template/pull/3)
-
-
-
-
----
-
-
-## [projects](https://github.com/mojzis/projects)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
-
-
-**Last commit:** `746050a1` Bump gerenuk to 0.5.10 (#38) (Mojzis, 2026-11-30 11:06:54+00:00)
-
-
-
-**CI:** UNKNOWN
 
 
 
@@ -347,7 +431,7 @@ Python | ★0 | 1 issues | [Pages](https://mojzis.github.io/orch/)
 
 **Open issues (1):**
 
-- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (11d)
+- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (12d)
 
 
 
@@ -448,7 +532,7 @@ Python | ★3 | 1 issues | [Pages](https://mojzis.github.io/introspect/)
 
 **Open issues (1):**
 
-- [#119](https://github.com/mojzis/introspect/issues/119) materialize fails on recent Claude Code logs: wide nested fields make read_json_auto collapse to MAP (or OOM) (3d)
+- [#119](https://github.com/mojzis/introspect/issues/119) materialize fails on recent Claude Code logs: wide nested fields make read_json_auto collapse to MAP (or OOM) (4d)
 
 
 
@@ -524,29 +608,6 @@ Rust | ★0 | 0 issues | [Pages](https://mojzis.github.io/gerenuk/)
 ---
 
 
-## [dermestes](https://github.com/mojzis/dermestes)
-
-Rust | ★2 | 0 issues | [Pages](https://mojzis.github.io/dermestes/)
-
-
-**Last commit:** `43d2e4ea` Release v0.1.6 (mojzis, 2026-11-26 09:52:38+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#19](https://github.com/mojzis/dermestes/pull/19)
-
-
-
-
-**Orphan branches (2):** `claude/focused-brahmagupta-splruc`, `claude/nifty-fermat-pg64gg`
-
-
----
-
-
 ## [sketchpy](https://github.com/mojzis/sketchpy)
 
 Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/sketchpy/)
@@ -572,7 +633,7 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/sketchpy/)
 
 ## [biston](https://github.com/mojzis/biston)
 
-Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
+Rust | ★0 | 2 issues | [Pages](https://mojzis.github.io/biston/)
 
 
 **Last commit:** `07f95308` Release v0.7.8 (mojzis, 2026-11-26 09:53:07+00:00)
@@ -582,35 +643,16 @@ Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
 **CI:** PASS
 
 
-**Open PRs (1):** [#57](https://github.com/mojzis/biston/pull/57)
+**Open PRs (2):** [#59](https://github.com/mojzis/biston/pull/59), [#57](https://github.com/mojzis/biston/pull/57)
 
 
 
-**Open issues (1):**
+**Open issues (2):**
 
-- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (152d)
-
-
-
-
----
+- [#58](https://github.com/mojzis/biston/issues/58) Suppress functions by name in config, e.g. every __init__ (1d)
+- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (153d)
 
 
-## [newsparser](https://github.com/mojzis/newsparser)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
-
-
-**Last commit:** `a05e9acf` Evaluator: move to Claude Haiku 5.5 / Sonnet 5.5, record actual model (mojzis, 2026-11-21 21:40:29+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
-**Orphan branches (1):** `wip/2026-09-19`
 
 
 ---
@@ -668,29 +710,6 @@ HTML | ★0 | 0 issues | [Pages](https://mojzis.github.io/bookmaker-review/)
 **CI:** PASS
 
 
-
-
----
-
-
-## [talkshape](https://github.com/mojzis/talkshape)
-
-JavaScript | ★0 | 0 issues
-
-
-**Last commit:** `2b4badf6` Bump the minor-and-patch group in /server with 2 updates (#22) (dependabot[bot], 2026-11-17 08:18:14+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#23](https://github.com/mojzis/talkshape/pull/23)
-
-
-
-
-**Orphan branches (1):** `wip/exe-vm-2026-11-15`
 
 
 ---
@@ -760,7 +779,7 @@ JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/logogame/)
 
 
 
-**CI:** PASS
+**CI: FAIL** (npm_and_yarn in /. - Update #1741363452)
 
 
 
@@ -786,7 +805,7 @@ Rust | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#7](https://github.com/mojzis/tyreach/issues/7) RUSTSEC-2026-0190: Unsoundness in `Error::downcast_mut()` (153d)
+- [#7](https://github.com/mojzis/tyreach/issues/7) RUSTSEC-2026-0190: Unsoundness in `Error::downcast_mut()` (154d)
 
 
 
