@@ -1,6 +1,75 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-12-02 00:41:28 UTC | **Period:** Last 90 days | **Repos:** 39 | **Open PRs:** 48 | **Open issues:** 10
+**Generated:** 2026-12-03 05:53:46 UTC | **Period:** Last 90 days | **Repos:** 39 | **Open PRs:** 48 | **Open issues:** 16
+
+---
+
+
+## [newsparser](https://github.com/mojzis/newsparser)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
+
+
+**Last commit:** `a05e9acf` Evaluator: move to Claude Haiku 5.5 / Sonnet 5.5, record actual model (mojzis, 2026-11-21 21:40:29+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+**Orphan branches (1):** `wip/2026-09-19`
+
+
+---
+
+
+## [ty-find](https://github.com/mojzis/ty-find)
+
+Rust | ★4 | 4 issues | [Pages](https://mojzis.github.io/ty-find/)
+
+
+**Last commit:** `2c6947ab` Release v0.5.6 (mojzis, 2026-11-26 09:52:29+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#161](https://github.com/mojzis/ty-find/pull/161), [#143](https://github.com/mojzis/ty-find/pull/143)
+
+
+
+**Open issues (4):**
+
+- [#162](https://github.com/mojzis/ty-find/issues/162) Crate pin-project-lite 0.2.16 is yanked (0d)
+- [#158](https://github.com/mojzis/ty-find/issues/158) RUSTSEC-2026-0543: chrono is unmaintained (14d)
+- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (167d)
+- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (167d)
+
+
+
+
+**Orphan branches (4):** `bumpver`, `claude/friendly-rubin-htavh9`, `claude/inspiring-planck-oq7q47`, `claude/inspiring-thompson-b63rfp`
+
+
+---
+
+
+## [projects](https://github.com/mojzis/projects)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
+
+
+**Last commit:** `746050a1` Bump gerenuk to 0.5.10 (#38) (Mojzis, 2026-11-30 11:06:54+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
+
 
 ---
 
@@ -48,26 +117,6 @@ Rust | ★2 | 0 issues | [Pages](https://mojzis.github.io/dermestes/)
 ---
 
 
-## [newsparser](https://github.com/mojzis/newsparser)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
-
-
-**Last commit:** `a05e9acf` Evaluator: move to Claude Haiku 5.5 / Sonnet 5.5, record actual model (mojzis, 2026-11-21 21:40:29+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
-**Orphan branches (1):** `wip/2026-09-19`
-
-
----
-
-
 ## [talkshape](https://github.com/mojzis/talkshape)
 
 JavaScript | ★0 | 0 issues
@@ -93,7 +142,7 @@ JavaScript | ★0 | 0 issues
 
 ## [pycoati](https://github.com/mojzis/pycoati)
 
-Rust | ★1 | 0 issues | [Pages](https://mojzis.github.io/pycoati/)
+Rust | ★1 | 1 issues | [Pages](https://mojzis.github.io/pycoati/)
 
 
 **Last commit:** `a97b164a` Release v0.2.18 (mojzis, 2026-11-30 18:20:06+00:00)
@@ -107,20 +156,9 @@ Rust | ★1 | 0 issues | [Pages](https://mojzis.github.io/pycoati/)
 
 
 
+**Open issues (1):**
 
----
-
-
-## [projects](https://github.com/mojzis/projects)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
-
-
-**Last commit:** `746050a1` Bump gerenuk to 0.5.10 (#38) (Mojzis, 2026-11-30 11:06:54+00:00)
-
-
-
-**CI:** UNKNOWN
+- [#45](https://github.com/mojzis/pycoati/issues/45) Crate pin-project-lite 0.2.17 is yanked (0d)
 
 
 
@@ -146,8 +184,8 @@ Rust | ★0 | 2 issues | [Pages](https://mojzis.github.io/zorilla/)
 
 **Open issues (2):**
 
-- [#26](https://github.com/mojzis/zorilla/issues/26) Investigate suppression clutter and document stable multiline placement (79d)
-- [#23](https://github.com/mojzis/zorilla/issues/23) ZR004: make assertion-count policy practical for cohesive contract tests (79d)
+- [#26](https://github.com/mojzis/zorilla/issues/26) Investigate suppression clutter and document stable multiline placement (80d)
+- [#23](https://github.com/mojzis/zorilla/issues/23) ZR004: make assertion-count policy practical for cohesive contract tests (80d)
 
 
 
@@ -175,40 +213,9 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/braindump/)
 ---
 
 
-## [ty-find](https://github.com/mojzis/ty-find)
-
-Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
-
-
-**Last commit:** `2c6947ab` Release v0.5.6 (mojzis, 2026-11-26 09:52:29+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#161](https://github.com/mojzis/ty-find/pull/161), [#143](https://github.com/mojzis/ty-find/pull/143)
-
-
-
-**Open issues (3):**
-
-- [#158](https://github.com/mojzis/ty-find/issues/158) RUSTSEC-2026-0543: chrono is unmaintained (13d)
-- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (166d)
-- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (166d)
-
-
-
-
-**Orphan branches (3):** `bumpver`, `claude/inspiring-planck-oq7q47`, `claude/inspiring-thompson-b63rfp`
-
-
----
-
-
 ## [rust-template](https://github.com/mojzis/rust-template)
 
-Rust | ★0 | 0 issues
+Rust | ★0 | 1 issues
 
 
 **Last commit:** `47e705eb` Release notes with relnotes (#1) (Mojzis, 2026-11-21 21:21:01+00:00)
@@ -221,6 +228,12 @@ Rust | ★0 | 0 issues
 
 
 **Open PRs (1):** [#3](https://github.com/mojzis/rust-template/pull/3)
+
+
+
+**Open issues (1):**
+
+- [#4](https://github.com/mojzis/rust-template/issues/4) Crate pin-project-lite 0.2.17 is yanked (0d)
 
 
 
@@ -431,7 +444,7 @@ Python | ★0 | 1 issues | [Pages](https://mojzis.github.io/orch/)
 
 **Open issues (1):**
 
-- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (12d)
+- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (13d)
 
 
 
@@ -532,7 +545,7 @@ Python | ★3 | 1 issues | [Pages](https://mojzis.github.io/introspect/)
 
 **Open issues (1):**
 
-- [#119](https://github.com/mojzis/introspect/issues/119) materialize fails on recent Claude Code logs: wide nested fields make read_json_auto collapse to MAP (or OOM) (4d)
+- [#119](https://github.com/mojzis/introspect/issues/119) materialize fails on recent Claude Code logs: wide nested fields make read_json_auto collapse to MAP (or OOM) (5d)
 
 
 
@@ -590,7 +603,7 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/comicforge/)
 
 ## [gerenuk](https://github.com/mojzis/gerenuk)
 
-Rust | ★0 | 0 issues | [Pages](https://mojzis.github.io/gerenuk/)
+Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/gerenuk/)
 
 
 **Last commit:** `b4835fd1` Release v0.5.10 (mojzis, 2026-11-30 10:53:53+00:00)
@@ -601,6 +614,12 @@ Rust | ★0 | 0 issues | [Pages](https://mojzis.github.io/gerenuk/)
 
 
 **Open PRs (1):** [#41](https://github.com/mojzis/gerenuk/pull/41)
+
+
+
+**Open issues (1):**
+
+- [#43](https://github.com/mojzis/gerenuk/issues/43) Crate pin-project-lite 0.2.17 is yanked (0d)
 
 
 
@@ -633,7 +652,7 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/sketchpy/)
 
 ## [biston](https://github.com/mojzis/biston)
 
-Rust | ★0 | 2 issues | [Pages](https://mojzis.github.io/biston/)
+Rust | ★0 | 3 issues | [Pages](https://mojzis.github.io/biston/)
 
 
 **Last commit:** `07f95308` Release v0.7.8 (mojzis, 2026-11-26 09:53:07+00:00)
@@ -647,10 +666,11 @@ Rust | ★0 | 2 issues | [Pages](https://mojzis.github.io/biston/)
 
 
 
-**Open issues (2):**
+**Open issues (3):**
 
-- [#58](https://github.com/mojzis/biston/issues/58) Suppress functions by name in config, e.g. every __init__ (1d)
-- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (153d)
+- [#60](https://github.com/mojzis/biston/issues/60) Crate pin-project-lite 0.2.17 is yanked (0d)
+- [#58](https://github.com/mojzis/biston/issues/58) Suppress functions by name in config, e.g. every __init__ (2d)
+- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (154d)
 
 
 
@@ -660,7 +680,7 @@ Rust | ★0 | 2 issues | [Pages](https://mojzis.github.io/biston/)
 
 ## [madoqua](https://github.com/mojzis/madoqua)
 
-Rust | ★0 | 0 issues | [Pages](https://mojzis.github.io/madoqua/)
+Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/madoqua/)
 
 
 **Last commit:** `16dbbac7` Release v0.2.13 (mojzis, 2026-11-26 09:53:17+00:00)
@@ -671,6 +691,12 @@ Rust | ★0 | 0 issues | [Pages](https://mojzis.github.io/madoqua/)
 
 
 **Open PRs (1):** [#28](https://github.com/mojzis/madoqua/pull/28)
+
+
+
+**Open issues (1):**
+
+- [#29](https://github.com/mojzis/madoqua/issues/29) Crate pin-project-lite 0.2.17 is yanked (0d)
 
 
 
@@ -805,7 +831,7 @@ Rust | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#7](https://github.com/mojzis/tyreach/issues/7) RUSTSEC-2026-0190: Unsoundness in `Error::downcast_mut()` (154d)
+- [#7](https://github.com/mojzis/tyreach/issues/7) RUSTSEC-2026-0190: Unsoundness in `Error::downcast_mut()` (156d)
 
 
 
