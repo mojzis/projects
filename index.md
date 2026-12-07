@@ -1,6 +1,257 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-12-06 14:52:44 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 48 | **Open issues:** 15
+**Generated:** 2026-12-07 17:51:36 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 52 | **Open issues:** 17
+
+---
+
+
+## [zorilla](https://github.com/mojzis/zorilla)
+
+Rust | ★0 | 3 issues | [Pages](https://mojzis.github.io/zorilla/)
+
+
+**Last commit:** `23df6eaf` Release v0.2.7 (mojzis, 2026-11-26 09:52:19+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (4):** [#55](https://github.com/mojzis/zorilla/pull/55), [#53](https://github.com/mojzis/zorilla/pull/53), [#52](https://github.com/mojzis/zorilla/pull/52), [#48](https://github.com/mojzis/zorilla/pull/48)
+
+
+
+**Open issues (3):**
+
+- [#54](https://github.com/mojzis/zorilla/issues/54) ZR005 flags "/>" (any literal starting with "/") as an absolute path (0d)
+- [#26](https://github.com/mojzis/zorilla/issues/26) Investigate suppression clutter and document stable multiline placement (85d)
+- [#23](https://github.com/mojzis/zorilla/issues/23) ZR004: make assertion-count policy practical for cohesive contract tests (85d)
+
+
+
+
+---
+
+
+## [ty-find](https://github.com/mojzis/ty-find)
+
+Rust | ★4 | 5 issues | [Pages](https://mojzis.github.io/ty-find/)
+
+
+**Last commit:** `6714f441` Test against ty 1.0.0 and extend the supported range (#165) (Mojzis, 2026-12-06 21:40:43+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI: FAIL** (Cargo Audit)
+
+
+**Open PRs (4):** [#167](https://github.com/mojzis/ty-find/pull/167), [#164](https://github.com/mojzis/ty-find/pull/164), [#163](https://github.com/mojzis/ty-find/pull/163), [#143](https://github.com/mojzis/ty-find/pull/143)
+
+
+
+**Open issues (5):**
+
+- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (0d)
+- [#162](https://github.com/mojzis/ty-find/issues/162) Crate pin-project-lite 0.2.16 is yanked (4d)
+- [#158](https://github.com/mojzis/ty-find/issues/158) RUSTSEC-2026-0543: chrono is unmaintained (19d)
+- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (172d)
+- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (172d)
+
+
+
+
+**Orphan branches (3):** `bumpver`, `claude/inspiring-planck-oq7q47`, `claude/inspiring-thompson-b63rfp`
+
+
+---
+
+
+## [imgen](https://github.com/mojzis/imgen)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `b0f5f599` Bump gerenuk to 0.5.10 (#18) (Mojzis, 2026-11-30 11:05:57+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#20](https://github.com/mojzis/imgen/pull/20)
+
+
+
+
+---
+
+
+## [orch](https://github.com/mojzis/orch)
+
+Python | ★0 | 1 issues | [Pages](https://mojzis.github.io/orch/)
+
+
+**Last commit:** `318c57e1` Bump gerenuk to 0.5.10 (#18) (Mojzis, 2026-11-30 11:06:44+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (7):** [#20](https://github.com/mojzis/orch/pull/20), [#19](https://github.com/mojzis/orch/pull/19), [#17](https://github.com/mojzis/orch/pull/17), [#16](https://github.com/mojzis/orch/pull/16), [#12](https://github.com/mojzis/orch/pull/12), [#10](https://github.com/mojzis/orch/pull/10), [#8](https://github.com/mojzis/orch/pull/8)
+
+
+
+**Open issues (1):**
+
+- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (18d)
+
+
+
+
+---
+
+
+## [newsparser](https://github.com/mojzis/newsparser)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
+
+
+**Last commit:** `a05e9acf` Evaluator: move to Claude Haiku 5.5 / Sonnet 5.5, record actual model (mojzis, 2026-11-21 21:40:29+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+**Orphan branches (1):** `wip/2026-09-19`
+
+
+---
+
+
+## [madoqua](https://github.com/mojzis/madoqua)
+
+Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/madoqua/)
+
+
+**Last commit:** `16dbbac7` Release v0.2.13 (mojzis, 2026-11-26 09:53:17+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#30](https://github.com/mojzis/madoqua/pull/30), [#28](https://github.com/mojzis/madoqua/pull/28)
+
+
+
+**Open issues (1):**
+
+- [#29](https://github.com/mojzis/madoqua/issues/29) Crate pin-project-lite 0.2.17 is yanked (4d)
+
+
+
+
+---
+
+
+## [planes](https://github.com/mojzis/planes)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
+
+
+**Last commit:** `a73aaaea` Add a printable nose cap for the Arrow (#10) (Mojzis, 2026-12-06 22:05:11+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#11](https://github.com/mojzis/planes/pull/11)
+
+
+
+
+---
+
+
+## [bounceflow](https://github.com/mojzis/bounceflow)
+
+JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/bounceflow/)
+
+
+**Last commit:** `16b8cd72` Bump the minor-and-patch group with 4 updates (#16) (dependabot[bot], 2026-11-17 08:16:05+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#19](https://github.com/mojzis/bounceflow/pull/19)
+
+
+
+
+---
+
+
+## [comicforge](https://github.com/mojzis/comicforge)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/comicforge/)
+
+
+**Last commit:** `2bdb71fe` Release v0.2.11 (mojzis, 2026-12-06 19:31:56+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#27](https://github.com/mojzis/comicforge/pull/27)
+
+
+
+
+---
+
+
+## [bookmaker-review](https://github.com/mojzis/bookmaker-review)
+
+HTML | ★0 | 0 issues | [Pages](https://mojzis.github.io/bookmaker-review/)
+
+
+**Last commit:** `46956848` review panna-maria-domecek-ktery-cestoval 3a0f3db-dirty (mojzis, 2026-12-06 21:12:28+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [projects](https://github.com/mojzis/projects)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
+
+
+**Last commit:** `746050a1` Bump gerenuk to 0.5.10 (#38) (Mojzis, 2026-11-30 11:06:54+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
+
 
 ---
 
@@ -22,38 +273,6 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/clauding/)
 ---
 
 
-## [ty-find](https://github.com/mojzis/ty-find)
-
-Rust | ★4 | 4 issues | [Pages](https://mojzis.github.io/ty-find/)
-
-
-**Last commit:** `2c6947ab` Release v0.5.6 (mojzis, 2026-11-26 09:52:29+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (3):** [#163](https://github.com/mojzis/ty-find/pull/163), [#161](https://github.com/mojzis/ty-find/pull/161), [#143](https://github.com/mojzis/ty-find/pull/143)
-
-
-
-**Open issues (4):**
-
-- [#162](https://github.com/mojzis/ty-find/issues/162) Crate pin-project-lite 0.2.16 is yanked (3d)
-- [#158](https://github.com/mojzis/ty-find/issues/158) RUSTSEC-2026-0543: chrono is unmaintained (18d)
-- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (171d)
-- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (171d)
-
-
-
-
-**Orphan branches (4):** `bumpver`, `claude/friendly-rubin-htavh9`, `claude/inspiring-planck-oq7q47`, `claude/inspiring-thompson-b63rfp`
-
-
----
-
-
 ## [sketchpy](https://github.com/mojzis/sketchpy)
 
 Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/sketchpy/)
@@ -63,7 +282,7 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/sketchpy/)
 
 
 
-**CI:** PASS
+**CI: FAIL** (npm_and_yarn in /. - Update #1763789362)
 
 
 **Open PRs (9):** [#82](https://github.com/mojzis/sketchpy/pull/82), [#81](https://github.com/mojzis/sketchpy/pull/81), [#80](https://github.com/mojzis/sketchpy/pull/80), [#79](https://github.com/mojzis/sketchpy/pull/79), [#78](https://github.com/mojzis/sketchpy/pull/78), [#77](https://github.com/mojzis/sketchpy/pull/77), [#76](https://github.com/mojzis/sketchpy/pull/76), [#75](https://github.com/mojzis/sketchpy/pull/75), [#65](https://github.com/mojzis/sketchpy/pull/65)
@@ -95,44 +314,7 @@ Rust | ★1 | 1 issues | [Pages](https://mojzis.github.io/pycoati/)
 
 **Open issues (1):**
 
-- [#45](https://github.com/mojzis/pycoati/issues/45) Crate pin-project-lite 0.2.17 is yanked (3d)
-
-
-
-
----
-
-
-## [newsparser](https://github.com/mojzis/newsparser)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
-
-
-**Last commit:** `a05e9acf` Evaluator: move to Claude Haiku 5.5 / Sonnet 5.5, record actual model (mojzis, 2026-11-21 21:40:29+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
-**Orphan branches (1):** `wip/2026-09-19`
-
-
----
-
-
-## [projects](https://github.com/mojzis/projects)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
-
-
-**Last commit:** `746050a1` Bump gerenuk to 0.5.10 (#38) (Mojzis, 2026-11-30 11:06:54+00:00)
-
-
-
-**CI:** UNKNOWN
+- [#45](https://github.com/mojzis/pycoati/issues/45) Crate pin-project-lite 0.2.17 is yanked (4d)
 
 
 
@@ -206,33 +388,6 @@ JavaScript | ★0 | 0 issues
 ---
 
 
-## [zorilla](https://github.com/mojzis/zorilla)
-
-Rust | ★0 | 2 issues | [Pages](https://mojzis.github.io/zorilla/)
-
-
-**Last commit:** `23df6eaf` Release v0.2.7 (mojzis, 2026-11-26 09:52:19+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (3):** [#53](https://github.com/mojzis/zorilla/pull/53), [#52](https://github.com/mojzis/zorilla/pull/52), [#48](https://github.com/mojzis/zorilla/pull/48)
-
-
-
-**Open issues (2):**
-
-- [#26](https://github.com/mojzis/zorilla/issues/26) Investigate suppression clutter and document stable multiline placement (84d)
-- [#23](https://github.com/mojzis/zorilla/issues/23) ZR004: make assertion-count policy practical for cohesive contract tests (84d)
-
-
-
-
----
-
-
 ## [braindump](https://github.com/mojzis/braindump)
 
 Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/braindump/)
@@ -273,7 +428,7 @@ Rust | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#4](https://github.com/mojzis/rust-template/issues/4) Crate pin-project-lite 0.2.17 is yanked (3d)
+- [#4](https://github.com/mojzis/rust-template/issues/4) Crate pin-project-lite 0.2.17 is yanked (4d)
 
 
 
@@ -296,28 +451,6 @@ Python | ★0 | 0 issues
 
 
 **Open PRs (1):** [#16](https://github.com/mojzis/typer-agentic/pull/16)
-
-
-
-
----
-
-
-## [imgen](https://github.com/mojzis/imgen)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `b0f5f599` Bump gerenuk to 0.5.10 (#18) (Mojzis, 2026-11-30 11:05:57+00:00)
-
-
-> ⚠️ **Untagged release:** main has 1 commit without a tag.
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#19](https://github.com/mojzis/imgen/pull/19)
 
 
 
@@ -449,32 +582,6 @@ Python | ★0 | 0 issues
 ---
 
 
-## [orch](https://github.com/mojzis/orch)
-
-Python | ★0 | 1 issues | [Pages](https://mojzis.github.io/orch/)
-
-
-**Last commit:** `318c57e1` Bump gerenuk to 0.5.10 (#18) (Mojzis, 2026-11-30 11:06:44+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (7):** [#17](https://github.com/mojzis/orch/pull/17), [#16](https://github.com/mojzis/orch/pull/16), [#15](https://github.com/mojzis/orch/pull/15), [#12](https://github.com/mojzis/orch/pull/12), [#11](https://github.com/mojzis/orch/pull/11), [#10](https://github.com/mojzis/orch/pull/10), [#8](https://github.com/mojzis/orch/pull/8)
-
-
-
-**Open issues (1):**
-
-- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (17d)
-
-
-
-
----
-
-
 ## [podcast-template](https://github.com/mojzis/podcast-template)
 
 Python | ★0 | 0 issues
@@ -485,23 +592,6 @@ Python | ★0 | 0 issues
 
 
 **CI:** UNKNOWN
-
-
-
-
----
-
-
-## [planes](https://github.com/mojzis/planes)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
-
-
-**Last commit:** `79930a3d` Bump gerenuk to 0.5.10 (#9) (Mojzis, 2026-11-30 11:06:28+00:00)
-
-
-
-**CI:** PASS
 
 
 
@@ -568,7 +658,7 @@ Python | ★3 | 1 issues | [Pages](https://mojzis.github.io/introspect/)
 
 **Open issues (1):**
 
-- [#119](https://github.com/mojzis/introspect/issues/119) materialize fails on recent Claude Code logs: wide nested fields make read_json_auto collapse to MAP (or OOM) (9d)
+- [#119](https://github.com/mojzis/introspect/issues/119) materialize fails on recent Claude Code logs: wide nested fields make read_json_auto collapse to MAP (or OOM) (10d)
 
 
 
@@ -602,28 +692,6 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/happytube/)
 ---
 
 
-## [comicforge](https://github.com/mojzis/comicforge)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/comicforge/)
-
-
-**Last commit:** `2671a368` Bump gerenuk to 0.5.10 (#24) (Mojzis, 2026-11-30 11:05:44+00:00)
-
-
-> ⚠️ **Untagged release:** main has 1 commit without a tag.
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#23](https://github.com/mojzis/comicforge/pull/23)
-
-
-
-
----
-
-
 ## [gerenuk](https://github.com/mojzis/gerenuk)
 
 Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/gerenuk/)
@@ -642,7 +710,7 @@ Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/gerenuk/)
 
 **Open issues (1):**
 
-- [#43](https://github.com/mojzis/gerenuk/issues/43) Crate pin-project-lite 0.2.17 is yanked (3d)
+- [#43](https://github.com/mojzis/gerenuk/issues/43) Crate pin-project-lite 0.2.17 is yanked (4d)
 
 
 
@@ -668,72 +736,9 @@ Rust | ★0 | 3 issues | [Pages](https://mojzis.github.io/biston/)
 
 **Open issues (3):**
 
-- [#60](https://github.com/mojzis/biston/issues/60) Crate pin-project-lite 0.2.17 is yanked (3d)
-- [#58](https://github.com/mojzis/biston/issues/58) Suppress functions by name in config, e.g. every __init__ (5d)
-- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (158d)
-
-
-
-
----
-
-
-## [madoqua](https://github.com/mojzis/madoqua)
-
-Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/madoqua/)
-
-
-**Last commit:** `16dbbac7` Release v0.2.13 (mojzis, 2026-11-26 09:53:17+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#28](https://github.com/mojzis/madoqua/pull/28)
-
-
-
-**Open issues (1):**
-
-- [#29](https://github.com/mojzis/madoqua/issues/29) Crate pin-project-lite 0.2.17 is yanked (3d)
-
-
-
-
----
-
-
-## [bounceflow](https://github.com/mojzis/bounceflow)
-
-JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/bounceflow/)
-
-
-**Last commit:** `16b8cd72` Bump the minor-and-patch group with 4 updates (#16) (dependabot[bot], 2026-11-17 08:16:05+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#18](https://github.com/mojzis/bounceflow/pull/18)
-
-
-
-
----
-
-
-## [bookmaker-review](https://github.com/mojzis/bookmaker-review)
-
-HTML | ★0 | 0 issues | [Pages](https://mojzis.github.io/bookmaker-review/)
-
-
-**Last commit:** `7732c878` review mikulas-lode-kterym-nic-nechybelo f302081 (mojzis, 2026-11-25 01:15:46+00:00)
-
-
-
-**CI:** PASS
+- [#60](https://github.com/mojzis/biston/issues/60) Crate pin-project-lite 0.2.17 is yanked (4d)
+- [#58](https://github.com/mojzis/biston/issues/58) Suppress functions by name in config, e.g. every __init__ (6d)
+- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (159d)
 
 
 
@@ -789,23 +794,6 @@ HTML | ★0 | 0 issues
 **Last commit:** `176623db` Ignore __pycache__ (mojzis, 2026-09-18 07:38:23+00:00)
 
 
-
-
-
-
----
-
-
-## [logogame](https://github.com/mojzis/logogame)
-
-JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/logogame/)
-
-
-**Last commit:** `dc1b6b00` Fix sentence unlock race condition and add slowdown effect (#5) (Mojzis, 2026-09-08 01:09:42+00:00)
-
-
-
-**CI: FAIL** (npm_and_yarn in /. - Update #1741363452)
 
 
 
