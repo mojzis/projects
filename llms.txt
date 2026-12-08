@@ -1,31 +1,113 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-12-07 17:51:36 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 52 | **Open issues:** 17
+**Generated:** 2026-12-08 17:27:00 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 52 | **Open issues:** 38
 
 ---
 
 
-## [zorilla](https://github.com/mojzis/zorilla)
+## [python-template](https://github.com/mojzis/python-template)
 
-Rust | ★0 | 3 issues | [Pages](https://mojzis.github.io/zorilla/)
+Python | ★0 | 0 issues
 
 
-**Last commit:** `23df6eaf` Release v0.2.7 (mojzis, 2026-11-26 09:52:19+00:00)
+**Last commit:** `1cba14ce` Upgrade dependencies, target Python 3.13, enable all ruff rules (#14) (Mojzis, 2026-12-08 07:24:43+00:00)
 
 
 
 **CI:** PASS
 
 
+
+
+**Orphan branches (1):** `claude/update-deps-clauding`
+
+
+---
+
+
+## [newsparser](https://github.com/mojzis/newsparser)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
+
+
+**Last commit:** `a05e9acf` Evaluator: move to Claude Haiku 5.5 / Sonnet 5.5, record actual model (mojzis, 2026-11-21 21:40:29+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+**Orphan branches (1):** `wip/2026-09-19`
+
+
+---
+
+
+## [typer-agentic](https://github.com/mojzis/typer-agentic)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `603ab841` Bump gerenuk to 0.5.10 (#15) (Mojzis, 2026-11-30 11:07:21+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#17](https://github.com/mojzis/typer-agentic/pull/17)
+
+
+
+
+---
+
+
+## [projects](https://github.com/mojzis/projects)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
+
+
+**Last commit:** `746050a1` Bump gerenuk to 0.5.10 (#38) (Mojzis, 2026-11-30 11:06:54+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
+
+
+---
+
+
+## [zorilla](https://github.com/mojzis/zorilla)
+
+Rust | ★0 | 6 issues | [Pages](https://mojzis.github.io/zorilla/)
+
+
+**Last commit:** `23df6eaf` Release v0.2.7 (mojzis, 2026-11-26 09:52:19+00:00)
+
+
+
+**CI: FAIL** (Cargo Audit)
+
+
 **Open PRs (4):** [#55](https://github.com/mojzis/zorilla/pull/55), [#53](https://github.com/mojzis/zorilla/pull/53), [#52](https://github.com/mojzis/zorilla/pull/52), [#48](https://github.com/mojzis/zorilla/pull/48)
 
 
 
-**Open issues (3):**
+**Open issues (6):**
 
-- [#54](https://github.com/mojzis/zorilla/issues/54) ZR005 flags "/>" (any literal starting with "/") as an absolute path (0d)
-- [#26](https://github.com/mojzis/zorilla/issues/26) Investigate suppression clutter and document stable multiline placement (85d)
-- [#23](https://github.com/mojzis/zorilla/issues/23) ZR004: make assertion-count policy practical for cohesive contract tests (85d)
+- [#58](https://github.com/mojzis/zorilla/issues/58) RUSTSEC-2026-0650: Parsing Value from untrusted input can overflow stack (0d)
+- [#57](https://github.com/mojzis/zorilla/issues/57) RUSTSEC-2026-0649: Deserializing RawValue from Map skips JSON validation (0d)
+- [#56](https://github.com/mojzis/zorilla/issues/56) RUSTSEC-2026-0659: Deserialization of `bool` in a map key can produce non-UTF-8 error message (0d)
+- [#54](https://github.com/mojzis/zorilla/issues/54) ZR005 flags "/>" (any literal starting with "/") as an absolute path (1d)
+- [#26](https://github.com/mojzis/zorilla/issues/26) Investigate suppression clutter and document stable multiline placement (86d)
+- [#23](https://github.com/mojzis/zorilla/issues/23) ZR004: make assertion-count policy practical for cohesive contract tests (86d)
 
 
 
@@ -35,7 +117,7 @@ Rust | ★0 | 3 issues | [Pages](https://mojzis.github.io/zorilla/)
 
 ## [ty-find](https://github.com/mojzis/ty-find)
 
-Rust | ★4 | 5 issues | [Pages](https://mojzis.github.io/ty-find/)
+Rust | ★4 | 8 issues | [Pages](https://mojzis.github.io/ty-find/)
 
 
 **Last commit:** `6714f441` Test against ty 1.0.0 and extend the supported range (#165) (Mojzis, 2026-12-06 21:40:43+00:00)
@@ -44,20 +126,23 @@ Rust | ★4 | 5 issues | [Pages](https://mojzis.github.io/ty-find/)
 > ⚠️ **Untagged release:** main has 1 commit without a tag.
 
 
-**CI: FAIL** (Cargo Audit)
+**CI:** PASS
 
 
 **Open PRs (4):** [#167](https://github.com/mojzis/ty-find/pull/167), [#164](https://github.com/mojzis/ty-find/pull/164), [#163](https://github.com/mojzis/ty-find/pull/163), [#143](https://github.com/mojzis/ty-find/pull/143)
 
 
 
-**Open issues (5):**
+**Open issues (8):**
 
-- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (0d)
-- [#162](https://github.com/mojzis/ty-find/issues/162) Crate pin-project-lite 0.2.16 is yanked (4d)
-- [#158](https://github.com/mojzis/ty-find/issues/158) RUSTSEC-2026-0543: chrono is unmaintained (19d)
-- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (172d)
-- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (172d)
+- [#170](https://github.com/mojzis/ty-find/issues/170) RUSTSEC-2026-0650: Parsing Value from untrusted input can overflow stack (0d)
+- [#169](https://github.com/mojzis/ty-find/issues/169) RUSTSEC-2026-0649: Deserializing RawValue from Map skips JSON validation (0d)
+- [#168](https://github.com/mojzis/ty-find/issues/168) RUSTSEC-2026-0659: Deserialization of `bool` in a map key can produce non-UTF-8 error message (0d)
+- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (1d)
+- [#162](https://github.com/mojzis/ty-find/issues/162) Crate pin-project-lite 0.2.16 is yanked (5d)
+- [#158](https://github.com/mojzis/ty-find/issues/158) RUSTSEC-2026-0543: chrono is unmaintained (20d)
+- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (173d)
+- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (173d)
 
 
 
@@ -108,29 +193,9 @@ Python | ★0 | 1 issues | [Pages](https://mojzis.github.io/orch/)
 
 **Open issues (1):**
 
-- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (18d)
+- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (19d)
 
 
-
-
----
-
-
-## [newsparser](https://github.com/mojzis/newsparser)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
-
-
-**Last commit:** `a05e9acf` Evaluator: move to Claude Haiku 5.5 / Sonnet 5.5, record actual model (mojzis, 2026-11-21 21:40:29+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
-**Orphan branches (1):** `wip/2026-09-19`
 
 
 ---
@@ -138,23 +203,26 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
 
 ## [madoqua](https://github.com/mojzis/madoqua)
 
-Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/madoqua/)
+Rust | ★0 | 4 issues | [Pages](https://mojzis.github.io/madoqua/)
 
 
 **Last commit:** `16dbbac7` Release v0.2.13 (mojzis, 2026-11-26 09:53:17+00:00)
 
 
 
-**CI:** PASS
+**CI: FAIL** (Cargo Audit)
 
 
 **Open PRs (2):** [#30](https://github.com/mojzis/madoqua/pull/30), [#28](https://github.com/mojzis/madoqua/pull/28)
 
 
 
-**Open issues (1):**
+**Open issues (4):**
 
-- [#29](https://github.com/mojzis/madoqua/issues/29) Crate pin-project-lite 0.2.17 is yanked (4d)
+- [#33](https://github.com/mojzis/madoqua/issues/33) RUSTSEC-2026-0650: Parsing Value from untrusted input can overflow stack (0d)
+- [#32](https://github.com/mojzis/madoqua/issues/32) RUSTSEC-2026-0649: Deserializing RawValue from Map skips JSON validation (0d)
+- [#31](https://github.com/mojzis/madoqua/issues/31) RUSTSEC-2026-0659: Deserialization of `bool` in a map key can produce non-UTF-8 error message (0d)
+- [#29](https://github.com/mojzis/madoqua/issues/29) Crate pin-project-lite 0.2.17 is yanked (5d)
 
 
 
@@ -239,23 +307,6 @@ HTML | ★0 | 0 issues | [Pages](https://mojzis.github.io/bookmaker-review/)
 ---
 
 
-## [projects](https://github.com/mojzis/projects)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
-
-
-**Last commit:** `746050a1` Bump gerenuk to 0.5.10 (#38) (Mojzis, 2026-11-30 11:06:54+00:00)
-
-
-
-**CI:** UNKNOWN
-
-
-
-
----
-
-
 ## [clauding](https://github.com/mojzis/clauding)
 
 Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/clauding/)
@@ -298,23 +349,26 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/sketchpy/)
 
 ## [pycoati](https://github.com/mojzis/pycoati)
 
-Rust | ★1 | 1 issues | [Pages](https://mojzis.github.io/pycoati/)
+Rust | ★1 | 4 issues | [Pages](https://mojzis.github.io/pycoati/)
 
 
 **Last commit:** `a97b164a` Release v0.2.18 (mojzis, 2026-11-30 18:20:06+00:00)
 
 
 
-**CI:** PASS
+**CI: FAIL** (Cargo Audit)
 
 
 **Open PRs (2):** [#46](https://github.com/mojzis/pycoati/pull/46), [#42](https://github.com/mojzis/pycoati/pull/42)
 
 
 
-**Open issues (1):**
+**Open issues (4):**
 
-- [#45](https://github.com/mojzis/pycoati/issues/45) Crate pin-project-lite 0.2.17 is yanked (4d)
+- [#49](https://github.com/mojzis/pycoati/issues/49) RUSTSEC-2026-0659: Deserialization of `bool` in a map key can produce non-UTF-8 error message (0d)
+- [#48](https://github.com/mojzis/pycoati/issues/48) RUSTSEC-2026-0649: Deserializing RawValue from Map skips JSON validation (0d)
+- [#47](https://github.com/mojzis/pycoati/issues/47) RUSTSEC-2026-0650: Parsing Value from untrusted input can overflow stack (0d)
+- [#45](https://github.com/mojzis/pycoati/issues/45) Crate pin-project-lite 0.2.17 is yanked (5d)
 
 
 
@@ -342,7 +396,7 @@ Rust | ★0 | 0 issues
 
 ## [dermestes](https://github.com/mojzis/dermestes)
 
-Rust | ★2 | 0 issues | [Pages](https://mojzis.github.io/dermestes/)
+Rust | ★2 | 3 issues | [Pages](https://mojzis.github.io/dermestes/)
 
 
 **Last commit:** `8b04eb6b` Read Kotlin: a second extractor behind the same index (#20) (Mojzis, 2026-12-01 19:21:15+00:00)
@@ -351,10 +405,18 @@ Rust | ★2 | 0 issues | [Pages](https://mojzis.github.io/dermestes/)
 > ⚠️ **Untagged release:** main has 1 commit without a tag.
 
 
-**CI:** PASS
+**CI: FAIL** (Cargo Audit)
 
 
 **Open PRs (1):** [#19](https://github.com/mojzis/dermestes/pull/19)
+
+
+
+**Open issues (3):**
+
+- [#23](https://github.com/mojzis/dermestes/issues/23) RUSTSEC-2026-0650: Parsing Value from untrusted input can overflow stack (0d)
+- [#22](https://github.com/mojzis/dermestes/issues/22) RUSTSEC-2026-0649: Deserializing RawValue from Map skips JSON validation (0d)
+- [#21](https://github.com/mojzis/dermestes/issues/21) RUSTSEC-2026-0659: Deserialization of `bool` in a map key can produce non-UTF-8 error message (0d)
 
 
 
@@ -428,29 +490,7 @@ Rust | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#4](https://github.com/mojzis/rust-template/issues/4) Crate pin-project-lite 0.2.17 is yanked (4d)
-
-
-
-
----
-
-
-## [typer-agentic](https://github.com/mojzis/typer-agentic)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `603ab841` Bump gerenuk to 0.5.10 (#15) (Mojzis, 2026-11-30 11:07:21+00:00)
-
-
-> ⚠️ **Untagged release:** main has 1 commit without a tag.
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#16](https://github.com/mojzis/typer-agentic/pull/16)
+- [#4](https://github.com/mojzis/rust-template/issues/4) Crate pin-project-lite 0.2.17 is yanked (5d)
 
 
 
@@ -562,26 +602,6 @@ Python | ★0 | 0 issues
 ---
 
 
-## [python-template](https://github.com/mojzis/python-template)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `f2f50569` Bump gerenuk to 0.5.10 (#13) (Mojzis, 2026-11-30 11:06:49+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
-**Orphan branches (1):** `claude/update-deps-clauding`
-
-
----
-
-
 ## [podcast-template](https://github.com/mojzis/podcast-template)
 
 Python | ★0 | 0 issues
@@ -658,7 +678,7 @@ Python | ★3 | 1 issues | [Pages](https://mojzis.github.io/introspect/)
 
 **Open issues (1):**
 
-- [#119](https://github.com/mojzis/introspect/issues/119) materialize fails on recent Claude Code logs: wide nested fields make read_json_auto collapse to MAP (or OOM) (10d)
+- [#119](https://github.com/mojzis/introspect/issues/119) materialize fails on recent Claude Code logs: wide nested fields make read_json_auto collapse to MAP (or OOM) (11d)
 
 
 
@@ -694,23 +714,26 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/happytube/)
 
 ## [gerenuk](https://github.com/mojzis/gerenuk)
 
-Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/gerenuk/)
+Rust | ★0 | 4 issues | [Pages](https://mojzis.github.io/gerenuk/)
 
 
 **Last commit:** `b4835fd1` Release v0.5.10 (mojzis, 2026-11-30 10:53:53+00:00)
 
 
 
-**CI:** PASS
+**CI: FAIL** (Cargo Audit)
 
 
 **Open PRs (1):** [#41](https://github.com/mojzis/gerenuk/pull/41)
 
 
 
-**Open issues (1):**
+**Open issues (4):**
 
-- [#43](https://github.com/mojzis/gerenuk/issues/43) Crate pin-project-lite 0.2.17 is yanked (4d)
+- [#46](https://github.com/mojzis/gerenuk/issues/46) RUSTSEC-2026-0650: Parsing Value from untrusted input can overflow stack (0d)
+- [#45](https://github.com/mojzis/gerenuk/issues/45) RUSTSEC-2026-0649: Deserializing RawValue from Map skips JSON validation (0d)
+- [#44](https://github.com/mojzis/gerenuk/issues/44) RUSTSEC-2026-0659: Deserialization of `bool` in a map key can produce non-UTF-8 error message (0d)
+- [#43](https://github.com/mojzis/gerenuk/issues/43) Crate pin-project-lite 0.2.17 is yanked (5d)
 
 
 
@@ -720,25 +743,28 @@ Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/gerenuk/)
 
 ## [biston](https://github.com/mojzis/biston)
 
-Rust | ★0 | 3 issues | [Pages](https://mojzis.github.io/biston/)
+Rust | ★0 | 6 issues | [Pages](https://mojzis.github.io/biston/)
 
 
 **Last commit:** `07f95308` Release v0.7.8 (mojzis, 2026-11-26 09:53:07+00:00)
 
 
 
-**CI:** PASS
+**CI: FAIL** (Cargo Audit)
 
 
 **Open PRs (2):** [#59](https://github.com/mojzis/biston/pull/59), [#57](https://github.com/mojzis/biston/pull/57)
 
 
 
-**Open issues (3):**
+**Open issues (6):**
 
-- [#60](https://github.com/mojzis/biston/issues/60) Crate pin-project-lite 0.2.17 is yanked (4d)
-- [#58](https://github.com/mojzis/biston/issues/58) Suppress functions by name in config, e.g. every __init__ (6d)
-- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (159d)
+- [#63](https://github.com/mojzis/biston/issues/63) RUSTSEC-2026-0650: Parsing Value from untrusted input can overflow stack (0d)
+- [#62](https://github.com/mojzis/biston/issues/62) RUSTSEC-2026-0649: Deserializing RawValue from Map skips JSON validation (0d)
+- [#61](https://github.com/mojzis/biston/issues/61) RUSTSEC-2026-0659: Deserialization of `bool` in a map key can produce non-UTF-8 error message (0d)
+- [#60](https://github.com/mojzis/biston/issues/60) Crate pin-project-lite 0.2.17 is yanked (5d)
+- [#58](https://github.com/mojzis/biston/issues/58) Suppress functions by name in config, e.g. every __init__ (7d)
+- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (160d)
 
 
 
