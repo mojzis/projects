@@ -1,6 +1,23 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-12-12 15:08:19 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 17 | **Open issues:** 10
+**Generated:** 2026-12-12 21:15:19 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 16 | **Open issues:** 10
+
+---
+
+
+## [projects](https://github.com/mojzis/projects)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
+
+
+**Last commit:** `17a95fd6` Ignore alma in cross-repo work (obsolete, not archived yet) (#39) (Mojzis, 2026-12-12 10:53:48+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
+
 
 ---
 
@@ -17,30 +34,10 @@ Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
 **CI:** PASS
 
 
-**Open PRs (1):** [#59](https://github.com/mojzis/biston/pull/59)
-
-
 
 **Open issues (1):**
 
 - [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (164d)
-
-
-
-
----
-
-
-## [projects](https://github.com/mojzis/projects)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
-
-
-**Last commit:** `17a95fd6` Ignore alma in cross-repo work (obsolete, not archived yet) (#39) (Mojzis, 2026-12-12 10:53:48+00:00)
-
-
-
-**CI:** UNKNOWN
 
 
 
@@ -210,7 +207,7 @@ Rust | ★0 | 3 issues | [Pages](https://mojzis.github.io/zorilla/)
 
 **Open issues (3):**
 
-- [#54](https://github.com/mojzis/zorilla/issues/54) ZR005 flags "/>" (any literal starting with "/") as an absolute path (5d)
+- [#54](https://github.com/mojzis/zorilla/issues/54) ZR005 flags "/>" (any literal starting with "/") as an absolute path (6d)
 - [#26](https://github.com/mojzis/zorilla/issues/26) Investigate suppression clutter and document stable multiline placement (90d)
 - [#23](https://github.com/mojzis/zorilla/issues/23) ZR004: make assertion-count policy practical for cohesive contract tests (90d)
 
