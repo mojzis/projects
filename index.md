@@ -1,6 +1,42 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-12-12 10:11:29 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 18 | **Open issues:** 11
+**Generated:** 2026-12-12 10:56:33 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 17 | **Open issues:** 11
+
+---
+
+
+## [projects](https://github.com/mojzis/projects)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
+
+
+**Last commit:** `17a95fd6` Ignore alma in cross-repo work (obsolete, not archived yet) (#39) (Mojzis, 2026-12-12 10:53:48+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
+
+
+---
+
+
+## [imgen](https://github.com/mojzis/imgen)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `772ca65b` Make vulnerability scan and parallel checks fail on findings (#24) (Mojzis, 2026-12-12 10:23:36+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+
 
 ---
 
@@ -75,26 +111,6 @@ Python | ★0 | 0 issues
 
 
 **CI:** PASS
-
-
-
-
----
-
-
-## [imgen](https://github.com/mojzis/imgen)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `c03143dd` Release v0.1.7 (mojzis, 2026-12-12 09:59:10+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#24](https://github.com/mojzis/imgen/pull/24)
 
 
 
@@ -391,23 +407,6 @@ JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/bounceflow/)
 
 
 **CI:** PASS
-
-
-
-
----
-
-
-## [projects](https://github.com/mojzis/projects)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
-
-
-**Last commit:** `746050a1` Bump gerenuk to 0.5.10 (#38) (Mojzis, 2026-11-30 11:06:54+00:00)
-
-
-
-**CI:** UNKNOWN
 
 
 
