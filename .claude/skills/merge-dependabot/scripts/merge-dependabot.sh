@@ -13,7 +13,7 @@ OWNER=""
 REPOS=()
 
 # Repos deliberately excluded from cross-repo work (see CLAUDE.md).
-SKIP_REPOS=("sketchpy" "tyreach")
+SKIP_REPOS=("sketchpy" "tyreach" "alma")
 
 usage() {
   sed -n '2,6p' "$0" | sed 's/^# \{0,1\}//'

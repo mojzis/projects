@@ -349,6 +349,8 @@ Do it once, as the last step, after all PRs are merged/tags pushed — not per r
   triage). Its JS unit tests reference a removed `sketchpy/shapes.py`, so every
   PR shows red CI; do not diagnose, merge, or release it unless explicitly asked.
 - **tyreach** — archived on GitHub (2026-09-06); skip.
+- **alma** — obsolete (2026-12-12); skip in all cross-repo work. Not archived on GitHub
+  yet — the user will decide that later.
 
 ## Release Tagging Warning
 
