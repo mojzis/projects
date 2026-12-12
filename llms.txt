@@ -1,6 +1,34 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-12-12 10:56:33 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 17 | **Open issues:** 11
+**Generated:** 2026-12-12 14:58:07 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 17 | **Open issues:** 10
+
+---
+
+
+## [biston](https://github.com/mojzis/biston)
+
+Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
+
+
+**Last commit:** `f45bc1ac` Don't report bodies that only store values on attributes (#69) (Mojzis, 2026-12-12 14:55:37+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** UNKNOWN
+
+
+**Open PRs (1):** [#59](https://github.com/mojzis/biston/pull/59)
+
+
+
+**Open issues (1):**
+
+- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (164d)
+
+
+
 
 ---
 
@@ -185,8 +213,8 @@ Rust | ★0 | 3 issues | [Pages](https://mojzis.github.io/zorilla/)
 **Open issues (3):**
 
 - [#54](https://github.com/mojzis/zorilla/issues/54) ZR005 flags "/>" (any literal starting with "/") as an absolute path (5d)
-- [#26](https://github.com/mojzis/zorilla/issues/26) Investigate suppression clutter and document stable multiline placement (89d)
-- [#23](https://github.com/mojzis/zorilla/issues/23) ZR004: make assertion-count policy practical for cohesive contract tests (89d)
+- [#26](https://github.com/mojzis/zorilla/issues/26) Investigate suppression clutter and document stable multiline placement (90d)
+- [#23](https://github.com/mojzis/zorilla/issues/23) ZR004: make assertion-count policy practical for cohesive contract tests (90d)
 
 
 
@@ -260,33 +288,6 @@ Rust | ★2 | 0 issues | [Pages](https://mojzis.github.io/dermestes/)
 
 
 **Orphan branches (1):** `claude/nifty-fermat-pg64gg`
-
-
----
-
-
-## [biston](https://github.com/mojzis/biston)
-
-Rust | ★0 | 2 issues | [Pages](https://mojzis.github.io/biston/)
-
-
-**Last commit:** `1c543c58` Release v0.7.9 (mojzis, 2026-12-12 09:59:33+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#59](https://github.com/mojzis/biston/pull/59)
-
-
-
-**Open issues (2):**
-
-- [#58](https://github.com/mojzis/biston/issues/58) Suppress functions by name in config, e.g. every __init__ (11d)
-- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (163d)
-
-
 
 
 ---
