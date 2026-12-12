@@ -1,6 +1,6 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-12-12 14:58:07 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 17 | **Open issues:** 10
+**Generated:** 2026-12-12 15:08:19 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 17 | **Open issues:** 10
 
 ---
 
@@ -10,13 +10,11 @@
 Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
 
 
-**Last commit:** `f45bc1ac` Don't report bodies that only store values on attributes (#69) (Mojzis, 2026-12-12 14:55:37+00:00)
+**Last commit:** `f45636b0` Release v0.7.10 (mojzis, 2026-12-12 15:02:01+00:00)
 
 
-> ⚠️ **Untagged release:** main has 1 commit without a tag.
 
-
-**CI:** UNKNOWN
+**CI:** PASS
 
 
 **Open PRs (1):** [#59](https://github.com/mojzis/biston/pull/59)
