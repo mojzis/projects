@@ -1,6 +1,40 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-12-13 18:49:23 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 16 | **Open issues:** 10
+**Generated:** 2026-12-13 20:35:35 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 16 | **Open issues:** 10
+
+---
+
+
+## [planes](https://github.com/mojzis/planes)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
+
+
+**Last commit:** `47116846` Decision 0006: how to add planes in batches (#23) (Mojzis, 2026-12-13 18:50:22+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [projects](https://github.com/mojzis/projects)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
+
+
+**Last commit:** `17a95fd6` Ignore alma in cross-repo work (obsolete, not archived yet) (#39) (Mojzis, 2026-12-12 10:53:48+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
+
 
 ---
 
@@ -28,23 +62,6 @@ Python | ★4 | 0 issues | [Pages](https://mojzis.github.io/introspect/)
 ---
 
 
-## [planes](https://github.com/mojzis/planes)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
-
-
-**Last commit:** `217f8fda` Add the Glider lab: four Albatross gliders that each change one thing (#16) (Mojzis, 2026-12-13 18:46:14+00:00)
-
-
-
-**CI:** UNKNOWN
-
-
-
-
----
-
-
 ## [aesop](https://github.com/mojzis/aesop)
 
 CSS | ★0 | 0 issues | [Pages](https://mojzis.github.io/aesop/)
@@ -55,23 +72,6 @@ CSS | ★0 | 0 issues | [Pages](https://mojzis.github.io/aesop/)
 
 
 **CI:** PASS
-
-
-
-
----
-
-
-## [projects](https://github.com/mojzis/projects)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
-
-
-**Last commit:** `17a95fd6` Ignore alma in cross-repo work (obsolete, not archived yet) (#39) (Mojzis, 2026-12-12 10:53:48+00:00)
-
-
-
-**CI:** UNKNOWN
 
 
 
@@ -255,7 +255,7 @@ Rust | ★0 | 3 issues | [Pages](https://mojzis.github.io/zorilla/)
 
 **Open issues (3):**
 
-- [#54](https://github.com/mojzis/zorilla/issues/54) ZR005 flags "/>" (any literal starting with "/") as an absolute path (6d)
+- [#54](https://github.com/mojzis/zorilla/issues/54) ZR005 flags "/>" (any literal starting with "/") as an absolute path (7d)
 - [#26](https://github.com/mojzis/zorilla/issues/26) Investigate suppression clutter and document stable multiline placement (91d)
 - [#23](https://github.com/mojzis/zorilla/issues/23) ZR004: make assertion-count policy practical for cohesive contract tests (91d)
 
