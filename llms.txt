@@ -1,6 +1,6 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-12-13 15:50:40 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 16 | **Open issues:** 10
+**Generated:** 2026-12-13 18:49:23 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 16 | **Open issues:** 10
 
 ---
 
@@ -10,11 +10,11 @@
 Python | ★4 | 0 issues | [Pages](https://mojzis.github.io/introspect/)
 
 
-**Last commit:** `7915e8b5` Release v0.3.12 (mojzis, 2026-12-13 15:47:58+00:00)
+**Last commit:** `a509f69d` Release v0.3.13 (mojzis, 2026-12-13 18:46:21+00:00)
 
 
 
-**CI:** UNKNOWN
+**CI:** PASS
 
 
 **Open PRs (2):** [#85](https://github.com/mojzis/introspect/pull/85), [#48](https://github.com/mojzis/introspect/pull/48)
@@ -23,6 +23,57 @@ Python | ★4 | 0 issues | [Pages](https://mojzis.github.io/introspect/)
 
 
 **Orphan branches (5):** `claude/pypi-description-missing-9i4win`, `claude/terminal-ui-redesign`, `claude/tokenscape-v1`, `ideas`, `wip/exe-vm-2026-11-15`
+
+
+---
+
+
+## [planes](https://github.com/mojzis/planes)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
+
+
+**Last commit:** `217f8fda` Add the Glider lab: four Albatross gliders that each change one thing (#16) (Mojzis, 2026-12-13 18:46:14+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
+
+
+---
+
+
+## [aesop](https://github.com/mojzis/aesop)
+
+CSS | ★0 | 0 issues | [Pages](https://mojzis.github.io/aesop/)
+
+
+**Last commit:** `5ed317f5` Merge pull request #14 from mojzis/home-news-below-tools (Mojzis, 2026-12-13 16:18:10+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [projects](https://github.com/mojzis/projects)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
+
+
+**Last commit:** `17a95fd6` Ignore alma in cross-repo work (obsolete, not archived yet) (#39) (Mojzis, 2026-12-12 10:53:48+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
 
 
 ---
@@ -62,23 +113,6 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
 
 
 **Orphan branches (1):** `wip/2026-09-19`
-
-
----
-
-
-## [projects](https://github.com/mojzis/projects)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
-
-
-**Last commit:** `17a95fd6` Ignore alma in cross-repo work (obsolete, not archived yet) (#39) (Mojzis, 2026-12-12 10:53:48+00:00)
-
-
-
-**CI:** UNKNOWN
-
-
 
 
 ---
@@ -390,23 +424,6 @@ JavaScript | ★0 | 0 issues
 ---
 
 
-## [planes](https://github.com/mojzis/planes)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
-
-
-**Last commit:** `825a4a12` Update playwright requirement from >=1.65.2 to >=1.65.3 (#11) (dependabot[bot], 2026-12-12 09:32:44+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
 ## [bounceflow](https://github.com/mojzis/bounceflow)
 
 JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/bounceflow/)
@@ -571,23 +588,6 @@ Python | ★0 | 0 issues
 
 
 **Last commit:** `12718252` Bump gerenuk to 0.5.10 (#5) (Mojzis, 2026-11-30 11:08:14+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [aesop](https://github.com/mojzis/aesop)
-
-CSS | ★0 | 0 issues | [Pages](https://mojzis.github.io/aesop/)
-
-
-**Last commit:** `a5df4cea` Bump gerenuk to 0.5.10 (#13) (Mojzis, 2026-11-30 11:07:58+00:00)
 
 
 
