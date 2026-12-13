@@ -1,6 +1,68 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-12-12 21:15:19 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 16 | **Open issues:** 10
+**Generated:** 2026-12-13 15:50:40 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 16 | **Open issues:** 10
+
+---
+
+
+## [introspect](https://github.com/mojzis/introspect)
+
+Python | ★4 | 0 issues | [Pages](https://mojzis.github.io/introspect/)
+
+
+**Last commit:** `7915e8b5` Release v0.3.12 (mojzis, 2026-12-13 15:47:58+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
+**Open PRs (2):** [#85](https://github.com/mojzis/introspect/pull/85), [#48](https://github.com/mojzis/introspect/pull/48)
+
+
+
+
+**Orphan branches (5):** `claude/pypi-description-missing-9i4win`, `claude/terminal-ui-redesign`, `claude/tokenscape-v1`, `ideas`, `wip/exe-vm-2026-11-15`
+
+
+---
+
+
+## [imgen](https://github.com/mojzis/imgen)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `f9a9ccad` Add Gemini API backend for Nano Banana 3 (#25) (Mojzis, 2026-12-13 11:43:13+00:00)
+
+
+> ⚠️ **Untagged release:** main has 2 commits without a tag.
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [newsparser](https://github.com/mojzis/newsparser)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
+
+
+**Last commit:** `a05e9acf` Evaluator: move to Claude Haiku 5.5 / Sonnet 5.5, record actual model (mojzis, 2026-11-21 21:40:29+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+**Orphan branches (1):** `wip/2026-09-19`
+
 
 ---
 
@@ -37,26 +99,7 @@ Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
 
 **Open issues (1):**
 
-- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (164d)
-
-
-
-
----
-
-
-## [imgen](https://github.com/mojzis/imgen)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `772ca65b` Make vulnerability scan and parallel checks fail on findings (#24) (Mojzis, 2026-12-12 10:23:36+00:00)
-
-
-> ⚠️ **Untagged release:** main has 1 commit without a tag.
-
-
-**CI:** PASS
+- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (165d)
 
 
 
@@ -82,43 +125,14 @@ Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
 
 **Open issues (3):**
 
-- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (5d)
-- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (177d)
-- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (177d)
+- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (6d)
+- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (178d)
+- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (178d)
 
 
 
 
 **Orphan branches (3):** `bumpver`, `claude/inspiring-planck-oq7q47`, `claude/inspiring-thompson-b63rfp`
-
-
----
-
-
-## [introspect](https://github.com/mojzis/introspect)
-
-Python | ★3 | 1 issues | [Pages](https://mojzis.github.io/introspect/)
-
-
-**Last commit:** `9abe3871` Release v0.3.11 (mojzis, 2026-12-12 10:01:22+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#85](https://github.com/mojzis/introspect/pull/85), [#48](https://github.com/mojzis/introspect/pull/48)
-
-
-
-**Open issues (1):**
-
-- [#119](https://github.com/mojzis/introspect/issues/119) materialize fails on recent Claude Code logs: wide nested fields make read_json_auto collapse to MAP (or OOM) (15d)
-
-
-
-
-**Orphan branches (5):** `claude/pypi-description-missing-9i4win`, `claude/terminal-ui-redesign`, `claude/tokenscape-v1`, `ideas`, `wip/exe-vm-2026-11-15`
 
 
 ---
@@ -208,8 +222,8 @@ Rust | ★0 | 3 issues | [Pages](https://mojzis.github.io/zorilla/)
 **Open issues (3):**
 
 - [#54](https://github.com/mojzis/zorilla/issues/54) ZR005 flags "/>" (any literal starting with "/") as an absolute path (6d)
-- [#26](https://github.com/mojzis/zorilla/issues/26) Investigate suppression clutter and document stable multiline placement (90d)
-- [#23](https://github.com/mojzis/zorilla/issues/23) ZR004: make assertion-count policy practical for cohesive contract tests (90d)
+- [#26](https://github.com/mojzis/zorilla/issues/26) Investigate suppression clutter and document stable multiline placement (91d)
+- [#23](https://github.com/mojzis/zorilla/issues/23) ZR004: make assertion-count policy practical for cohesive contract tests (91d)
 
 
 
@@ -305,7 +319,7 @@ Rust | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (0d)
+- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (1d)
 
 
 
@@ -331,7 +345,7 @@ Python | ★0 | 1 issues | [Pages](https://mojzis.github.io/orch/)
 
 **Open issues (1):**
 
-- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (23d)
+- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (24d)
 
 
 
@@ -430,29 +444,9 @@ HTML | ★0 | 0 issues | [Pages](https://mojzis.github.io/model-comparison/)
 ---
 
 
-## [newsparser](https://github.com/mojzis/newsparser)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
-
-
-**Last commit:** `a05e9acf` Evaluator: move to Claude Haiku 5.5 / Sonnet 5.5, record actual model (mojzis, 2026-11-21 21:40:29+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
-**Orphan branches (1):** `wip/2026-09-19`
-
-
----
-
-
 ## [deedum](https://github.com/mojzis/deedum)
 
-Python | ★0 | 0 issues
+Python | ★0 | 1 issues
 
 
 **Last commit:** `1c2fc1a9` Slide decks from markdown (template: slides.html) (#5) (Mojzis, 2026-12-08 22:36:33+00:00)
@@ -463,6 +457,12 @@ Python | ★0 | 0 issues
 
 
 **Open PRs (1):** [#6](https://github.com/mojzis/deedum/pull/6)
+
+
+
+**Open issues (1):**
+
+- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (0d)
 
 
 
@@ -533,7 +533,7 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/sketchpy/)
 
 
 
-**CI: FAIL** (npm_and_yarn in /. - Update #1763789362)
+**CI:** PASS
 
 
 **Open PRs (9):** [#82](https://github.com/mojzis/sketchpy/pull/82), [#81](https://github.com/mojzis/sketchpy/pull/81), [#80](https://github.com/mojzis/sketchpy/pull/80), [#79](https://github.com/mojzis/sketchpy/pull/79), [#78](https://github.com/mojzis/sketchpy/pull/78), [#77](https://github.com/mojzis/sketchpy/pull/77), [#76](https://github.com/mojzis/sketchpy/pull/76), [#75](https://github.com/mojzis/sketchpy/pull/75), [#65](https://github.com/mojzis/sketchpy/pull/65)
