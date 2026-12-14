@@ -10,7 +10,8 @@
 #      the new version, and `uv lock --upgrade-package <tool>` when uv.lock is
 #      tracked. Lock bump only for bare specs like "biston" and for runtime
 #      deps under [project] (a published package's floor is its own promise)
-#   3. run the repo's tests locally (`uv run poe check`, else `uv run pytest`)
+#   3. run the repo's tests locally (`uv run poe check`, else `uv run pytest`),
+#      after `uv sync --all-extras --all-groups`
 #   4. push, open a PR
 #   5. wait for the PR's CI, squash-merge when green
 #
@@ -234,7 +235,10 @@ bump_one() {
     fi
     if [[ ${#test_cmd[@]} -gt 0 ]]; then
       say "TEST        $r: ${test_cmd[*]}"
-      if ! (cd "$dir" && env -u VIRTUAL_ENV "${test_cmd[@]}") >>"$log" 2>&1; then
+      # Install every extra and group first, as our CIs do: tests of optional
+      # features (e.g. braindump's fastapi web extra) fail to import otherwise.
+      if ! (cd "$dir" && env -u VIRTUAL_ENV uv sync -q --all-extras --all-groups \
+              && env -u VIRTUAL_ENV "${test_cmd[@]}") >>"$log" 2>&1; then
         say "TEST-FAIL   $r ($summary) -> $log"
         return 0
       fi
