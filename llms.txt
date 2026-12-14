@@ -1,6 +1,288 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-12-14 00:15:11 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 19 | **Open issues:** 11
+**Generated:** 2026-12-14 21:34:39 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 41 | **Open issues:** 12
+
+---
+
+
+## [zorilla](https://github.com/mojzis/zorilla)
+
+Rust | ★0 | 3 issues | [Pages](https://mojzis.github.io/zorilla/)
+
+
+**Last commit:** `9136c793` Release v0.2.10 (mojzis, 2026-12-14 21:08:03+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#68](https://github.com/mojzis/zorilla/pull/68), [#67](https://github.com/mojzis/zorilla/pull/67)
+
+
+
+**Open issues (3):**
+
+- [#54](https://github.com/mojzis/zorilla/issues/54) ZR005 flags "/>" (any literal starting with "/") as an absolute path (8d)
+- [#26](https://github.com/mojzis/zorilla/issues/26) Investigate suppression clutter and document stable multiline placement (92d)
+- [#23](https://github.com/mojzis/zorilla/issues/23) ZR004: make assertion-count policy practical for cohesive contract tests (92d)
+
+
+
+
+---
+
+
+## [comicforge](https://github.com/mojzis/comicforge)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/comicforge/)
+
+
+**Last commit:** `5be3ed5b` Release v0.2.13 (mojzis, 2026-12-14 21:08:50+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [lepisma](https://github.com/mojzis/lepisma)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `5f2c2380` Release v0.1.10 (mojzis, 2026-12-14 21:08:42+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [relnotes](https://github.com/mojzis/relnotes)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `3b112f42` Release v0.1.3 (mojzis, 2026-12-14 21:08:35+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [typer-agentic](https://github.com/mojzis/typer-agentic)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `f776b7ee` Release v0.1.13 (mojzis, 2026-12-14 21:08:27+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [imgen](https://github.com/mojzis/imgen)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `30d45f28` Release v0.1.9 (mojzis, 2026-12-14 21:08:20+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#28](https://github.com/mojzis/imgen/pull/28), [#27](https://github.com/mojzis/imgen/pull/27)
+
+
+
+
+---
+
+
+## [madoqua](https://github.com/mojzis/madoqua)
+
+Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/madoqua/)
+
+
+**Last commit:** `3e866f51` Release v0.2.15 (mojzis, 2026-12-14 21:08:13+00:00)
+
+
+
+**CI:** PASS
+
+
+
+**Open issues (1):**
+
+- [#40](https://github.com/mojzis/madoqua/issues/40) Warn when a step nears its timeout_s, and hint at how to find the slow part (0d)
+
+
+
+
+---
+
+
+## [talkshape](https://github.com/mojzis/talkshape)
+
+JavaScript | ★0 | 0 issues
+
+
+**Last commit:** `744fe729` Bump the minor-and-patch group across 1 directory with 2 updates (#24) (dependabot[bot], 2026-12-12 09:33:27+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#25](https://github.com/mojzis/talkshape/pull/25)
+
+
+
+
+**Orphan branches (1):** `wip/exe-vm-2026-11-15`
+
+
+---
+
+
+## [deedum](https://github.com/mojzis/deedum)
+
+Python | ★0 | 1 issues
+
+
+**Last commit:** `5e139e26` Burst-of-saves test: assert coalescing, not batch count (#13) (Mojzis, 2026-12-14 05:47:43+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#11](https://github.com/mojzis/deedum/pull/11)
+
+
+
+**Open issues (1):**
+
+- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (1d)
+
+
+
+
+---
+
+
+## [braindump](https://github.com/mojzis/braindump)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/braindump/)
+
+
+**Last commit:** `cecb5b90` Bump zorilla to 0.2.9 (#121) (Mojzis, 2026-12-14 00:16:25+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (10):** [#131](https://github.com/mojzis/braindump/pull/131), [#130](https://github.com/mojzis/braindump/pull/130), [#129](https://github.com/mojzis/braindump/pull/129), [#128](https://github.com/mojzis/braindump/pull/128), [#127](https://github.com/mojzis/braindump/pull/127), [#126](https://github.com/mojzis/braindump/pull/126), [#125](https://github.com/mojzis/braindump/pull/125), [#124](https://github.com/mojzis/braindump/pull/124), [#123](https://github.com/mojzis/braindump/pull/123), [#122](https://github.com/mojzis/braindump/pull/122)
+
+
+
+
+---
+
+
+## [ty-find](https://github.com/mojzis/ty-find)
+
+Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
+
+
+**Last commit:** `0a687a41` Release v0.5.7 (mojzis, 2026-12-12 09:59:22+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#177](https://github.com/mojzis/ty-find/pull/177), [#143](https://github.com/mojzis/ty-find/pull/143)
+
+
+
+**Open issues (3):**
+
+- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (7d)
+- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (179d)
+- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (179d)
+
+
+
+
+**Orphan branches (3):** `bumpver`, `claude/inspiring-planck-oq7q47`, `claude/inspiring-thompson-b63rfp`
+
+
+---
+
+
+## [introspect](https://github.com/mojzis/introspect)
+
+Python | ★4 | 0 issues | [Pages](https://mojzis.github.io/introspect/)
+
+
+**Last commit:** `26322bed` Release v0.3.14 (mojzis, 2026-12-14 09:41:29+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (3):** [#124](https://github.com/mojzis/introspect/pull/124), [#85](https://github.com/mojzis/introspect/pull/85), [#48](https://github.com/mojzis/introspect/pull/48)
+
+
+
+
+**Orphan branches (5):** `claude/pypi-description-missing-9i4win`, `claude/terminal-ui-redesign`, `claude/tokenscape-v1`, `ideas`, `wip/exe-vm-2026-11-15`
+
+
+---
+
+
+## [gerenuk](https://github.com/mojzis/gerenuk)
+
+Rust | ★0 | 0 issues | [Pages](https://mojzis.github.io/gerenuk/)
+
+
+**Last commit:** `93e7979a` Release v0.5.11 (mojzis, 2026-12-12 10:00:15+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#51](https://github.com/mojzis/gerenuk/pull/51)
+
+
+
 
 ---
 
@@ -14,18 +296,64 @@ Python | ★0 | 1 issues | [Pages](https://mojzis.github.io/orch/)
 
 
 
-**CI:** UNKNOWN
+**CI:** PASS
 
 
-**Open PRs (1):** [#10](https://github.com/mojzis/orch/pull/10)
+**Open PRs (2):** [#22](https://github.com/mojzis/orch/pull/22), [#10](https://github.com/mojzis/orch/pull/10)
 
 
 
 **Open issues (1):**
 
-- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (24d)
+- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (25d)
 
 
+
+
+---
+
+
+## [biston](https://github.com/mojzis/biston)
+
+Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
+
+
+**Last commit:** `f45636b0` Release v0.7.10 (mojzis, 2026-12-12 15:02:01+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#70](https://github.com/mojzis/biston/pull/70)
+
+
+
+**Open issues (1):**
+
+- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (166d)
+
+
+
+
+---
+
+
+## [newsparser](https://github.com/mojzis/newsparser)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
+
+
+**Last commit:** `a05e9acf` Evaluator: move to Claude Haiku 5.5 / Sonnet 5.5, record actual model (mojzis, 2026-11-21 21:40:29+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+**Orphan branches (1):** `wip/2026-09-19`
 
 
 ---
@@ -43,9 +371,58 @@ Python | ★0 | 0 issues
 **CI:** PASS
 
 
+**Open PRs (1):** [#16](https://github.com/mojzis/python-template/pull/16)
+
+
 
 
 **Orphan branches (1):** `claude/update-deps-clauding`
+
+
+---
+
+
+## [planes](https://github.com/mojzis/planes)
+
+Python | ★0 | 1 issues | [Pages](https://mojzis.github.io/planes/)
+
+
+**Last commit:** `d8249b0a` Bump zorilla to 0.2.9 (#27) (Mojzis, 2026-12-14 00:12:47+00:00)
+
+
+
+**CI: FAIL** (CI)
+
+
+**Open PRs (3):** [#29](https://github.com/mojzis/planes/pull/29), [#28](https://github.com/mojzis/planes/pull/28), [#26](https://github.com/mojzis/planes/pull/26)
+
+
+
+**Open issues (1):**
+
+- [#25](https://github.com/mojzis/planes/issues/25) Show each plane's folding video on its page (0d)
+
+
+
+
+---
+
+
+## [bounceflow](https://github.com/mojzis/bounceflow)
+
+JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/bounceflow/)
+
+
+**Last commit:** `4596c512` Bump the minor-and-patch group across 1 directory with 4 updates (#19) (dependabot[bot], 2026-12-12 09:29:23+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#20](https://github.com/mojzis/bounceflow/pull/20)
+
+
 
 
 ---
@@ -61,6 +438,94 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
 
 
 **CI:** UNKNOWN
+
+
+**Open PRs (1):** [#41](https://github.com/mojzis/projects/pull/41)
+
+
+
+
+---
+
+
+## [clauding](https://github.com/mojzis/clauding)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/clauding/)
+
+
+**Last commit:** `2d9ef8d3` Bump zorilla to 0.2.9 (#8) (Mojzis, 2026-12-14 00:14:15+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [catpin](https://github.com/mojzis/catpin)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `63b93286` Bump zorilla to 0.2.9 (#6) (Mojzis, 2026-12-14 00:14:11+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [aesop](https://github.com/mojzis/aesop)
+
+CSS | ★0 | 0 issues | [Pages](https://mojzis.github.io/aesop/)
+
+
+**Last commit:** `7a86c4e0` Bump zorilla to 0.2.9 (#15) (Mojzis, 2026-12-14 00:14:06+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [trains-de](https://github.com/mojzis/trains-de)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/trains-de/)
+
+
+**Last commit:** `813186cb` Bump zorilla to 0.2.9 (#8) (Mojzis, 2026-12-14 00:13:24+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [saints-calendar](https://github.com/mojzis/saints-calendar)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/saints-calendar/)
+
+
+**Last commit:** `46b045fd` Bump zorilla to 0.2.9 (#15) (Mojzis, 2026-12-14 00:13:15+00:00)
+
+
+
+**CI:** PASS
 
 
 
@@ -97,79 +562,9 @@ Python | ★0 | 0 issues
 
 
 
-**CI:** UNKNOWN
-
-
-
-
----
-
-
-## [planes](https://github.com/mojzis/planes)
-
-Python | ★0 | 1 issues | [Pages](https://mojzis.github.io/planes/)
-
-
-**Last commit:** `d8249b0a` Bump zorilla to 0.2.9 (#27) (Mojzis, 2026-12-14 00:12:47+00:00)
-
-
-
-**CI:** UNKNOWN
-
-
-**Open PRs (1):** [#26](https://github.com/mojzis/planes/pull/26)
-
-
-
-**Open issues (1):**
-
-- [#25](https://github.com/mojzis/planes/issues/25) Show each plane's folding video on its page (0d)
-
-
-
-
----
-
-
-## [lepisma](https://github.com/mojzis/lepisma)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `1697c359` Bump zorilla to 0.2.9 (#21) (Mojzis, 2026-12-14 00:12:36+00:00)
-
-
-> ⚠️ **Untagged release:** main has 1 commit without a tag.
-
-
 **CI:** PASS
 
 
-
-
----
-
-
-## [introspect](https://github.com/mojzis/introspect)
-
-Python | ★4 | 0 issues | [Pages](https://mojzis.github.io/introspect/)
-
-
-**Last commit:** `04d4b6ea` Bump zorilla to 0.2.9 (#123) (Mojzis, 2026-12-14 00:12:26+00:00)
-
-
-> ⚠️ **Untagged release:** main has 1 commit without a tag.
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#85](https://github.com/mojzis/introspect/pull/85), [#48](https://github.com/mojzis/introspect/pull/48)
-
-
-
-
-**Orphan branches (5):** `claude/pypi-description-missing-9i4win`, `claude/terminal-ui-redesign`, `claude/tokenscape-v1`, `ideas`, `wip/exe-vm-2026-11-15`
 
 
 ---
@@ -198,338 +593,12 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/happytube/)
 ---
 
 
-## [imgen](https://github.com/mojzis/imgen)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `4e51004b` Bump zorilla to 0.2.9 (#26) (Mojzis, 2026-12-14 00:12:17+00:00)
-
-
-> ⚠️ **Untagged release:** main has 1 commit without a tag.
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [deedum](https://github.com/mojzis/deedum)
-
-Python | ★0 | 1 issues
-
-
-**Last commit:** `b572a911` Bump zorilla to 0.2.9 (#10) (Mojzis, 2026-12-14 00:12:07+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#6](https://github.com/mojzis/deedum/pull/6)
-
-
-
-**Open issues (1):**
-
-- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (0d)
-
-
-
-
----
-
-
-## [comicforge](https://github.com/mojzis/comicforge)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/comicforge/)
-
-
-**Last commit:** `04561e9b` Bump zorilla to 0.2.9 (#28) (Mojzis, 2026-12-14 00:12:01+00:00)
-
-
-> ⚠️ **Untagged release:** main has 1 commit without a tag.
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [typer-agentic](https://github.com/mojzis/typer-agentic)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `cc998b9a` Bump zorilla to 0.2.9 (#18) (Mojzis, 2026-12-14 00:13:29+00:00)
-
-
-> ⚠️ **Untagged release:** main has 1 commit without a tag.
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [trains-de](https://github.com/mojzis/trains-de)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/trains-de/)
-
-
-**Last commit:** `813186cb` Bump zorilla to 0.2.9 (#8) (Mojzis, 2026-12-14 00:13:24+00:00)
-
-
-
-**CI:** UNKNOWN
-
-
-
-
----
-
-
-## [saints-calendar](https://github.com/mojzis/saints-calendar)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/saints-calendar/)
-
-
-**Last commit:** `46b045fd` Bump zorilla to 0.2.9 (#15) (Mojzis, 2026-12-14 00:13:15+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [relnotes](https://github.com/mojzis/relnotes)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `417ca2ff` Bump zorilla to 0.2.9 (#2) (Mojzis, 2026-12-14 00:13:10+00:00)
-
-
-> ⚠️ **Untagged release:** main has 1 commit without a tag.
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [clauding](https://github.com/mojzis/clauding)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/clauding/)
-
-
-**Last commit:** `8c096b72` Evolving: repo-backed Claude project (#7) (Mojzis, 2026-12-06 10:57:28+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#8](https://github.com/mojzis/clauding/pull/8)
-
-
-
-
----
-
-
-## [catpin](https://github.com/mojzis/catpin)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `12718252` Bump gerenuk to 0.5.10 (#5) (Mojzis, 2026-11-30 11:08:14+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#6](https://github.com/mojzis/catpin/pull/6)
-
-
-
-
----
-
-
-## [aesop](https://github.com/mojzis/aesop)
-
-CSS | ★0 | 0 issues | [Pages](https://mojzis.github.io/aesop/)
-
-
-**Last commit:** `7a86c4e0` Bump zorilla to 0.2.9 (#15) (Mojzis, 2026-12-14 00:14:06+00:00)
-
-
-
-**CI:** UNKNOWN
-
-
-
-
----
-
-
-## [zorilla](https://github.com/mojzis/zorilla)
-
-Rust | ★0 | 3 issues | [Pages](https://mojzis.github.io/zorilla/)
-
-
-**Last commit:** `2c0109d2` Release v0.2.9 (mojzis, 2026-12-13 23:55:50+00:00)
-
-
-
-**CI:** PASS
-
-
-
-**Open issues (3):**
-
-- [#54](https://github.com/mojzis/zorilla/issues/54) ZR005 flags "/>" (any literal starting with "/") as an absolute path (7d)
-- [#26](https://github.com/mojzis/zorilla/issues/26) Investigate suppression clutter and document stable multiline placement (91d)
-- [#23](https://github.com/mojzis/zorilla/issues/23) ZR004: make assertion-count policy practical for cohesive contract tests (91d)
-
-
-
-
----
-
-
-## [newsparser](https://github.com/mojzis/newsparser)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
-
-
-**Last commit:** `a05e9acf` Evaluator: move to Claude Haiku 5.5 / Sonnet 5.5, record actual model (mojzis, 2026-11-21 21:40:29+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
-**Orphan branches (1):** `wip/2026-09-19`
-
-
----
-
-
-## [biston](https://github.com/mojzis/biston)
-
-Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
-
-
-**Last commit:** `f45636b0` Release v0.7.10 (mojzis, 2026-12-12 15:02:01+00:00)
-
-
-
-**CI:** PASS
-
-
-
-**Open issues (1):**
-
-- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (165d)
-
-
-
-
----
-
-
-## [ty-find](https://github.com/mojzis/ty-find)
-
-Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
-
-
-**Last commit:** `0a687a41` Release v0.5.7 (mojzis, 2026-12-12 09:59:22+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#176](https://github.com/mojzis/ty-find/pull/176), [#143](https://github.com/mojzis/ty-find/pull/143)
-
-
-
-**Open issues (3):**
-
-- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (7d)
-- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (178d)
-- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (178d)
-
-
-
-
-**Orphan branches (3):** `bumpver`, `claude/inspiring-planck-oq7q47`, `claude/inspiring-thompson-b63rfp`
-
-
----
-
-
-## [gerenuk](https://github.com/mojzis/gerenuk)
-
-Rust | ★0 | 0 issues | [Pages](https://mojzis.github.io/gerenuk/)
-
-
-**Last commit:** `93e7979a` Release v0.5.11 (mojzis, 2026-12-12 10:00:15+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
 ## [pycoati](https://github.com/mojzis/pycoati)
 
 Rust | ★1 | 0 issues | [Pages](https://mojzis.github.io/pycoati/)
 
 
 **Last commit:** `65728028` Release v0.2.19 (mojzis, 2026-12-12 10:00:04+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [madoqua](https://github.com/mojzis/madoqua)
-
-Rust | ★0 | 0 issues | [Pages](https://mojzis.github.io/madoqua/)
-
-
-**Last commit:** `e4b9d2f6` Release v0.2.14 (mojzis, 2026-12-12 09:59:54+00:00)
 
 
 
@@ -578,61 +647,7 @@ Rust | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (1d)
-
-
-
-
----
-
-
-## [braindump](https://github.com/mojzis/braindump)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/braindump/)
-
-
-**Last commit:** `5d10cef4` Update mkdocs-llmstxt requirement from >=0.5.0 to >=0.5.1 (#107) (dependabot[bot], 2026-12-12 09:34:14+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [talkshape](https://github.com/mojzis/talkshape)
-
-JavaScript | ★0 | 0 issues
-
-
-**Last commit:** `744fe729` Bump the minor-and-patch group across 1 directory with 2 updates (#24) (dependabot[bot], 2026-12-12 09:33:27+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
-**Orphan branches (1):** `wip/exe-vm-2026-11-15`
-
-
----
-
-
-## [bounceflow](https://github.com/mojzis/bounceflow)
-
-JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/bounceflow/)
-
-
-**Last commit:** `4596c512` Bump the minor-and-patch group across 1 directory with 4 updates (#19) (dependabot[bot], 2026-12-12 09:29:23+00:00)
-
-
-
-**CI:** PASS
+- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (2d)
 
 
 
@@ -666,7 +681,7 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/sketchpy/)
 
 
 
-**CI:** PASS
+**CI: FAIL** (npm_and_yarn in /. - Update #1787621169)
 
 
 **Open PRs (9):** [#82](https://github.com/mojzis/sketchpy/pull/82), [#81](https://github.com/mojzis/sketchpy/pull/81), [#80](https://github.com/mojzis/sketchpy/pull/80), [#79](https://github.com/mojzis/sketchpy/pull/79), [#78](https://github.com/mojzis/sketchpy/pull/78), [#77](https://github.com/mojzis/sketchpy/pull/77), [#76](https://github.com/mojzis/sketchpy/pull/76), [#75](https://github.com/mojzis/sketchpy/pull/75), [#65](https://github.com/mojzis/sketchpy/pull/65)
