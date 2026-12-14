@@ -1,22 +1,51 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-12-13 20:35:35 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 16 | **Open issues:** 10
+**Generated:** 2026-12-14 00:15:11 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 19 | **Open issues:** 11
 
 ---
 
 
-## [planes](https://github.com/mojzis/planes)
+## [orch](https://github.com/mojzis/orch)
 
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
+Python | ★0 | 1 issues | [Pages](https://mojzis.github.io/orch/)
 
 
-**Last commit:** `47116846` Decision 0006: how to add planes in batches (#23) (Mojzis, 2026-12-13 18:50:22+00:00)
+**Last commit:** `dc9ee395` Bump zorilla to 0.2.9 (#21) (Mojzis, 2026-12-14 00:13:05+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
+**Open PRs (1):** [#10](https://github.com/mojzis/orch/pull/10)
+
+
+
+**Open issues (1):**
+
+- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (24d)
+
+
+
+
+---
+
+
+## [python-template](https://github.com/mojzis/python-template)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `eca2d156` Bump zorilla to 0.2.9 (#15) (Mojzis, 2026-12-14 00:13:01+00:00)
 
 
 
 **CI:** PASS
 
 
+
+
+**Orphan branches (1):** `claude/update-deps-clauding`
 
 
 ---
@@ -27,11 +56,93 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
 Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
 
 
-**Last commit:** `17a95fd6` Ignore alma in cross-repo work (obsolete, not archived yet) (#39) (Mojzis, 2026-12-12 10:53:48+00:00)
+**Last commit:** `d7b615ec` Bump zorilla to 0.2.9 (#40) (Mojzis, 2026-12-14 00:12:56+00:00)
 
 
 
 **CI:** UNKNOWN
+
+
+
+
+---
+
+
+## [model-comparison](https://github.com/mojzis/model-comparison)
+
+HTML | ★0 | 0 issues | [Pages](https://mojzis.github.io/model-comparison/)
+
+
+**Last commit:** `4b6d2be7` AA snapshot 2026-12-14 (github-actions[bot], 2026-12-14 00:12:52+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+**Orphan branches (2):** `claude/nifty-thompson-7so8pc`, `tool-bump/gerenuk-0.5.5_madoqua-0.2.8_pycoati-0.2.12`
+
+
+---
+
+
+## [podcast-template](https://github.com/mojzis/podcast-template)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `bdab11e7` Bump zorilla to 0.2.9 (#2) (Mojzis, 2026-12-14 00:12:52+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
+
+
+---
+
+
+## [planes](https://github.com/mojzis/planes)
+
+Python | ★0 | 1 issues | [Pages](https://mojzis.github.io/planes/)
+
+
+**Last commit:** `d8249b0a` Bump zorilla to 0.2.9 (#27) (Mojzis, 2026-12-14 00:12:47+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
+**Open PRs (1):** [#26](https://github.com/mojzis/planes/pull/26)
+
+
+
+**Open issues (1):**
+
+- [#25](https://github.com/mojzis/planes/issues/25) Show each plane's folding video on its page (0d)
+
+
+
+
+---
+
+
+## [lepisma](https://github.com/mojzis/lepisma)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `1697c359` Bump zorilla to 0.2.9 (#21) (Mojzis, 2026-12-14 00:12:36+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
 
 
 
@@ -44,8 +155,10 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
 Python | ★4 | 0 issues | [Pages](https://mojzis.github.io/introspect/)
 
 
-**Last commit:** `a509f69d` Release v0.3.13 (mojzis, 2026-12-13 18:46:21+00:00)
+**Last commit:** `04d4b6ea` Bump zorilla to 0.2.9 (#123) (Mojzis, 2026-12-14 00:12:26+00:00)
 
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
 
 
 **CI:** PASS
@@ -62,12 +175,135 @@ Python | ★4 | 0 issues | [Pages](https://mojzis.github.io/introspect/)
 ---
 
 
-## [aesop](https://github.com/mojzis/aesop)
+## [happytube](https://github.com/mojzis/happytube)
 
-CSS | ★0 | 0 issues | [Pages](https://mojzis.github.io/aesop/)
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/happytube/)
 
 
-**Last commit:** `5ed317f5` Merge pull request #14 from mojzis/home-news-below-tools (Mojzis, 2026-12-13 16:18:10+00:00)
+**Last commit:** `b4dd8c94` Bump zorilla to 0.2.9 (#22) (Mojzis, 2026-12-14 00:12:22+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#16](https://github.com/mojzis/happytube/pull/16)
+
+
+
+
+**Orphan branches (1):** `claude/create-plans-directory-011CUxT5BqRSHhhftYNsbD1y`
+
+
+---
+
+
+## [imgen](https://github.com/mojzis/imgen)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `4e51004b` Bump zorilla to 0.2.9 (#26) (Mojzis, 2026-12-14 00:12:17+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [deedum](https://github.com/mojzis/deedum)
+
+Python | ★0 | 1 issues
+
+
+**Last commit:** `b572a911` Bump zorilla to 0.2.9 (#10) (Mojzis, 2026-12-14 00:12:07+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#6](https://github.com/mojzis/deedum/pull/6)
+
+
+
+**Open issues (1):**
+
+- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (0d)
+
+
+
+
+---
+
+
+## [comicforge](https://github.com/mojzis/comicforge)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/comicforge/)
+
+
+**Last commit:** `04561e9b` Bump zorilla to 0.2.9 (#28) (Mojzis, 2026-12-14 00:12:01+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [typer-agentic](https://github.com/mojzis/typer-agentic)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `cc998b9a` Bump zorilla to 0.2.9 (#18) (Mojzis, 2026-12-14 00:13:29+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [trains-de](https://github.com/mojzis/trains-de)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/trains-de/)
+
+
+**Last commit:** `813186cb` Bump zorilla to 0.2.9 (#8) (Mojzis, 2026-12-14 00:13:24+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
+
+
+---
+
+
+## [saints-calendar](https://github.com/mojzis/saints-calendar)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/saints-calendar/)
+
+
+**Last commit:** `46b045fd` Bump zorilla to 0.2.9 (#15) (Mojzis, 2026-12-14 00:13:15+00:00)
 
 
 
@@ -79,18 +315,100 @@ CSS | ★0 | 0 issues | [Pages](https://mojzis.github.io/aesop/)
 ---
 
 
-## [imgen](https://github.com/mojzis/imgen)
+## [relnotes](https://github.com/mojzis/relnotes)
 
 Python | ★0 | 0 issues
 
 
-**Last commit:** `f9a9ccad` Add Gemini API backend for Nano Banana 3 (#25) (Mojzis, 2026-12-13 11:43:13+00:00)
+**Last commit:** `417ca2ff` Bump zorilla to 0.2.9 (#2) (Mojzis, 2026-12-14 00:13:10+00:00)
 
 
-> ⚠️ **Untagged release:** main has 2 commits without a tag.
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
 
 
 **CI:** PASS
+
+
+
+
+---
+
+
+## [clauding](https://github.com/mojzis/clauding)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/clauding/)
+
+
+**Last commit:** `8c096b72` Evolving: repo-backed Claude project (#7) (Mojzis, 2026-12-06 10:57:28+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#8](https://github.com/mojzis/clauding/pull/8)
+
+
+
+
+---
+
+
+## [catpin](https://github.com/mojzis/catpin)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `12718252` Bump gerenuk to 0.5.10 (#5) (Mojzis, 2026-11-30 11:08:14+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#6](https://github.com/mojzis/catpin/pull/6)
+
+
+
+
+---
+
+
+## [aesop](https://github.com/mojzis/aesop)
+
+CSS | ★0 | 0 issues | [Pages](https://mojzis.github.io/aesop/)
+
+
+**Last commit:** `7a86c4e0` Bump zorilla to 0.2.9 (#15) (Mojzis, 2026-12-14 00:14:06+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
+
+
+---
+
+
+## [zorilla](https://github.com/mojzis/zorilla)
+
+Rust | ★0 | 3 issues | [Pages](https://mojzis.github.io/zorilla/)
+
+
+**Last commit:** `2c0109d2` Release v0.2.9 (mojzis, 2026-12-13 23:55:50+00:00)
+
+
+
+**CI:** PASS
+
+
+
+**Open issues (3):**
+
+- [#54](https://github.com/mojzis/zorilla/issues/54) ZR005 flags "/>" (any literal starting with "/") as an absolute path (7d)
+- [#26](https://github.com/mojzis/zorilla/issues/26) Investigate suppression clutter and document stable multiline placement (91d)
+- [#23](https://github.com/mojzis/zorilla/issues/23) ZR004: make assertion-count policy practical for cohesive contract tests (91d)
 
 
 
@@ -159,7 +477,7 @@ Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
 
 **Open issues (3):**
 
-- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (6d)
+- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (7d)
 - [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (178d)
 - [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (178d)
 
@@ -167,99 +485,6 @@ Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
 
 
 **Orphan branches (3):** `bumpver`, `claude/inspiring-planck-oq7q47`, `claude/inspiring-thompson-b63rfp`
-
-
----
-
-
-## [lepisma](https://github.com/mojzis/lepisma)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `05a6adc8` Release v0.1.9 (mojzis, 2026-12-12 10:01:13+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [relnotes](https://github.com/mojzis/relnotes)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `a6beeb95` Release v0.1.2 (mojzis, 2026-12-12 10:01:05+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [comicforge](https://github.com/mojzis/comicforge)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/comicforge/)
-
-
-**Last commit:** `8e14ba70` Release v0.2.12 (mojzis, 2026-12-12 10:00:40+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [typer-agentic](https://github.com/mojzis/typer-agentic)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `16ffe9a9` Release v0.1.12 (mojzis, 2026-12-12 10:00:32+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [zorilla](https://github.com/mojzis/zorilla)
-
-Rust | ★0 | 3 issues | [Pages](https://mojzis.github.io/zorilla/)
-
-
-**Last commit:** `b3847662` Release v0.2.8 (mojzis, 2026-12-12 10:00:25+00:00)
-
-
-
-**CI:** PASS
-
-
-
-**Open issues (3):**
-
-- [#54](https://github.com/mojzis/zorilla/issues/54) ZR005 flags "/>" (any literal starting with "/") as an absolute path (7d)
-- [#26](https://github.com/mojzis/zorilla/issues/26) Investigate suppression clutter and document stable multiline placement (91d)
-- [#23](https://github.com/mojzis/zorilla/issues/23) ZR004: make assertion-count policy practical for cohesive contract tests (91d)
-
-
 
 
 ---
@@ -361,32 +586,6 @@ Rust | ★0 | 1 issues
 ---
 
 
-## [orch](https://github.com/mojzis/orch)
-
-Python | ★0 | 1 issues | [Pages](https://mojzis.github.io/orch/)
-
-
-**Last commit:** `faabb6e1` Update typer-agentic requirement from >=0.1.8 to >=0.1.11 (#12) (dependabot[bot], 2026-12-12 09:39:02+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#10](https://github.com/mojzis/orch/pull/10)
-
-
-
-**Open issues (1):**
-
-- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (24d)
-
-
-
-
----
-
-
 ## [braindump](https://github.com/mojzis/braindump)
 
 Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/braindump/)
@@ -441,95 +640,12 @@ JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/bounceflow/)
 ---
 
 
-## [model-comparison](https://github.com/mojzis/model-comparison)
-
-HTML | ★0 | 0 issues | [Pages](https://mojzis.github.io/model-comparison/)
-
-
-**Last commit:** `54b8cef2` AA snapshot 2026-12-12 (github-actions[bot], 2026-12-12 07:31:39+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
-**Orphan branches (2):** `claude/nifty-thompson-7so8pc`, `tool-bump/gerenuk-0.5.5_madoqua-0.2.8_pycoati-0.2.12`
-
-
----
-
-
-## [deedum](https://github.com/mojzis/deedum)
-
-Python | ★0 | 1 issues
-
-
-**Last commit:** `1c2fc1a9` Slide decks from markdown (template: slides.html) (#5) (Mojzis, 2026-12-08 22:36:33+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#6](https://github.com/mojzis/deedum/pull/6)
-
-
-
-**Open issues (1):**
-
-- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (0d)
-
-
-
-
----
-
-
-## [python-template](https://github.com/mojzis/python-template)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `1cba14ce` Upgrade dependencies, target Python 3.13, enable all ruff rules (#14) (Mojzis, 2026-12-08 07:24:43+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
-**Orphan branches (1):** `claude/update-deps-clauding`
-
-
----
-
-
 ## [bookmaker-review](https://github.com/mojzis/bookmaker-review)
 
 HTML | ★0 | 0 issues | [Pages](https://mojzis.github.io/bookmaker-review/)
 
 
 **Last commit:** `46956848` review panna-maria-domecek-ktery-cestoval 3a0f3db-dirty (mojzis, 2026-12-06 21:12:28+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [clauding](https://github.com/mojzis/clauding)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/clauding/)
-
-
-**Last commit:** `8c096b72` Evolving: repo-backed Claude project (#7) (Mojzis, 2026-12-06 10:57:28+00:00)
 
 
 
@@ -577,97 +693,6 @@ Rust | ★0 | 0 issues
 
 
 **Orphan branches (2):** `fix-stream-tool-calls`, `fix-tool-call-args`
-
-
----
-
-
-## [catpin](https://github.com/mojzis/catpin)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `12718252` Bump gerenuk to 0.5.10 (#5) (Mojzis, 2026-11-30 11:08:14+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [trains-de](https://github.com/mojzis/trains-de)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/trains-de/)
-
-
-**Last commit:** `e1d45186` Bump gerenuk to 0.5.10 (#7) (Mojzis, 2026-11-30 11:07:15+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [saints-calendar](https://github.com/mojzis/saints-calendar)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/saints-calendar/)
-
-
-**Last commit:** `b05d0edf` Bump gerenuk to 0.5.10 (#14) (Mojzis, 2026-11-30 11:07:04+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [podcast-template](https://github.com/mojzis/podcast-template)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `f9a6db03` Bump gerenuk to 0.5.10 (#1) (Mojzis, 2026-11-30 11:06:35+00:00)
-
-
-
-**CI:** UNKNOWN
-
-
-
-
----
-
-
-## [happytube](https://github.com/mojzis/happytube)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/happytube/)
-
-
-**Last commit:** `07fd8319` Bump gerenuk to 0.5.10 (#21) (Mojzis, 2026-11-30 11:06:02+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#16](https://github.com/mojzis/happytube/pull/16)
-
-
-
-
-**Orphan branches (1):** `claude/create-plans-directory-011CUxT5BqRSHhhftYNsbD1y`
 
 
 ---
