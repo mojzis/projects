@@ -60,7 +60,7 @@ dev = [
     "ruff>=0.15.11",
     "ty>=0.0.78",
     "ty-find>=0.5.5",
-    "zorilla>=0.2.6",
+    "zorilla>=0.2.9",
 ]
 
 [tool.madoqua]
