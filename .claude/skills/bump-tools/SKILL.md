@@ -36,7 +36,7 @@ tool versions.
 - Floors under `[project]` (runtime deps of a published package, e.g. gerenuk's
   `ty-find>=`) are never rewritten; only the lock moves there.
 - A tool's own repo is skipped for that tool.
-- Tests in a throwaway clone: `uv run poe check` if the repo defines it, else
+- Tests in a throwaway clone, after `uv sync --all-extras --all-groups`: `uv run poe check` if the repo defines it, else
   `uv run pytest -q`. A failure means no PR.
 - PR, then merge once the PR's checks are green. No PR checks: merges on the
   local test pass alone. Neither: left open.
