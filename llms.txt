@@ -1,6 +1,46 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-12-14 21:34:39 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 41 | **Open issues:** 12
+**Generated:** 2026-12-14 23:51:30 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 43 | **Open issues:** 12
+
+---
+
+
+## [typer-agentic](https://github.com/mojzis/typer-agentic)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `f776b7ee` Release v0.1.13 (mojzis, 2026-12-14 21:08:27+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#20](https://github.com/mojzis/typer-agentic/pull/20), [#19](https://github.com/mojzis/typer-agentic/pull/19)
+
+
+
+
+---
+
+
+## [projects](https://github.com/mojzis/projects)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
+
+
+**Last commit:** `d7b615ec` Bump zorilla to 0.2.9 (#40) (Mojzis, 2026-12-14 00:12:56+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
+**Open PRs (1):** [#41](https://github.com/mojzis/projects/pull/41)
+
+
+
 
 ---
 
@@ -73,23 +113,6 @@ Python | ★0 | 0 issues
 
 
 **Last commit:** `3b112f42` Release v0.1.3 (mojzis, 2026-12-14 21:08:35+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [typer-agentic](https://github.com/mojzis/typer-agentic)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `f776b7ee` Release v0.1.13 (mojzis, 2026-12-14 21:08:27+00:00)
 
 
 
@@ -231,7 +254,7 @@ Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
 
 **Open issues (3):**
 
-- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (7d)
+- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (8d)
 - [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (179d)
 - [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (179d)
 
@@ -400,7 +423,7 @@ Python | ★0 | 1 issues | [Pages](https://mojzis.github.io/planes/)
 
 **Open issues (1):**
 
-- [#25](https://github.com/mojzis/planes/issues/25) Show each plane's folding video on its page (0d)
+- [#25](https://github.com/mojzis/planes/issues/25) Show each plane's folding video on its page (1d)
 
 
 
@@ -421,26 +444,6 @@ JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/bounceflow/)
 
 
 **Open PRs (1):** [#20](https://github.com/mojzis/bounceflow/pull/20)
-
-
-
-
----
-
-
-## [projects](https://github.com/mojzis/projects)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
-
-
-**Last commit:** `d7b615ec` Bump zorilla to 0.2.9 (#40) (Mojzis, 2026-12-14 00:12:56+00:00)
-
-
-
-**CI:** UNKNOWN
-
-
-**Open PRs (1):** [#41](https://github.com/mojzis/projects/pull/41)
 
 
 
@@ -562,7 +565,7 @@ Python | ★0 | 0 issues
 
 
 
-**CI:** PASS
+**CI:** UNKNOWN
 
 
 
