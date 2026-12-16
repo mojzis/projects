@@ -1,25 +1,135 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-12-14 23:51:30 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 43 | **Open issues:** 12
+**Generated:** 2026-12-16 01:44:59 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 42 | **Open issues:** 12
 
 ---
 
 
-## [typer-agentic](https://github.com/mojzis/typer-agentic)
+## [gerenuk](https://github.com/mojzis/gerenuk)
 
-Python | ★0 | 0 issues
+Rust | ★0 | 0 issues | [Pages](https://mojzis.github.io/gerenuk/)
 
 
-**Last commit:** `f776b7ee` Release v0.1.13 (mojzis, 2026-12-14 21:08:27+00:00)
+**Last commit:** `4a8ebbcd` A commit on top of a merge is diffed from the merge, not HEAD~1 (#53) (Mojzis, 2026-12-15 21:52:37+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#51](https://github.com/mojzis/gerenuk/pull/51)
+
+
+
+
+---
+
+
+## [fuj-drills](https://github.com/mojzis/fuj-drills)
+
+JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/fuj-drills/)
+
+
+**Last commit:** `181bfd9a` CLAUDE.md: where to start, PR workflow, privacy of the tactics book (mojzis, 2026-12-15 20:57:46+00:00)
 
 
 
 **CI:** PASS
 
 
-**Open PRs (2):** [#20](https://github.com/mojzis/typer-agentic/pull/20), [#19](https://github.com/mojzis/typer-agentic/pull/19)
 
 
+---
+
+
+## [planes](https://github.com/mojzis/planes)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
+
+
+**Last commit:** `22833a4b` Show each plane's folding video on its page (#25) (#26) (Mojzis, 2026-12-15 20:12:36+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#29](https://github.com/mojzis/planes/pull/29), [#28](https://github.com/mojzis/planes/pull/28)
+
+
+
+
+---
+
+
+## [zorilla](https://github.com/mojzis/zorilla)
+
+Rust | ★0 | 3 issues | [Pages](https://mojzis.github.io/zorilla/)
+
+
+**Last commit:** `5fc9cacf` Release v0.2.11 (mojzis, 2026-12-15 18:53:13+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#68](https://github.com/mojzis/zorilla/pull/68), [#67](https://github.com/mojzis/zorilla/pull/67)
+
+
+
+**Open issues (3):**
+
+- [#54](https://github.com/mojzis/zorilla/issues/54) ZR005 flags "/>" (any literal starting with "/") as an absolute path (9d)
+- [#26](https://github.com/mojzis/zorilla/issues/26) Investigate suppression clutter and document stable multiline placement (93d)
+- [#23](https://github.com/mojzis/zorilla/issues/23) ZR004: make assertion-count policy practical for cohesive contract tests (93d)
+
+
+
+
+---
+
+
+## [pycoati](https://github.com/mojzis/pycoati)
+
+Rust | ★1 | 1 issues | [Pages](https://mojzis.github.io/pycoati/)
+
+
+**Last commit:** `23cb7506` Release v0.2.20 (mojzis, 2026-12-15 18:53:19+00:00)
+
+
+
+**CI:** PASS
+
+
+
+**Open issues (1):**
+
+- [#59](https://github.com/mojzis/pycoati/issues/59) Per-fixture setup time (needs a pytest plugin) (0d)
+
+
+
+
+---
+
+
+## [newsparser](https://github.com/mojzis/newsparser)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
+
+
+**Last commit:** `a05e9acf` Evaluator: move to Claude Haiku 5.5 / Sonnet 5.5, record actual model (mojzis, 2026-11-21 21:40:29+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+**Orphan branches (1):** `wip/2026-09-19`
 
 
 ---
@@ -45,27 +155,19 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
 ---
 
 
-## [zorilla](https://github.com/mojzis/zorilla)
+## [typer-agentic](https://github.com/mojzis/typer-agentic)
 
-Rust | ★0 | 3 issues | [Pages](https://mojzis.github.io/zorilla/)
+Python | ★0 | 0 issues
 
 
-**Last commit:** `9136c793` Release v0.2.10 (mojzis, 2026-12-14 21:08:03+00:00)
+**Last commit:** `f776b7ee` Release v0.1.13 (mojzis, 2026-12-14 21:08:27+00:00)
 
 
 
 **CI:** PASS
 
 
-**Open PRs (2):** [#68](https://github.com/mojzis/zorilla/pull/68), [#67](https://github.com/mojzis/zorilla/pull/67)
-
-
-
-**Open issues (3):**
-
-- [#54](https://github.com/mojzis/zorilla/issues/54) ZR005 flags "/>" (any literal starting with "/") as an absolute path (8d)
-- [#26](https://github.com/mojzis/zorilla/issues/26) Investigate suppression clutter and document stable multiline placement (92d)
-- [#23](https://github.com/mojzis/zorilla/issues/23) ZR004: make assertion-count policy practical for cohesive contract tests (92d)
+**Open PRs (2):** [#20](https://github.com/mojzis/typer-agentic/pull/20), [#19](https://github.com/mojzis/typer-agentic/pull/19)
 
 
 
@@ -159,7 +261,7 @@ Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/madoqua/)
 
 **Open issues (1):**
 
-- [#40](https://github.com/mojzis/madoqua/issues/40) Warn when a step nears its timeout_s, and hint at how to find the slow part (0d)
+- [#40](https://github.com/mojzis/madoqua/issues/40) Warn when a step nears its timeout_s, and hint at how to find the slow part (1d)
 
 
 
@@ -208,7 +310,7 @@ Python | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (1d)
+- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (2d)
 
 
 
@@ -254,9 +356,9 @@ Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
 
 **Open issues (3):**
 
-- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (8d)
-- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (179d)
-- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (179d)
+- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (9d)
+- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (180d)
+- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (180d)
 
 
 
@@ -290,26 +392,6 @@ Python | ★4 | 0 issues | [Pages](https://mojzis.github.io/introspect/)
 ---
 
 
-## [gerenuk](https://github.com/mojzis/gerenuk)
-
-Rust | ★0 | 0 issues | [Pages](https://mojzis.github.io/gerenuk/)
-
-
-**Last commit:** `93e7979a` Release v0.5.11 (mojzis, 2026-12-12 10:00:15+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#51](https://github.com/mojzis/gerenuk/pull/51)
-
-
-
-
----
-
-
 ## [orch](https://github.com/mojzis/orch)
 
 Python | ★0 | 1 issues | [Pages](https://mojzis.github.io/orch/)
@@ -328,7 +410,7 @@ Python | ★0 | 1 issues | [Pages](https://mojzis.github.io/orch/)
 
 **Open issues (1):**
 
-- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (25d)
+- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (26d)
 
 
 
@@ -354,29 +436,9 @@ Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
 
 **Open issues (1):**
 
-- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (166d)
+- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (167d)
 
 
-
-
----
-
-
-## [newsparser](https://github.com/mojzis/newsparser)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
-
-
-**Last commit:** `a05e9acf` Evaluator: move to Claude Haiku 5.5 / Sonnet 5.5, record actual model (mojzis, 2026-11-21 21:40:29+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
-**Orphan branches (1):** `wip/2026-09-19`
 
 
 ---
@@ -400,32 +462,6 @@ Python | ★0 | 0 issues
 
 
 **Orphan branches (1):** `claude/update-deps-clauding`
-
-
----
-
-
-## [planes](https://github.com/mojzis/planes)
-
-Python | ★0 | 1 issues | [Pages](https://mojzis.github.io/planes/)
-
-
-**Last commit:** `d8249b0a` Bump zorilla to 0.2.9 (#27) (Mojzis, 2026-12-14 00:12:47+00:00)
-
-
-
-**CI: FAIL** (CI)
-
-
-**Open PRs (3):** [#29](https://github.com/mojzis/planes/pull/29), [#28](https://github.com/mojzis/planes/pull/28), [#26](https://github.com/mojzis/planes/pull/26)
-
-
-
-**Open issues (1):**
-
-- [#25](https://github.com/mojzis/planes/issues/25) Show each plane's folding video on its page (1d)
-
-
 
 
 ---
@@ -596,23 +632,6 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/happytube/)
 ---
 
 
-## [pycoati](https://github.com/mojzis/pycoati)
-
-Rust | ★1 | 0 issues | [Pages](https://mojzis.github.io/pycoati/)
-
-
-**Last commit:** `65728028` Release v0.2.19 (mojzis, 2026-12-12 10:00:04+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
 ## [dermestes](https://github.com/mojzis/dermestes)
 
 Rust | ★2 | 0 issues | [Pages](https://mojzis.github.io/dermestes/)
@@ -650,7 +669,7 @@ Rust | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (2d)
+- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (3d)
 
 
 
