@@ -1,6 +1,26 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-12-16 01:44:59 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 42 | **Open issues:** 12
+**Generated:** 2026-12-16 16:29:28 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 41 | **Open issues:** 10
+
+---
+
+
+## [zorilla](https://github.com/mojzis/zorilla)
+
+Rust | ★0 | 0 issues | [Pages](https://mojzis.github.io/zorilla/)
+
+
+**Last commit:** `614540f2` Release v0.2.13 (mojzis, 2026-12-16 15:11:00+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#68](https://github.com/mojzis/zorilla/pull/68), [#67](https://github.com/mojzis/zorilla/pull/67)
+
+
+
 
 ---
 
@@ -10,16 +30,77 @@
 Rust | ★0 | 0 issues | [Pages](https://mojzis.github.io/gerenuk/)
 
 
-**Last commit:** `4a8ebbcd` A commit on top of a merge is diffed from the merge, not HEAD~1 (#53) (Mojzis, 2026-12-15 21:52:37+00:00)
+**Last commit:** `9a569cf5` Release v0.5.14 (Test, 2026-12-16 15:10:47+00:00)
 
-
-> ⚠️ **Untagged release:** main has 1 commit without a tag.
 
 
 **CI:** PASS
 
 
 **Open PRs (1):** [#51](https://github.com/mojzis/gerenuk/pull/51)
+
+
+
+
+---
+
+
+## [deedum](https://github.com/mojzis/deedum)
+
+Python | ★0 | 1 issues
+
+
+**Last commit:** `37bf6f12` Restore quoted code in research note (reformatted by accident) (mojzis, 2026-12-16 08:11:20+00:00)
+
+
+
+**CI:** PASS
+
+
+
+**Open issues (1):**
+
+- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (3d)
+
+
+
+
+---
+
+
+## [newsparser](https://github.com/mojzis/newsparser)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
+
+
+**Last commit:** `a05e9acf` Evaluator: move to Claude Haiku 5.5 / Sonnet 5.5, record actual model (mojzis, 2026-11-21 21:40:29+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+**Orphan branches (1):** `wip/2026-09-19`
+
+
+---
+
+
+## [projects](https://github.com/mojzis/projects)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
+
+
+**Last commit:** `d7b615ec` Bump zorilla to 0.2.9 (#40) (Mojzis, 2026-12-14 00:12:56+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
+**Open PRs (1):** [#41](https://github.com/mojzis/projects/pull/41)
 
 
 
@@ -64,34 +145,6 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
 ---
 
 
-## [zorilla](https://github.com/mojzis/zorilla)
-
-Rust | ★0 | 3 issues | [Pages](https://mojzis.github.io/zorilla/)
-
-
-**Last commit:** `5fc9cacf` Release v0.2.11 (mojzis, 2026-12-15 18:53:13+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#68](https://github.com/mojzis/zorilla/pull/68), [#67](https://github.com/mojzis/zorilla/pull/67)
-
-
-
-**Open issues (3):**
-
-- [#54](https://github.com/mojzis/zorilla/issues/54) ZR005 flags "/>" (any literal starting with "/") as an absolute path (9d)
-- [#26](https://github.com/mojzis/zorilla/issues/26) Investigate suppression clutter and document stable multiline placement (93d)
-- [#23](https://github.com/mojzis/zorilla/issues/23) ZR004: make assertion-count policy practical for cohesive contract tests (93d)
-
-
-
-
----
-
-
 ## [pycoati](https://github.com/mojzis/pycoati)
 
 Rust | ★1 | 1 issues | [Pages](https://mojzis.github.io/pycoati/)
@@ -108,46 +161,6 @@ Rust | ★1 | 1 issues | [Pages](https://mojzis.github.io/pycoati/)
 **Open issues (1):**
 
 - [#59](https://github.com/mojzis/pycoati/issues/59) Per-fixture setup time (needs a pytest plugin) (0d)
-
-
-
-
----
-
-
-## [newsparser](https://github.com/mojzis/newsparser)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
-
-
-**Last commit:** `a05e9acf` Evaluator: move to Claude Haiku 5.5 / Sonnet 5.5, record actual model (mojzis, 2026-11-21 21:40:29+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
-**Orphan branches (1):** `wip/2026-09-19`
-
-
----
-
-
-## [projects](https://github.com/mojzis/projects)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
-
-
-**Last commit:** `d7b615ec` Bump zorilla to 0.2.9 (#40) (Mojzis, 2026-12-14 00:12:56+00:00)
-
-
-
-**CI:** UNKNOWN
-
-
-**Open PRs (1):** [#41](https://github.com/mojzis/projects/pull/41)
 
 
 
@@ -211,7 +224,7 @@ Python | ★0 | 0 issues
 
 ## [relnotes](https://github.com/mojzis/relnotes)
 
-Python | ★0 | 0 issues
+Python | ★0 | 1 issues
 
 
 **Last commit:** `3b112f42` Release v0.1.3 (mojzis, 2026-12-14 21:08:35+00:00)
@@ -219,6 +232,12 @@ Python | ★0 | 0 issues
 
 
 **CI:** PASS
+
+
+
+**Open issues (1):**
+
+- [#3](https://github.com/mojzis/relnotes/issues/3) body: notes of tags whose release failed are never published (0d)
 
 
 
@@ -261,7 +280,7 @@ Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/madoqua/)
 
 **Open issues (1):**
 
-- [#40](https://github.com/mojzis/madoqua/issues/40) Warn when a step nears its timeout_s, and hint at how to find the slow part (1d)
+- [#40](https://github.com/mojzis/madoqua/issues/40) Warn when a step nears its timeout_s, and hint at how to find the slow part (2d)
 
 
 
@@ -287,32 +306,6 @@ JavaScript | ★0 | 0 issues
 
 
 **Orphan branches (1):** `wip/exe-vm-2026-11-15`
-
-
----
-
-
-## [deedum](https://github.com/mojzis/deedum)
-
-Python | ★0 | 1 issues
-
-
-**Last commit:** `5e139e26` Burst-of-saves test: assert coalescing, not batch count (#13) (Mojzis, 2026-12-14 05:47:43+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#11](https://github.com/mojzis/deedum/pull/11)
-
-
-
-**Open issues (1):**
-
-- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (2d)
-
-
 
 
 ---
@@ -357,8 +350,8 @@ Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
 **Open issues (3):**
 
 - [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (9d)
-- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (180d)
-- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (180d)
+- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (181d)
+- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (181d)
 
 
 
@@ -410,7 +403,7 @@ Python | ★0 | 1 issues | [Pages](https://mojzis.github.io/orch/)
 
 **Open issues (1):**
 
-- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (26d)
+- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (27d)
 
 
 
@@ -436,7 +429,7 @@ Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
 
 **Open issues (1):**
 
-- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (167d)
+- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (168d)
 
 
 
@@ -669,7 +662,7 @@ Rust | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (3d)
+- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (4d)
 
 
 
