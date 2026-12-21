@@ -1,6 +1,165 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-12-20 11:23:18 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 41 | **Open issues:** 12
+**Generated:** 2026-12-21 13:48:32 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 47 | **Open issues:** 12
+
+---
+
+
+## [fuj-drills](https://github.com/mojzis/fuj-drills)
+
+JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/fuj-drills/)
+
+
+**Last commit:** `a1e8488e` Merge pull request #2 from mojzis/oprava-hodu (jojik-afk, 2026-12-20 22:37:17+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [imgen](https://github.com/mojzis/imgen)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `30d45f28` Release v0.1.9 (mojzis, 2026-12-14 21:08:20+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#29](https://github.com/mojzis/imgen/pull/29), [#28](https://github.com/mojzis/imgen/pull/28)
+
+
+
+
+---
+
+
+## [dermestes](https://github.com/mojzis/dermestes)
+
+Rust | ★2 | 0 issues | [Pages](https://mojzis.github.io/dermestes/)
+
+
+**Last commit:** `99f99e05` Release v0.1.7 (mojzis, 2026-12-12 09:59:43+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#29](https://github.com/mojzis/dermestes/pull/29)
+
+
+
+
+**Orphan branches (1):** `claude/nifty-fermat-pg64gg`
+
+
+---
+
+
+## [gerenuk](https://github.com/mojzis/gerenuk)
+
+Rust | ★0 | 0 issues | [Pages](https://mojzis.github.io/gerenuk/)
+
+
+**Last commit:** `9a569cf5` Release v0.5.14 (Test, 2026-12-16 15:10:47+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#56](https://github.com/mojzis/gerenuk/pull/56)
+
+
+
+
+---
+
+
+## [orch](https://github.com/mojzis/orch)
+
+Python | ★0 | 2 issues | [Pages](https://mojzis.github.io/orch/)
+
+
+**Last commit:** `dc9ee395` Bump zorilla to 0.2.9 (#21) (Mojzis, 2026-12-14 00:13:05+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (5):** [#27](https://github.com/mojzis/orch/pull/27), [#26](https://github.com/mojzis/orch/pull/26), [#25](https://github.com/mojzis/orch/pull/25), [#24](https://github.com/mojzis/orch/pull/24), [#10](https://github.com/mojzis/orch/pull/10)
+
+
+
+**Open issues (2):**
+
+- [#23](https://github.com/mojzis/orch/issues/23) Gate has no waiver for a deleted test the brief requires (4d)
+- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (32d)
+
+
+
+
+---
+
+
+## [pycoati](https://github.com/mojzis/pycoati)
+
+Rust | ★1 | 1 issues | [Pages](https://mojzis.github.io/pycoati/)
+
+
+**Last commit:** `23cb7506` Release v0.2.20 (mojzis, 2026-12-15 18:53:19+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#61](https://github.com/mojzis/pycoati/pull/61)
+
+
+
+**Open issues (1):**
+
+- [#59](https://github.com/mojzis/pycoati/issues/59) Per-fixture setup time (needs a pytest plugin) (5d)
+
+
+
+
+---
+
+
+## [biston](https://github.com/mojzis/biston)
+
+Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
+
+
+**Last commit:** `f45636b0` Release v0.7.10 (mojzis, 2026-12-12 15:02:01+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#71](https://github.com/mojzis/biston/pull/71)
+
+
+
+**Open issues (1):**
+
+- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (173d)
+
+
+
 
 ---
 
@@ -20,6 +179,95 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
 
 
 **Orphan branches (1):** `wip/2026-09-19`
+
+
+---
+
+
+## [python-template](https://github.com/mojzis/python-template)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `eca2d156` Bump zorilla to 0.2.9 (#15) (Mojzis, 2026-12-14 00:13:01+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#17](https://github.com/mojzis/python-template/pull/17)
+
+
+
+
+**Orphan branches (1):** `claude/update-deps-clauding`
+
+
+---
+
+
+## [madoqua](https://github.com/mojzis/madoqua)
+
+Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/madoqua/)
+
+
+**Last commit:** `3e866f51` Release v0.2.15 (mojzis, 2026-12-14 21:08:13+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#42](https://github.com/mojzis/madoqua/pull/42)
+
+
+
+**Open issues (1):**
+
+- [#40](https://github.com/mojzis/madoqua/issues/40) Warn when a step nears its timeout_s, and hint at how to find the slow part (6d)
+
+
+
+
+---
+
+
+## [planes](https://github.com/mojzis/planes)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
+
+
+**Last commit:** `22833a4b` Show each plane's folding video on its page (#25) (#26) (Mojzis, 2026-12-15 20:12:36+00:00)
+
+
+
+**CI: FAIL** (CI)
+
+
+**Open PRs (2):** [#30](https://github.com/mojzis/planes/pull/30), [#29](https://github.com/mojzis/planes/pull/29)
+
+
+
+
+---
+
+
+## [bounceflow](https://github.com/mojzis/bounceflow)
+
+JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/bounceflow/)
+
+
+**Last commit:** `4596c512` Bump the minor-and-patch group across 1 directory with 4 updates (#19) (dependabot[bot], 2026-12-12 09:29:23+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#21](https://github.com/mojzis/bounceflow/pull/21)
+
+
 
 
 ---
@@ -83,8 +331,8 @@ Python | ★0 | 2 issues
 
 **Open issues (2):**
 
-- [#15](https://github.com/mojzis/deedum/issues/15) poe fix reformats Python quoted in docs/research/*.md (3d)
-- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (6d)
+- [#15](https://github.com/mojzis/deedum/issues/15) poe fix reformats Python quoted in docs/research/*.md (4d)
+- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (7d)
 
 
 
@@ -105,86 +353,6 @@ Rust | ★0 | 0 issues | [Pages](https://mojzis.github.io/zorilla/)
 
 
 **Open PRs (2):** [#68](https://github.com/mojzis/zorilla/pull/68), [#67](https://github.com/mojzis/zorilla/pull/67)
-
-
-
-
----
-
-
-## [gerenuk](https://github.com/mojzis/gerenuk)
-
-Rust | ★0 | 0 issues | [Pages](https://mojzis.github.io/gerenuk/)
-
-
-**Last commit:** `9a569cf5` Release v0.5.14 (Test, 2026-12-16 15:10:47+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#51](https://github.com/mojzis/gerenuk/pull/51)
-
-
-
-
----
-
-
-## [fuj-drills](https://github.com/mojzis/fuj-drills)
-
-JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/fuj-drills/)
-
-
-**Last commit:** `181bfd9a` CLAUDE.md: where to start, PR workflow, privacy of the tactics book (mojzis, 2026-12-15 20:57:46+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [planes](https://github.com/mojzis/planes)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
-
-
-**Last commit:** `22833a4b` Show each plane's folding video on its page (#25) (#26) (Mojzis, 2026-12-15 20:12:36+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#29](https://github.com/mojzis/planes/pull/29), [#28](https://github.com/mojzis/planes/pull/28)
-
-
-
-
----
-
-
-## [pycoati](https://github.com/mojzis/pycoati)
-
-Rust | ★1 | 1 issues | [Pages](https://mojzis.github.io/pycoati/)
-
-
-**Last commit:** `23cb7506` Release v0.2.20 (mojzis, 2026-12-15 18:53:19+00:00)
-
-
-
-**CI:** PASS
-
-
-
-**Open issues (1):**
-
-- [#59](https://github.com/mojzis/pycoati/issues/59) Per-fixture setup time (needs a pytest plugin) (4d)
 
 
 
@@ -261,50 +429,7 @@ Python | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#3](https://github.com/mojzis/relnotes/issues/3) body: notes of tags whose release failed are never published (3d)
-
-
-
-
----
-
-
-## [imgen](https://github.com/mojzis/imgen)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `30d45f28` Release v0.1.9 (mojzis, 2026-12-14 21:08:20+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#28](https://github.com/mojzis/imgen/pull/28), [#27](https://github.com/mojzis/imgen/pull/27)
-
-
-
-
----
-
-
-## [madoqua](https://github.com/mojzis/madoqua)
-
-Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/madoqua/)
-
-
-**Last commit:** `3e866f51` Release v0.2.15 (mojzis, 2026-12-14 21:08:13+00:00)
-
-
-
-**CI:** PASS
-
-
-
-**Open issues (1):**
-
-- [#40](https://github.com/mojzis/madoqua/issues/40) Warn when a step nears its timeout_s, and hint at how to find the slow part (5d)
+- [#3](https://github.com/mojzis/relnotes/issues/3) body: notes of tags whose release failed are never published (4d)
 
 
 
@@ -373,110 +498,14 @@ Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
 
 **Open issues (3):**
 
-- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (13d)
-- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (185d)
-- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (185d)
+- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (14d)
+- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (186d)
+- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (186d)
 
 
 
 
 **Orphan branches (3):** `bumpver`, `claude/inspiring-planck-oq7q47`, `claude/inspiring-thompson-b63rfp`
-
-
----
-
-
-## [orch](https://github.com/mojzis/orch)
-
-Python | ★0 | 2 issues | [Pages](https://mojzis.github.io/orch/)
-
-
-**Last commit:** `dc9ee395` Bump zorilla to 0.2.9 (#21) (Mojzis, 2026-12-14 00:13:05+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#22](https://github.com/mojzis/orch/pull/22), [#10](https://github.com/mojzis/orch/pull/10)
-
-
-
-**Open issues (2):**
-
-- [#23](https://github.com/mojzis/orch/issues/23) Gate has no waiver for a deleted test the brief requires (3d)
-- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (31d)
-
-
-
-
----
-
-
-## [biston](https://github.com/mojzis/biston)
-
-Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
-
-
-**Last commit:** `f45636b0` Release v0.7.10 (mojzis, 2026-12-12 15:02:01+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#70](https://github.com/mojzis/biston/pull/70)
-
-
-
-**Open issues (1):**
-
-- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (171d)
-
-
-
-
----
-
-
-## [python-template](https://github.com/mojzis/python-template)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `eca2d156` Bump zorilla to 0.2.9 (#15) (Mojzis, 2026-12-14 00:13:01+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#16](https://github.com/mojzis/python-template/pull/16)
-
-
-
-
-**Orphan branches (1):** `claude/update-deps-clauding`
-
-
----
-
-
-## [bounceflow](https://github.com/mojzis/bounceflow)
-
-JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/bounceflow/)
-
-
-**Last commit:** `4596c512` Bump the minor-and-patch group across 1 directory with 4 updates (#19) (dependabot[bot], 2026-12-12 09:29:23+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#20](https://github.com/mojzis/bounceflow/pull/20)
-
-
 
 
 ---
@@ -627,26 +656,6 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/happytube/)
 ---
 
 
-## [dermestes](https://github.com/mojzis/dermestes)
-
-Rust | ★2 | 0 issues | [Pages](https://mojzis.github.io/dermestes/)
-
-
-**Last commit:** `99f99e05` Release v0.1.7 (mojzis, 2026-12-12 09:59:43+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
-**Orphan branches (1):** `claude/nifty-fermat-pg64gg`
-
-
----
-
-
 ## [rust-template](https://github.com/mojzis/rust-template)
 
 Rust | ★0 | 1 issues
@@ -664,7 +673,7 @@ Rust | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (8d)
+- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (9d)
 
 
 
@@ -698,7 +707,7 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/sketchpy/)
 
 
 
-**CI:** PASS
+**CI: FAIL** (npm_and_yarn in /. - Update #1806308048)
 
 
 **Open PRs (9):** [#82](https://github.com/mojzis/sketchpy/pull/82), [#81](https://github.com/mojzis/sketchpy/pull/81), [#80](https://github.com/mojzis/sketchpy/pull/80), [#79](https://github.com/mojzis/sketchpy/pull/79), [#78](https://github.com/mojzis/sketchpy/pull/78), [#77](https://github.com/mojzis/sketchpy/pull/77), [#76](https://github.com/mojzis/sketchpy/pull/76), [#75](https://github.com/mojzis/sketchpy/pull/75), [#65](https://github.com/mojzis/sketchpy/pull/65)
