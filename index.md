@@ -1,6 +1,165 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-12-21 13:48:32 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 47 | **Open issues:** 12
+**Generated:** 2026-12-22 13:10:35 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 48 | **Open issues:** 12
+
+---
+
+
+## [model-comparison](https://github.com/mojzis/model-comparison)
+
+HTML | ★0 | 0 issues | [Pages](https://mojzis.github.io/model-comparison/)
+
+
+**Last commit:** `55d0aa4e` AA snapshot 2026-12-22 (github-actions[bot], 2026-12-22 07:38:56+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+**Orphan branches (2):** `claude/nifty-thompson-7so8pc`, `tool-bump/gerenuk-0.5.5_madoqua-0.2.8_pycoati-0.2.12`
+
+
+---
+
+
+## [newsparser](https://github.com/mojzis/newsparser)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
+
+
+**Last commit:** `a05e9acf` Evaluator: move to Claude Haiku 5.5 / Sonnet 5.5, record actual model (mojzis, 2026-11-21 21:40:29+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+**Orphan branches (1):** `wip/2026-09-19`
+
+
+---
+
+
+## [typer-agentic](https://github.com/mojzis/typer-agentic)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `f776b7ee` Release v0.1.13 (mojzis, 2026-12-14 21:08:27+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#21](https://github.com/mojzis/typer-agentic/pull/21), [#20](https://github.com/mojzis/typer-agentic/pull/20)
+
+
+
+
+---
+
+
+## [zorilla](https://github.com/mojzis/zorilla)
+
+Rust | ★0 | 0 issues | [Pages](https://mojzis.github.io/zorilla/)
+
+
+**Last commit:** `614540f2` Release v0.2.13 (mojzis, 2026-12-16 15:11:00+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#77](https://github.com/mojzis/zorilla/pull/77), [#76](https://github.com/mojzis/zorilla/pull/76)
+
+
+
+
+---
+
+
+## [ty-find](https://github.com/mojzis/ty-find)
+
+Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
+
+
+**Last commit:** `0a687a41` Release v0.5.7 (mojzis, 2026-12-12 09:59:22+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#178](https://github.com/mojzis/ty-find/pull/178), [#143](https://github.com/mojzis/ty-find/pull/143)
+
+
+
+**Open issues (3):**
+
+- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (15d)
+- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (187d)
+- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (187d)
+
+
+
+
+**Orphan branches (3):** `bumpver`, `claude/inspiring-planck-oq7q47`, `claude/inspiring-thompson-b63rfp`
+
+
+---
+
+
+## [rust-template](https://github.com/mojzis/rust-template)
+
+Rust | ★0 | 1 issues
+
+
+**Last commit:** `98777f12` deps: serde 1.0.230, serde_json 1.0.157 (RUSTSEC-2026-0649/0650/0659, yanked 1.0.229) (#8) (Mojzis, 2026-12-12 09:46:14+00:00)
+
+
+> ⚠️ **Untagged release:** main has 5 commits without a tag.
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#10](https://github.com/mojzis/rust-template/pull/10)
+
+
+
+**Open issues (1):**
+
+- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (10d)
+
+
+
+
+---
+
+
+## [projects](https://github.com/mojzis/projects)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
+
+
+**Last commit:** `d7b615ec` Bump zorilla to 0.2.9 (#40) (Mojzis, 2026-12-14 00:12:56+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
+**Open PRs (1):** [#41](https://github.com/mojzis/projects/pull/41)
+
+
+
 
 ---
 
@@ -103,8 +262,8 @@ Python | ★0 | 2 issues | [Pages](https://mojzis.github.io/orch/)
 
 **Open issues (2):**
 
-- [#23](https://github.com/mojzis/orch/issues/23) Gate has no waiver for a deleted test the brief requires (4d)
-- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (32d)
+- [#23](https://github.com/mojzis/orch/issues/23) Gate has no waiver for a deleted test the brief requires (5d)
+- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (33d)
 
 
 
@@ -130,7 +289,7 @@ Rust | ★1 | 1 issues | [Pages](https://mojzis.github.io/pycoati/)
 
 **Open issues (1):**
 
-- [#59](https://github.com/mojzis/pycoati/issues/59) Per-fixture setup time (needs a pytest plugin) (5d)
+- [#59](https://github.com/mojzis/pycoati/issues/59) Per-fixture setup time (needs a pytest plugin) (6d)
 
 
 
@@ -156,29 +315,9 @@ Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
 
 **Open issues (1):**
 
-- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (173d)
+- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (174d)
 
 
-
-
----
-
-
-## [newsparser](https://github.com/mojzis/newsparser)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
-
-
-**Last commit:** `a05e9acf` Evaluator: move to Claude Haiku 5.5 / Sonnet 5.5, record actual model (mojzis, 2026-11-21 21:40:29+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
-**Orphan branches (1):** `wip/2026-09-19`
 
 
 ---
@@ -225,7 +364,7 @@ Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/madoqua/)
 
 **Open issues (1):**
 
-- [#40](https://github.com/mojzis/madoqua/issues/40) Warn when a step nears its timeout_s, and hint at how to find the slow part (6d)
+- [#40](https://github.com/mojzis/madoqua/issues/40) Warn when a step nears its timeout_s, and hint at how to find the slow part (7d)
 
 
 
@@ -273,26 +412,6 @@ JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/bounceflow/)
 ---
 
 
-## [projects](https://github.com/mojzis/projects)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
-
-
-**Last commit:** `d7b615ec` Bump zorilla to 0.2.9 (#40) (Mojzis, 2026-12-14 00:12:56+00:00)
-
-
-
-**CI:** UNKNOWN
-
-
-**Open PRs (1):** [#41](https://github.com/mojzis/projects/pull/41)
-
-
-
-
----
-
-
 ## [introspect](https://github.com/mojzis/introspect)
 
 Python | ★4 | 0 issues | [Pages](https://mojzis.github.io/introspect/)
@@ -331,48 +450,8 @@ Python | ★0 | 2 issues
 
 **Open issues (2):**
 
-- [#15](https://github.com/mojzis/deedum/issues/15) poe fix reformats Python quoted in docs/research/*.md (4d)
-- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (7d)
-
-
-
-
----
-
-
-## [zorilla](https://github.com/mojzis/zorilla)
-
-Rust | ★0 | 0 issues | [Pages](https://mojzis.github.io/zorilla/)
-
-
-**Last commit:** `614540f2` Release v0.2.13 (mojzis, 2026-12-16 15:11:00+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#68](https://github.com/mojzis/zorilla/pull/68), [#67](https://github.com/mojzis/zorilla/pull/67)
-
-
-
-
----
-
-
-## [typer-agentic](https://github.com/mojzis/typer-agentic)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `f776b7ee` Release v0.1.13 (mojzis, 2026-12-14 21:08:27+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#20](https://github.com/mojzis/typer-agentic/pull/20), [#19](https://github.com/mojzis/typer-agentic/pull/19)
+- [#15](https://github.com/mojzis/deedum/issues/15) poe fix reformats Python quoted in docs/research/*.md (5d)
+- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (8d)
 
 
 
@@ -429,7 +508,7 @@ Python | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#3](https://github.com/mojzis/relnotes/issues/3) body: notes of tags whose release failed are never published (4d)
+- [#3](https://github.com/mojzis/relnotes/issues/3) body: notes of tags whose release failed are never published (5d)
 
 
 
@@ -475,37 +554,6 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/braindump/)
 **Open PRs (10):** [#131](https://github.com/mojzis/braindump/pull/131), [#130](https://github.com/mojzis/braindump/pull/130), [#129](https://github.com/mojzis/braindump/pull/129), [#128](https://github.com/mojzis/braindump/pull/128), [#127](https://github.com/mojzis/braindump/pull/127), [#126](https://github.com/mojzis/braindump/pull/126), [#125](https://github.com/mojzis/braindump/pull/125), [#124](https://github.com/mojzis/braindump/pull/124), [#123](https://github.com/mojzis/braindump/pull/123), [#122](https://github.com/mojzis/braindump/pull/122)
 
 
-
-
----
-
-
-## [ty-find](https://github.com/mojzis/ty-find)
-
-Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
-
-
-**Last commit:** `0a687a41` Release v0.5.7 (mojzis, 2026-12-12 09:59:22+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#177](https://github.com/mojzis/ty-find/pull/177), [#143](https://github.com/mojzis/ty-find/pull/143)
-
-
-
-**Open issues (3):**
-
-- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (14d)
-- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (186d)
-- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (186d)
-
-
-
-
-**Orphan branches (3):** `bumpver`, `claude/inspiring-planck-oq7q47`, `claude/inspiring-thompson-b63rfp`
 
 
 ---
@@ -596,26 +644,6 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/saints-calendar/)
 ---
 
 
-## [model-comparison](https://github.com/mojzis/model-comparison)
-
-HTML | ★0 | 0 issues | [Pages](https://mojzis.github.io/model-comparison/)
-
-
-**Last commit:** `4b6d2be7` AA snapshot 2026-12-14 (github-actions[bot], 2026-12-14 00:12:52+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
-**Orphan branches (2):** `claude/nifty-thompson-7so8pc`, `tool-bump/gerenuk-0.5.5_madoqua-0.2.8_pycoati-0.2.12`
-
-
----
-
-
 ## [podcast-template](https://github.com/mojzis/podcast-template)
 
 Python | ★0 | 0 issues
@@ -651,31 +679,6 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/happytube/)
 
 
 **Orphan branches (1):** `claude/create-plans-directory-011CUxT5BqRSHhhftYNsbD1y`
-
-
----
-
-
-## [rust-template](https://github.com/mojzis/rust-template)
-
-Rust | ★0 | 1 issues
-
-
-**Last commit:** `98777f12` deps: serde 1.0.230, serde_json 1.0.157 (RUSTSEC-2026-0649/0650/0659, yanked 1.0.229) (#8) (Mojzis, 2026-12-12 09:46:14+00:00)
-
-
-> ⚠️ **Untagged release:** main has 5 commits without a tag.
-
-
-**CI:** PASS
-
-
-
-**Open issues (1):**
-
-- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (9d)
-
-
 
 
 ---
