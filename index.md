@@ -1,16 +1,66 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-12-22 13:10:35 UTC | **Period:** Last 90 days | **Repos:** 37 | **Open PRs:** 48 | **Open issues:** 12
+**Generated:** 2026-12-23 12:53:05 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 48 | **Open issues:** 12
 
 ---
 
 
-## [model-comparison](https://github.com/mojzis/model-comparison)
+## [orch](https://github.com/mojzis/orch)
 
-HTML | ★0 | 0 issues | [Pages](https://mojzis.github.io/model-comparison/)
+Python | ★0 | 3 issues | [Pages](https://mojzis.github.io/orch/)
 
 
-**Last commit:** `55d0aa4e` AA snapshot 2026-12-22 (github-actions[bot], 2026-12-22 07:38:56+00:00)
+**Last commit:** `e103820f` Let the brief or triage waive deleted tests in the gate (#29) (Mojzis, 2026-12-23 12:34:39+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (5):** [#27](https://github.com/mojzis/orch/pull/27), [#26](https://github.com/mojzis/orch/pull/26), [#25](https://github.com/mojzis/orch/pull/25), [#24](https://github.com/mojzis/orch/pull/24), [#10](https://github.com/mojzis/orch/pull/10)
+
+
+
+**Open issues (3):**
+
+- [#30](https://github.com/mojzis/orch/issues/30) Flaky CI: a run with parallel review and QA sometimes ends failed (0d)
+- [#28](https://github.com/mojzis/orch/issues/28) needs-replan after plan review can't be resumed: orch run replays the cached review (0d)
+- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (34d)
+
+
+
+
+---
+
+
+## [pycoati](https://github.com/mojzis/pycoati)
+
+Rust | ★1 | 0 issues | [Pages](https://mojzis.github.io/pycoati/)
+
+
+**Last commit:** `fa92ec53` Per-fixture setup time (--fixture-timing) (#62) (Mojzis, 2026-12-23 12:39:52+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#61](https://github.com/mojzis/pycoati/pull/61)
+
+
+
+
+---
+
+
+## [brick-racer](https://github.com/mojzis/brick-racer)
+
+N/A | ★0 | 0 issues
+
+
+**Last commit:** `de636075` Seed docs for orch: pitch, decisions, QA, agent rules (#1) (Mojzis, 2026-12-23 09:09:31+00:00)
 
 
 
@@ -19,7 +69,7 @@ HTML | ★0 | 0 issues | [Pages](https://mojzis.github.io/model-comparison/)
 
 
 
-**Orphan branches (2):** `claude/nifty-thompson-7so8pc`, `tool-bump/gerenuk-0.5.5_madoqua-0.2.8_pycoati-0.2.12`
+**Orphan branches (1):** `orch/20261223-091124`
 
 
 ---
@@ -40,6 +90,46 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
 
 
 **Orphan branches (1):** `wip/2026-09-19`
+
+
+---
+
+
+## [projects](https://github.com/mojzis/projects)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
+
+
+**Last commit:** `d7b615ec` Bump zorilla to 0.2.9 (#40) (Mojzis, 2026-12-14 00:12:56+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
+**Open PRs (1):** [#41](https://github.com/mojzis/projects/pull/41)
+
+
+
+
+---
+
+
+## [model-comparison](https://github.com/mojzis/model-comparison)
+
+HTML | ★0 | 0 issues | [Pages](https://mojzis.github.io/model-comparison/)
+
+
+**Last commit:** `55d0aa4e` AA snapshot 2026-12-22 (github-actions[bot], 2026-12-22 07:38:56+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+**Orphan branches (2):** `claude/nifty-thompson-7so8pc`, `tool-bump/gerenuk-0.5.5_madoqua-0.2.8_pycoati-0.2.12`
 
 
 ---
@@ -103,9 +193,9 @@ Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
 
 **Open issues (3):**
 
-- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (15d)
-- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (187d)
-- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (187d)
+- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (16d)
+- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (188d)
+- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (188d)
 
 
 
@@ -136,27 +226,7 @@ Rust | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (10d)
-
-
-
-
----
-
-
-## [projects](https://github.com/mojzis/projects)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
-
-
-**Last commit:** `d7b615ec` Bump zorilla to 0.2.9 (#40) (Mojzis, 2026-12-14 00:12:56+00:00)
-
-
-
-**CI:** UNKNOWN
-
-
-**Open PRs (1):** [#41](https://github.com/mojzis/projects/pull/41)
+- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (11d)
 
 
 
@@ -244,59 +314,6 @@ Rust | ★0 | 0 issues | [Pages](https://mojzis.github.io/gerenuk/)
 ---
 
 
-## [orch](https://github.com/mojzis/orch)
-
-Python | ★0 | 2 issues | [Pages](https://mojzis.github.io/orch/)
-
-
-**Last commit:** `dc9ee395` Bump zorilla to 0.2.9 (#21) (Mojzis, 2026-12-14 00:13:05+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (5):** [#27](https://github.com/mojzis/orch/pull/27), [#26](https://github.com/mojzis/orch/pull/26), [#25](https://github.com/mojzis/orch/pull/25), [#24](https://github.com/mojzis/orch/pull/24), [#10](https://github.com/mojzis/orch/pull/10)
-
-
-
-**Open issues (2):**
-
-- [#23](https://github.com/mojzis/orch/issues/23) Gate has no waiver for a deleted test the brief requires (5d)
-- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (33d)
-
-
-
-
----
-
-
-## [pycoati](https://github.com/mojzis/pycoati)
-
-Rust | ★1 | 1 issues | [Pages](https://mojzis.github.io/pycoati/)
-
-
-**Last commit:** `23cb7506` Release v0.2.20 (mojzis, 2026-12-15 18:53:19+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#61](https://github.com/mojzis/pycoati/pull/61)
-
-
-
-**Open issues (1):**
-
-- [#59](https://github.com/mojzis/pycoati/issues/59) Per-fixture setup time (needs a pytest plugin) (6d)
-
-
-
-
----
-
-
 ## [biston](https://github.com/mojzis/biston)
 
 Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
@@ -315,7 +332,7 @@ Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
 
 **Open issues (1):**
 
-- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (174d)
+- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (175d)
 
 
 
@@ -364,7 +381,7 @@ Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/madoqua/)
 
 **Open issues (1):**
 
-- [#40](https://github.com/mojzis/madoqua/issues/40) Warn when a step nears its timeout_s, and hint at how to find the slow part (7d)
+- [#40](https://github.com/mojzis/madoqua/issues/40) Warn when a step nears its timeout_s, and hint at how to find the slow part (8d)
 
 
 
@@ -450,8 +467,8 @@ Python | ★0 | 2 issues
 
 **Open issues (2):**
 
-- [#15](https://github.com/mojzis/deedum/issues/15) poe fix reformats Python quoted in docs/research/*.md (5d)
-- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (8d)
+- [#15](https://github.com/mojzis/deedum/issues/15) poe fix reformats Python quoted in docs/research/*.md (6d)
+- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (9d)
 
 
 
@@ -508,7 +525,7 @@ Python | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#3](https://github.com/mojzis/relnotes/issues/3) body: notes of tags whose release failed are never published (5d)
+- [#3](https://github.com/mojzis/relnotes/issues/3) body: notes of tags whose release failed are never published (6d)
 
 
 
