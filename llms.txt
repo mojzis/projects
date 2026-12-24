@@ -1,53 +1,23 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-12-23 12:53:05 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 48 | **Open issues:** 12
+**Generated:** 2026-12-24 12:58:17 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 50 | **Open issues:** 12
 
 ---
 
 
-## [orch](https://github.com/mojzis/orch)
+## [fuj-drills](https://github.com/mojzis/fuj-drills)
 
-Python | ★0 | 3 issues | [Pages](https://mojzis.github.io/orch/)
+JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/fuj-drills/)
 
 
-**Last commit:** `e103820f` Let the brief or triage waive deleted tests in the gate (#29) (Mojzis, 2026-12-23 12:34:39+00:00)
+**Last commit:** `a1e8488e` Merge pull request #2 from mojzis/oprava-hodu (jojik-afk, 2026-12-20 22:37:17+00:00)
 
 
 
 **CI:** PASS
 
 
-**Open PRs (5):** [#27](https://github.com/mojzis/orch/pull/27), [#26](https://github.com/mojzis/orch/pull/26), [#25](https://github.com/mojzis/orch/pull/25), [#24](https://github.com/mojzis/orch/pull/24), [#10](https://github.com/mojzis/orch/pull/10)
-
-
-
-**Open issues (3):**
-
-- [#30](https://github.com/mojzis/orch/issues/30) Flaky CI: a run with parallel review and QA sometimes ends failed (0d)
-- [#28](https://github.com/mojzis/orch/issues/28) needs-replan after plan review can't be resumed: orch run replays the cached review (0d)
-- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (34d)
-
-
-
-
----
-
-
-## [pycoati](https://github.com/mojzis/pycoati)
-
-Rust | ★1 | 0 issues | [Pages](https://mojzis.github.io/pycoati/)
-
-
-**Last commit:** `fa92ec53` Per-fixture setup time (--fixture-timing) (#62) (Mojzis, 2026-12-23 12:39:52+00:00)
-
-
-> ⚠️ **Untagged release:** main has 1 commit without a tag.
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#61](https://github.com/mojzis/pycoati/pull/61)
+**Open PRs (2):** [#4](https://github.com/mojzis/fuj-drills/pull/4), [#3](https://github.com/mojzis/fuj-drills/pull/3)
 
 
 
@@ -57,10 +27,10 @@ Rust | ★1 | 0 issues | [Pages](https://mojzis.github.io/pycoati/)
 
 ## [brick-racer](https://github.com/mojzis/brick-racer)
 
-N/A | ★0 | 0 issues
+TypeScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/brick-racer/)
 
 
-**Last commit:** `de636075` Seed docs for orch: pitch, decisions, QA, agent rules (#1) (Mojzis, 2026-12-23 09:09:31+00:00)
+**Last commit:** `adcae40a` v2 pitch asks orch for the artist role, tuned to the art direction (#5) (Mojzis, 2026-12-23 19:14:29+00:00)
 
 
 
@@ -69,7 +39,7 @@ N/A | ★0 | 0 issues
 
 
 
-**Orphan branches (1):** `orch/20261223-091124`
+**Orphan branches (1):** `orch/20261223-203410`
 
 
 ---
@@ -95,6 +65,54 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
 ---
 
 
+## [orch](https://github.com/mojzis/orch)
+
+Python | ★0 | 3 issues | [Pages](https://mojzis.github.io/orch/)
+
+
+**Last commit:** `4cd78db2` Release 0.1.1 (github-actions[bot], 2026-12-23 20:08:40+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (5):** [#27](https://github.com/mojzis/orch/pull/27), [#26](https://github.com/mojzis/orch/pull/26), [#25](https://github.com/mojzis/orch/pull/25), [#24](https://github.com/mojzis/orch/pull/24), [#10](https://github.com/mojzis/orch/pull/10)
+
+
+
+**Open issues (3):**
+
+- [#30](https://github.com/mojzis/orch/issues/30) Flaky CI: a run with parallel review and QA sometimes ends failed (1d)
+- [#28](https://github.com/mojzis/orch/issues/28) needs-replan after plan review can't be resumed: orch run replays the cached review (1d)
+- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (35d)
+
+
+
+
+---
+
+
+## [planes](https://github.com/mojzis/planes)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
+
+
+**Last commit:** `82ee5752` Add planes for square origami paper (#31) (Mojzis, 2026-12-23 15:21:50+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#30](https://github.com/mojzis/planes/pull/30), [#29](https://github.com/mojzis/planes/pull/29)
+
+
+
+
+---
+
+
 ## [projects](https://github.com/mojzis/projects)
 
 Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
@@ -108,6 +126,28 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
 
 
 **Open PRs (1):** [#41](https://github.com/mojzis/projects/pull/41)
+
+
+
+
+---
+
+
+## [pycoati](https://github.com/mojzis/pycoati)
+
+Rust | ★1 | 0 issues | [Pages](https://mojzis.github.io/pycoati/)
+
+
+**Last commit:** `fa92ec53` Per-fixture setup time (--fixture-timing) (#62) (Mojzis, 2026-12-23 12:39:52+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#61](https://github.com/mojzis/pycoati/pull/61)
 
 
 
@@ -193,9 +233,9 @@ Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
 
 **Open issues (3):**
 
-- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (16d)
-- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (188d)
-- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (188d)
+- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (17d)
+- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (189d)
+- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (189d)
 
 
 
@@ -226,24 +266,7 @@ Rust | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (11d)
-
-
-
-
----
-
-
-## [fuj-drills](https://github.com/mojzis/fuj-drills)
-
-JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/fuj-drills/)
-
-
-**Last commit:** `a1e8488e` Merge pull request #2 from mojzis/oprava-hodu (jojik-afk, 2026-12-20 22:37:17+00:00)
-
-
-
-**CI:** PASS
+- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (12d)
 
 
 
@@ -332,7 +355,7 @@ Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
 
 **Open issues (1):**
 
-- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (175d)
+- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (176d)
 
 
 
@@ -381,27 +404,7 @@ Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/madoqua/)
 
 **Open issues (1):**
 
-- [#40](https://github.com/mojzis/madoqua/issues/40) Warn when a step nears its timeout_s, and hint at how to find the slow part (8d)
-
-
-
-
----
-
-
-## [planes](https://github.com/mojzis/planes)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
-
-
-**Last commit:** `22833a4b` Show each plane's folding video on its page (#25) (#26) (Mojzis, 2026-12-15 20:12:36+00:00)
-
-
-
-**CI: FAIL** (CI)
-
-
-**Open PRs (2):** [#30](https://github.com/mojzis/planes/pull/30), [#29](https://github.com/mojzis/planes/pull/29)
+- [#40](https://github.com/mojzis/madoqua/issues/40) Warn when a step nears its timeout_s, and hint at how to find the slow part (9d)
 
 
 
@@ -467,8 +470,8 @@ Python | ★0 | 2 issues
 
 **Open issues (2):**
 
-- [#15](https://github.com/mojzis/deedum/issues/15) poe fix reformats Python quoted in docs/research/*.md (6d)
-- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (9d)
+- [#15](https://github.com/mojzis/deedum/issues/15) poe fix reformats Python quoted in docs/research/*.md (7d)
+- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (10d)
 
 
 
@@ -525,7 +528,7 @@ Python | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#3](https://github.com/mojzis/relnotes/issues/3) body: notes of tags whose release failed are never published (6d)
+- [#3](https://github.com/mojzis/relnotes/issues/3) body: notes of tags whose release failed are never published (7d)
 
 
 
