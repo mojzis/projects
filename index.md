@@ -1,46 +1,6 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-12-24 12:58:17 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 50 | **Open issues:** 12
-
----
-
-
-## [fuj-drills](https://github.com/mojzis/fuj-drills)
-
-JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/fuj-drills/)
-
-
-**Last commit:** `a1e8488e` Merge pull request #2 from mojzis/oprava-hodu (jojik-afk, 2026-12-20 22:37:17+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#4](https://github.com/mojzis/fuj-drills/pull/4), [#3](https://github.com/mojzis/fuj-drills/pull/3)
-
-
-
-
----
-
-
-## [brick-racer](https://github.com/mojzis/brick-racer)
-
-TypeScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/brick-racer/)
-
-
-**Last commit:** `adcae40a` v2 pitch asks orch for the artist role, tuned to the art direction (#5) (Mojzis, 2026-12-23 19:14:29+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
-**Orphan branches (1):** `orch/20261223-203410`
-
+**Generated:** 2026-12-25 12:49:18 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 50 | **Open issues:** 18
 
 ---
 
@@ -65,27 +25,27 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
 ---
 
 
-## [orch](https://github.com/mojzis/orch)
+## [deedum](https://github.com/mojzis/deedum)
 
-Python | ★0 | 3 issues | [Pages](https://mojzis.github.io/orch/)
+Python | ★0 | 3 issues
 
 
-**Last commit:** `4cd78db2` Release 0.1.1 (github-actions[bot], 2026-12-23 20:08:40+00:00)
+**Last commit:** `615a359c` Merge pull request #14 from mojzis/layout-photo-checks (Mojzis, 2026-12-16 22:18:35+00:00)
 
 
 
 **CI:** PASS
 
 
-**Open PRs (5):** [#27](https://github.com/mojzis/orch/pull/27), [#26](https://github.com/mojzis/orch/pull/26), [#25](https://github.com/mojzis/orch/pull/25), [#24](https://github.com/mojzis/orch/pull/24), [#10](https://github.com/mojzis/orch/pull/10)
+**Open PRs (2):** [#18](https://github.com/mojzis/deedum/pull/18), [#16](https://github.com/mojzis/deedum/pull/16)
 
 
 
 **Open issues (3):**
 
-- [#30](https://github.com/mojzis/orch/issues/30) Flaky CI: a run with parallel review and QA sometimes ends failed (1d)
-- [#28](https://github.com/mojzis/orch/issues/28) needs-replan after plan review can't be resumed: orch run replays the cached review (1d)
-- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (35d)
+- [#17](https://github.com/mojzis/deedum/issues/17) layout: overflow reported for content inside a scrolling ancestor (0d)
+- [#15](https://github.com/mojzis/deedum/issues/15) poe fix reformats Python quoted in docs/research/*.md (8d)
+- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (11d)
 
 
 
@@ -93,19 +53,33 @@ Python | ★0 | 3 issues | [Pages](https://mojzis.github.io/orch/)
 ---
 
 
-## [planes](https://github.com/mojzis/planes)
+## [brick-racer](https://github.com/mojzis/brick-racer)
 
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
+TypeScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/brick-racer/)
 
 
-**Last commit:** `82ee5752` Add planes for square origami paper (#31) (Mojzis, 2026-12-23 15:21:50+00:00)
+**Last commit:** `cdba193e` Pitch: Brick Racer v2, harder tracks and a bigger garage (#6) (Mojzis, 2026-12-24 19:26:33+00:00)
 
 
 
 **CI:** PASS
 
 
-**Open PRs (2):** [#30](https://github.com/mojzis/planes/pull/30), [#29](https://github.com/mojzis/planes/pull/29)
+
+
+---
+
+
+## [fuj-drills](https://github.com/mojzis/fuj-drills)
+
+JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/fuj-drills/)
+
+
+**Last commit:** `b00b3a5d` Merge pull request #4 from mojzis/titulni-stranka (Mojzis, 2026-12-24 15:10:22+00:00)
+
+
+
+**CI:** PASS
 
 
 
@@ -126,6 +100,57 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
 
 
 **Open PRs (1):** [#41](https://github.com/mojzis/projects/pull/41)
+
+
+
+
+---
+
+
+## [orch](https://github.com/mojzis/orch)
+
+Python | ★0 | 6 issues | [Pages](https://mojzis.github.io/orch/)
+
+
+**Last commit:** `4cd78db2` Release 0.1.1 (github-actions[bot], 2026-12-23 20:08:40+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (5):** [#27](https://github.com/mojzis/orch/pull/27), [#26](https://github.com/mojzis/orch/pull/26), [#25](https://github.com/mojzis/orch/pull/25), [#24](https://github.com/mojzis/orch/pull/24), [#10](https://github.com/mojzis/orch/pull/10)
+
+
+
+**Open issues (6):**
+
+- [#36](https://github.com/mojzis/orch/issues/36) QA holds up phases: repeated quiet-machine timings while other checkers load the machine (0d)
+- [#35](https://github.com/mojzis/orch/issues/35) Lead steps lose the prompt cache whenever the role changes (0d)
+- [#34](https://github.com/mojzis/orch/issues/34) Gate blames a session for a protected-file commit a human made while the phase waited for answers (0d)
+- [#30](https://github.com/mojzis/orch/issues/30) Flaky CI: a run with parallel review and QA sometimes ends failed (1d)
+- [#28](https://github.com/mojzis/orch/issues/28) needs-replan after plan review can't be resumed: orch run replays the cached review (2d)
+- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (36d)
+
+
+
+
+---
+
+
+## [planes](https://github.com/mojzis/planes)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
+
+
+**Last commit:** `82ee5752` Add planes for square origami paper (#31) (Mojzis, 2026-12-23 15:21:50+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#30](https://github.com/mojzis/planes/pull/30), [#29](https://github.com/mojzis/planes/pull/29)
 
 
 
@@ -233,9 +258,9 @@ Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
 
 **Open issues (3):**
 
-- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (17d)
-- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (189d)
-- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (189d)
+- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (18d)
+- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (190d)
+- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (190d)
 
 
 
@@ -266,7 +291,7 @@ Rust | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (12d)
+- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (13d)
 
 
 
@@ -355,7 +380,7 @@ Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
 
 **Open issues (1):**
 
-- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (176d)
+- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (177d)
 
 
 
@@ -404,7 +429,7 @@ Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/madoqua/)
 
 **Open issues (1):**
 
-- [#40](https://github.com/mojzis/madoqua/issues/40) Warn when a step nears its timeout_s, and hint at how to find the slow part (9d)
+- [#40](https://github.com/mojzis/madoqua/issues/40) Warn when a step nears its timeout_s, and hint at how to find the slow part (10d)
 
 
 
@@ -434,7 +459,7 @@ JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/bounceflow/)
 
 ## [introspect](https://github.com/mojzis/introspect)
 
-Python | ★4 | 0 issues | [Pages](https://mojzis.github.io/introspect/)
+Python | ★4 | 2 issues | [Pages](https://mojzis.github.io/introspect/)
 
 
 **Last commit:** `8e2e3dbc` Release v0.3.15 (mojzis, 2026-12-17 07:54:25+00:00)
@@ -448,32 +473,15 @@ Python | ★4 | 0 issues | [Pages](https://mojzis.github.io/introspect/)
 
 
 
-
-**Orphan branches (5):** `claude/pypi-description-missing-9i4win`, `claude/terminal-ui-redesign`, `claude/tokenscape-v1`, `ideas`, `wip/exe-vm-2026-11-15`
-
-
----
-
-
-## [deedum](https://github.com/mojzis/deedum)
-
-Python | ★0 | 2 issues
-
-
-**Last commit:** `615a359c` Merge pull request #14 from mojzis/layout-photo-checks (Mojzis, 2026-12-16 22:18:35+00:00)
-
-
-
-**CI:** PASS
-
-
-
 **Open issues (2):**
 
-- [#15](https://github.com/mojzis/deedum/issues/15) poe fix reformats Python quoted in docs/research/*.md (7d)
-- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (10d)
+- [#128](https://github.com/mojzis/introspect/issues/128) Say that timestamps are naive UTC; casting to TIMESTAMPTZ silently shifts them (0d)
+- [#127](https://github.com/mojzis/introspect/issues/127) session_stats: add tool time per session with overlapping calls merged (0d)
 
 
+
+
+**Orphan branches (5):** `claude/pypi-description-missing-9i4win`, `claude/terminal-ui-redesign`, `claude/tokenscape-v1`, `ideas`, `wip/exe-vm-2026-11-15`
 
 
 ---
@@ -528,7 +536,7 @@ Python | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#3](https://github.com/mojzis/relnotes/issues/3) body: notes of tags whose release failed are never published (7d)
+- [#3](https://github.com/mojzis/relnotes/issues/3) body: notes of tags whose release failed are never published (8d)
 
 
 
