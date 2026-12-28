@@ -1,6 +1,59 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-12-27 12:20:50 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 50 | **Open issues:** 18
+**Generated:** 2026-12-28 15:03:23 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 51 | **Open issues:** 18
+
+---
+
+
+## [orch](https://github.com/mojzis/orch)
+
+Python | ★0 | 6 issues | [Pages](https://mojzis.github.io/orch/)
+
+
+**Last commit:** `4cd78db2` Release 0.1.1 (github-actions[bot], 2026-12-23 20:08:40+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (5):** [#38](https://github.com/mojzis/orch/pull/38), [#37](https://github.com/mojzis/orch/pull/37), [#27](https://github.com/mojzis/orch/pull/27), [#26](https://github.com/mojzis/orch/pull/26), [#10](https://github.com/mojzis/orch/pull/10)
+
+
+
+**Open issues (6):**
+
+- [#36](https://github.com/mojzis/orch/issues/36) QA holds up phases: repeated quiet-machine timings while other checkers load the machine (3d)
+- [#35](https://github.com/mojzis/orch/issues/35) Lead steps lose the prompt cache whenever the role changes (3d)
+- [#34](https://github.com/mojzis/orch/issues/34) Gate blames a session for a protected-file commit a human made while the phase waited for answers (3d)
+- [#30](https://github.com/mojzis/orch/issues/30) Flaky CI: a run with parallel review and QA sometimes ends failed (5d)
+- [#28](https://github.com/mojzis/orch/issues/28) needs-replan after plan review can't be resumed: orch run replays the cached review (5d)
+- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (39d)
+
+
+
+
+---
+
+
+## [pycoati](https://github.com/mojzis/pycoati)
+
+Rust | ★1 | 0 issues | [Pages](https://mojzis.github.io/pycoati/)
+
+
+**Last commit:** `fa92ec53` Per-fixture setup time (--fixture-timing) (#62) (Mojzis, 2026-12-23 12:39:52+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#61](https://github.com/mojzis/pycoati/pull/61)
+
+
+
 
 ---
 
@@ -20,6 +73,66 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
 
 
 **Orphan branches (1):** `wip/2026-09-19`
+
+
+---
+
+
+## [brick-racer](https://github.com/mojzis/brick-racer)
+
+TypeScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/brick-racer/)
+
+
+**Last commit:** `cdba193e` Pitch: Brick Racer v2, harder tracks and a bigger garage (#6) (Mojzis, 2026-12-24 19:26:33+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#7](https://github.com/mojzis/brick-racer/pull/7)
+
+
+
+
+---
+
+
+## [planes](https://github.com/mojzis/planes)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
+
+
+**Last commit:** `82ee5752` Add planes for square origami paper (#31) (Mojzis, 2026-12-23 15:21:50+00:00)
+
+
+
+**CI: FAIL** (CI)
+
+
+**Open PRs (2):** [#32](https://github.com/mojzis/planes/pull/32), [#30](https://github.com/mojzis/planes/pull/30)
+
+
+
+
+---
+
+
+## [bounceflow](https://github.com/mojzis/bounceflow)
+
+JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/bounceflow/)
+
+
+**Last commit:** `4596c512` Bump the minor-and-patch group across 1 directory with 4 updates (#19) (dependabot[bot], 2026-12-12 09:29:23+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#22](https://github.com/mojzis/bounceflow/pull/22)
+
+
 
 
 ---
@@ -63,26 +176,9 @@ Python | ★0 | 3 issues
 
 **Open issues (3):**
 
-- [#17](https://github.com/mojzis/deedum/issues/17) layout: overflow reported for content inside a scrolling ancestor (2d)
-- [#15](https://github.com/mojzis/deedum/issues/15) poe fix reformats Python quoted in docs/research/*.md (10d)
-- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (13d)
-
-
-
-
----
-
-
-## [brick-racer](https://github.com/mojzis/brick-racer)
-
-TypeScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/brick-racer/)
-
-
-**Last commit:** `cdba193e` Pitch: Brick Racer v2, harder tracks and a bigger garage (#6) (Mojzis, 2026-12-24 19:26:33+00:00)
-
-
-
-**CI:** PASS
+- [#17](https://github.com/mojzis/deedum/issues/17) layout: overflow reported for content inside a scrolling ancestor (3d)
+- [#15](https://github.com/mojzis/deedum/issues/15) poe fix reformats Python quoted in docs/research/*.md (11d)
+- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (14d)
 
 
 
@@ -100,79 +196,6 @@ JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/fuj-drills/)
 
 
 **CI:** PASS
-
-
-
-
----
-
-
-## [orch](https://github.com/mojzis/orch)
-
-Python | ★0 | 6 issues | [Pages](https://mojzis.github.io/orch/)
-
-
-**Last commit:** `4cd78db2` Release 0.1.1 (github-actions[bot], 2026-12-23 20:08:40+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (5):** [#27](https://github.com/mojzis/orch/pull/27), [#26](https://github.com/mojzis/orch/pull/26), [#25](https://github.com/mojzis/orch/pull/25), [#24](https://github.com/mojzis/orch/pull/24), [#10](https://github.com/mojzis/orch/pull/10)
-
-
-
-**Open issues (6):**
-
-- [#36](https://github.com/mojzis/orch/issues/36) QA holds up phases: repeated quiet-machine timings while other checkers load the machine (2d)
-- [#35](https://github.com/mojzis/orch/issues/35) Lead steps lose the prompt cache whenever the role changes (2d)
-- [#34](https://github.com/mojzis/orch/issues/34) Gate blames a session for a protected-file commit a human made while the phase waited for answers (2d)
-- [#30](https://github.com/mojzis/orch/issues/30) Flaky CI: a run with parallel review and QA sometimes ends failed (3d)
-- [#28](https://github.com/mojzis/orch/issues/28) needs-replan after plan review can't be resumed: orch run replays the cached review (4d)
-- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (38d)
-
-
-
-
----
-
-
-## [planes](https://github.com/mojzis/planes)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
-
-
-**Last commit:** `82ee5752` Add planes for square origami paper (#31) (Mojzis, 2026-12-23 15:21:50+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#30](https://github.com/mojzis/planes/pull/30), [#29](https://github.com/mojzis/planes/pull/29)
-
-
-
-
----
-
-
-## [pycoati](https://github.com/mojzis/pycoati)
-
-Rust | ★1 | 0 issues | [Pages](https://mojzis.github.io/pycoati/)
-
-
-**Last commit:** `fa92ec53` Per-fixture setup time (--fixture-timing) (#62) (Mojzis, 2026-12-23 12:39:52+00:00)
-
-
-> ⚠️ **Untagged release:** main has 1 commit without a tag.
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#61](https://github.com/mojzis/pycoati/pull/61)
 
 
 
@@ -258,9 +281,9 @@ Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
 
 **Open issues (3):**
 
-- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (20d)
-- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (192d)
-- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (192d)
+- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (21d)
+- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (193d)
+- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (193d)
 
 
 
@@ -291,7 +314,7 @@ Rust | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (15d)
+- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (16d)
 
 
 
@@ -380,7 +403,7 @@ Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
 
 **Open issues (1):**
 
-- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (179d)
+- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (180d)
 
 
 
@@ -429,27 +452,7 @@ Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/madoqua/)
 
 **Open issues (1):**
 
-- [#40](https://github.com/mojzis/madoqua/issues/40) Warn when a step nears its timeout_s, and hint at how to find the slow part (12d)
-
-
-
-
----
-
-
-## [bounceflow](https://github.com/mojzis/bounceflow)
-
-JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/bounceflow/)
-
-
-**Last commit:** `4596c512` Bump the minor-and-patch group across 1 directory with 4 updates (#19) (dependabot[bot], 2026-12-12 09:29:23+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#21](https://github.com/mojzis/bounceflow/pull/21)
+- [#40](https://github.com/mojzis/madoqua/issues/40) Warn when a step nears its timeout_s, and hint at how to find the slow part (14d)
 
 
 
@@ -475,8 +478,8 @@ Python | ★4 | 2 issues | [Pages](https://mojzis.github.io/introspect/)
 
 **Open issues (2):**
 
-- [#128](https://github.com/mojzis/introspect/issues/128) Say that timestamps are naive UTC; casting to TIMESTAMPTZ silently shifts them (2d)
-- [#127](https://github.com/mojzis/introspect/issues/127) session_stats: add tool time per session with overlapping calls merged (2d)
+- [#128](https://github.com/mojzis/introspect/issues/128) Say that timestamps are naive UTC; casting to TIMESTAMPTZ silently shifts them (3d)
+- [#127](https://github.com/mojzis/introspect/issues/127) session_stats: add tool time per session with overlapping calls merged (3d)
 
 
 
@@ -536,7 +539,7 @@ Python | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#3](https://github.com/mojzis/relnotes/issues/3) body: notes of tags whose release failed are never published (10d)
+- [#3](https://github.com/mojzis/relnotes/issues/3) body: notes of tags whose release failed are never published (11d)
 
 
 
@@ -738,7 +741,7 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/sketchpy/)
 
 
 
-**CI:** PASS
+**CI: FAIL** (npm_and_yarn in /. - Update #1829056789)
 
 
 **Open PRs (9):** [#82](https://github.com/mojzis/sketchpy/pull/82), [#81](https://github.com/mojzis/sketchpy/pull/81), [#80](https://github.com/mojzis/sketchpy/pull/80), [#79](https://github.com/mojzis/sketchpy/pull/79), [#78](https://github.com/mojzis/sketchpy/pull/78), [#77](https://github.com/mojzis/sketchpy/pull/77), [#76](https://github.com/mojzis/sketchpy/pull/76), [#75](https://github.com/mojzis/sketchpy/pull/75), [#65](https://github.com/mojzis/sketchpy/pull/65)
