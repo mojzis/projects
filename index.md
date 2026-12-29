@@ -1,56 +1,23 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-12-28 15:03:23 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 51 | **Open issues:** 18
+**Generated:** 2026-12-29 14:12:25 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 51 | **Open issues:** 19
 
 ---
 
 
-## [orch](https://github.com/mojzis/orch)
+## [brick-racer](https://github.com/mojzis/brick-racer)
 
-Python | ★0 | 6 issues | [Pages](https://mojzis.github.io/orch/)
+TypeScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/brick-racer/)
 
 
-**Last commit:** `4cd78db2` Release 0.1.1 (github-actions[bot], 2026-12-23 20:08:40+00:00)
+**Last commit:** `7b68a4b5` Add three tracks with birds, and rockets that point up (#8) (Mojzis, 2026-12-29 07:05:04+00:00)
 
 
 
 **CI:** PASS
 
 
-**Open PRs (5):** [#38](https://github.com/mojzis/orch/pull/38), [#37](https://github.com/mojzis/orch/pull/37), [#27](https://github.com/mojzis/orch/pull/27), [#26](https://github.com/mojzis/orch/pull/26), [#10](https://github.com/mojzis/orch/pull/10)
-
-
-
-**Open issues (6):**
-
-- [#36](https://github.com/mojzis/orch/issues/36) QA holds up phases: repeated quiet-machine timings while other checkers load the machine (3d)
-- [#35](https://github.com/mojzis/orch/issues/35) Lead steps lose the prompt cache whenever the role changes (3d)
-- [#34](https://github.com/mojzis/orch/issues/34) Gate blames a session for a protected-file commit a human made while the phase waited for answers (3d)
-- [#30](https://github.com/mojzis/orch/issues/30) Flaky CI: a run with parallel review and QA sometimes ends failed (5d)
-- [#28](https://github.com/mojzis/orch/issues/28) needs-replan after plan review can't be resumed: orch run replays the cached review (5d)
-- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (39d)
-
-
-
-
----
-
-
-## [pycoati](https://github.com/mojzis/pycoati)
-
-Rust | ★1 | 0 issues | [Pages](https://mojzis.github.io/pycoati/)
-
-
-**Last commit:** `fa92ec53` Per-fixture setup time (--fixture-timing) (#62) (Mojzis, 2026-12-23 12:39:52+00:00)
-
-
-> ⚠️ **Untagged release:** main has 1 commit without a tag.
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#61](https://github.com/mojzis/pycoati/pull/61)
+**Open PRs (1):** [#7](https://github.com/mojzis/brick-racer/pull/7)
 
 
 
@@ -78,19 +45,129 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
 ---
 
 
-## [brick-racer](https://github.com/mojzis/brick-racer)
+## [zorilla](https://github.com/mojzis/zorilla)
 
-TypeScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/brick-racer/)
+Rust | ★0 | 0 issues | [Pages](https://mojzis.github.io/zorilla/)
 
 
-**Last commit:** `cdba193e` Pitch: Brick Racer v2, harder tracks and a bigger garage (#6) (Mojzis, 2026-12-24 19:26:33+00:00)
+**Last commit:** `614540f2` Release v0.2.13 (mojzis, 2026-12-16 15:11:00+00:00)
 
 
 
 **CI:** PASS
 
 
-**Open PRs (1):** [#7](https://github.com/mojzis/brick-racer/pull/7)
+**Open PRs (2):** [#78](https://github.com/mojzis/zorilla/pull/78), [#76](https://github.com/mojzis/zorilla/pull/76)
+
+
+
+
+---
+
+
+## [ty-find](https://github.com/mojzis/ty-find)
+
+Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
+
+
+**Last commit:** `0a687a41` Release v0.5.7 (mojzis, 2026-12-12 09:59:22+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#179](https://github.com/mojzis/ty-find/pull/179), [#143](https://github.com/mojzis/ty-find/pull/143)
+
+
+
+**Open issues (3):**
+
+- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (22d)
+- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (194d)
+- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (194d)
+
+
+
+
+**Orphan branches (3):** `bumpver`, `claude/inspiring-planck-oq7q47`, `claude/inspiring-thompson-b63rfp`
+
+
+---
+
+
+## [projects](https://github.com/mojzis/projects)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
+
+
+**Last commit:** `d7b615ec` Bump zorilla to 0.2.9 (#40) (Mojzis, 2026-12-14 00:12:56+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
+**Open PRs (1):** [#41](https://github.com/mojzis/projects/pull/41)
+
+
+
+
+---
+
+
+## [orch](https://github.com/mojzis/orch)
+
+Python | ★0 | 6 issues | [Pages](https://mojzis.github.io/orch/)
+
+
+**Last commit:** `4cd78db2` Release 0.1.1 (github-actions[bot], 2026-12-23 20:08:40+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (5):** [#38](https://github.com/mojzis/orch/pull/38), [#37](https://github.com/mojzis/orch/pull/37), [#27](https://github.com/mojzis/orch/pull/27), [#26](https://github.com/mojzis/orch/pull/26), [#10](https://github.com/mojzis/orch/pull/10)
+
+
+
+**Open issues (6):**
+
+- [#36](https://github.com/mojzis/orch/issues/36) QA holds up phases: repeated quiet-machine timings while other checkers load the machine (4d)
+- [#35](https://github.com/mojzis/orch/issues/35) Lead steps lose the prompt cache whenever the role changes (4d)
+- [#34](https://github.com/mojzis/orch/issues/34) Gate blames a session for a protected-file commit a human made while the phase waited for answers (4d)
+- [#30](https://github.com/mojzis/orch/issues/30) Flaky CI: a run with parallel review and QA sometimes ends failed (6d)
+- [#28](https://github.com/mojzis/orch/issues/28) needs-replan after plan review can't be resumed: orch run replays the cached review (6d)
+- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (40d)
+
+
+
+
+---
+
+
+## [pycoati](https://github.com/mojzis/pycoati)
+
+Rust | ★1 | 1 issues | [Pages](https://mojzis.github.io/pycoati/)
+
+
+**Last commit:** `fa92ec53` Per-fixture setup time (--fixture-timing) (#62) (Mojzis, 2026-12-23 12:39:52+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#61](https://github.com/mojzis/pycoati/pull/61)
+
+
+
+**Open issues (1):**
+
+- [#63](https://github.com/mojzis/pycoati/issues/63) Guide: drop .pycoati-mutation.toml, report mutation results instead (0d)
 
 
 
@@ -138,26 +215,6 @@ JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/bounceflow/)
 ---
 
 
-## [projects](https://github.com/mojzis/projects)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
-
-
-**Last commit:** `d7b615ec` Bump zorilla to 0.2.9 (#40) (Mojzis, 2026-12-14 00:12:56+00:00)
-
-
-
-**CI:** UNKNOWN
-
-
-**Open PRs (1):** [#41](https://github.com/mojzis/projects/pull/41)
-
-
-
-
----
-
-
 ## [deedum](https://github.com/mojzis/deedum)
 
 Python | ★0 | 3 issues
@@ -176,9 +233,9 @@ Python | ★0 | 3 issues
 
 **Open issues (3):**
 
-- [#17](https://github.com/mojzis/deedum/issues/17) layout: overflow reported for content inside a scrolling ancestor (3d)
-- [#15](https://github.com/mojzis/deedum/issues/15) poe fix reformats Python quoted in docs/research/*.md (11d)
-- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (14d)
+- [#17](https://github.com/mojzis/deedum/issues/17) layout: overflow reported for content inside a scrolling ancestor (4d)
+- [#15](https://github.com/mojzis/deedum/issues/15) poe fix reformats Python quoted in docs/research/*.md (12d)
+- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (15d)
 
 
 
@@ -243,57 +300,6 @@ Python | ★0 | 0 issues
 ---
 
 
-## [zorilla](https://github.com/mojzis/zorilla)
-
-Rust | ★0 | 0 issues | [Pages](https://mojzis.github.io/zorilla/)
-
-
-**Last commit:** `614540f2` Release v0.2.13 (mojzis, 2026-12-16 15:11:00+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#77](https://github.com/mojzis/zorilla/pull/77), [#76](https://github.com/mojzis/zorilla/pull/76)
-
-
-
-
----
-
-
-## [ty-find](https://github.com/mojzis/ty-find)
-
-Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
-
-
-**Last commit:** `0a687a41` Release v0.5.7 (mojzis, 2026-12-12 09:59:22+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#178](https://github.com/mojzis/ty-find/pull/178), [#143](https://github.com/mojzis/ty-find/pull/143)
-
-
-
-**Open issues (3):**
-
-- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (21d)
-- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (193d)
-- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (193d)
-
-
-
-
-**Orphan branches (3):** `bumpver`, `claude/inspiring-planck-oq7q47`, `claude/inspiring-thompson-b63rfp`
-
-
----
-
-
 ## [rust-template](https://github.com/mojzis/rust-template)
 
 Rust | ★0 | 1 issues
@@ -314,7 +320,7 @@ Rust | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (16d)
+- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (17d)
 
 
 
@@ -403,7 +409,7 @@ Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
 
 **Open issues (1):**
 
-- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (180d)
+- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (181d)
 
 
 
@@ -478,8 +484,8 @@ Python | ★4 | 2 issues | [Pages](https://mojzis.github.io/introspect/)
 
 **Open issues (2):**
 
-- [#128](https://github.com/mojzis/introspect/issues/128) Say that timestamps are naive UTC; casting to TIMESTAMPTZ silently shifts them (3d)
-- [#127](https://github.com/mojzis/introspect/issues/127) session_stats: add tool time per session with overlapping calls merged (3d)
+- [#128](https://github.com/mojzis/introspect/issues/128) Say that timestamps are naive UTC; casting to TIMESTAMPTZ silently shifts them (4d)
+- [#127](https://github.com/mojzis/introspect/issues/127) session_stats: add tool time per session with overlapping calls merged (4d)
 
 
 
@@ -539,7 +545,7 @@ Python | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#3](https://github.com/mojzis/relnotes/issues/3) body: notes of tags whose release failed are never published (11d)
+- [#3](https://github.com/mojzis/relnotes/issues/3) body: notes of tags whose release failed are never published (12d)
 
 
 
