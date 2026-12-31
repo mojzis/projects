@@ -1,35 +1,33 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-12-30 13:22:41 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 51 | **Open issues:** 19
+**Generated:** 2026-12-31 13:40:21 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 51 | **Open issues:** 20
 
 ---
 
 
-## [introspect](https://github.com/mojzis/introspect)
+## [zorilla](https://github.com/mojzis/zorilla)
 
-Python | ★4 | 2 issues | [Pages](https://mojzis.github.io/introspect/)
+Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/zorilla/)
 
 
-**Last commit:** `8e2e3dbc` Release v0.3.15 (mojzis, 2026-12-17 07:54:25+00:00)
+**Last commit:** `7e602e14` ZR003: recognise assertions made through a same-file helper (#80) (Mojzis, 2026-12-31 13:29:57+00:00)
 
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
 
 
 **CI:** PASS
 
 
-**Open PRs (3):** [#124](https://github.com/mojzis/introspect/pull/124), [#85](https://github.com/mojzis/introspect/pull/85), [#48](https://github.com/mojzis/introspect/pull/48)
+**Open PRs (2):** [#78](https://github.com/mojzis/zorilla/pull/78), [#76](https://github.com/mojzis/zorilla/pull/76)
 
 
 
-**Open issues (2):**
+**Open issues (1):**
 
-- [#128](https://github.com/mojzis/introspect/issues/128) Say that timestamps are naive UTC; casting to TIMESTAMPTZ silently shifts them (5d)
-- [#127](https://github.com/mojzis/introspect/issues/127) session_stats: add tool time per session with overlapping calls merged (5d)
-
+- [#79](https://github.com/mojzis/zorilla/issues/79) ZR003: recognise assertions made through a helper function (0d, enhancement)
 
 
-
-**Orphan branches (6):** `claude/bold-hamilton-il3ol5`, `claude/pypi-description-missing-9i4win`, `claude/terminal-ui-redesign`, `claude/tokenscape-v1`, `ideas` +1 more
 
 
 ---
@@ -75,6 +73,36 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
 ---
 
 
+## [introspect](https://github.com/mojzis/introspect)
+
+Python | ★4 | 2 issues | [Pages](https://mojzis.github.io/introspect/)
+
+
+**Last commit:** `8e2e3dbc` Release v0.3.15 (mojzis, 2026-12-17 07:54:25+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (3):** [#124](https://github.com/mojzis/introspect/pull/124), [#85](https://github.com/mojzis/introspect/pull/85), [#48](https://github.com/mojzis/introspect/pull/48)
+
+
+
+**Open issues (2):**
+
+- [#128](https://github.com/mojzis/introspect/issues/128) Say that timestamps are naive UTC; casting to TIMESTAMPTZ silently shifts them (6d)
+- [#127](https://github.com/mojzis/introspect/issues/127) session_stats: add tool time per session with overlapping calls merged (6d)
+
+
+
+
+**Orphan branches (6):** `claude/bold-hamilton-il3ol5`, `claude/pypi-description-missing-9i4win`, `claude/terminal-ui-redesign`, `claude/tokenscape-v1`, `ideas` +1 more
+
+
+---
+
+
 ## [brick-racer](https://github.com/mojzis/brick-racer)
 
 TypeScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/brick-racer/)
@@ -88,26 +116,6 @@ TypeScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/brick-racer/)
 
 
 **Open PRs (1):** [#7](https://github.com/mojzis/brick-racer/pull/7)
-
-
-
-
----
-
-
-## [zorilla](https://github.com/mojzis/zorilla)
-
-Rust | ★0 | 0 issues | [Pages](https://mojzis.github.io/zorilla/)
-
-
-**Last commit:** `614540f2` Release v0.2.13 (mojzis, 2026-12-16 15:11:00+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#78](https://github.com/mojzis/zorilla/pull/78), [#76](https://github.com/mojzis/zorilla/pull/76)
 
 
 
@@ -133,9 +141,9 @@ Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
 
 **Open issues (3):**
 
-- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (23d)
-- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (195d)
-- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (195d)
+- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (24d)
+- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (196d)
+- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (196d)
 
 
 
@@ -164,12 +172,12 @@ Python | ★0 | 6 issues | [Pages](https://mojzis.github.io/orch/)
 
 **Open issues (6):**
 
-- [#36](https://github.com/mojzis/orch/issues/36) QA holds up phases: repeated quiet-machine timings while other checkers load the machine (5d)
-- [#35](https://github.com/mojzis/orch/issues/35) Lead steps lose the prompt cache whenever the role changes (5d)
-- [#34](https://github.com/mojzis/orch/issues/34) Gate blames a session for a protected-file commit a human made while the phase waited for answers (5d)
-- [#30](https://github.com/mojzis/orch/issues/30) Flaky CI: a run with parallel review and QA sometimes ends failed (7d)
-- [#28](https://github.com/mojzis/orch/issues/28) needs-replan after plan review can't be resumed: orch run replays the cached review (7d)
-- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (41d)
+- [#36](https://github.com/mojzis/orch/issues/36) QA holds up phases: repeated quiet-machine timings while other checkers load the machine (6d)
+- [#35](https://github.com/mojzis/orch/issues/35) Lead steps lose the prompt cache whenever the role changes (6d)
+- [#34](https://github.com/mojzis/orch/issues/34) Gate blames a session for a protected-file commit a human made while the phase waited for answers (6d)
+- [#30](https://github.com/mojzis/orch/issues/30) Flaky CI: a run with parallel review and QA sometimes ends failed (8d)
+- [#28](https://github.com/mojzis/orch/issues/28) needs-replan after plan review can't be resumed: orch run replays the cached review (8d)
+- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (42d)
 
 
 
@@ -197,7 +205,7 @@ Rust | ★1 | 1 issues | [Pages](https://mojzis.github.io/pycoati/)
 
 **Open issues (1):**
 
-- [#63](https://github.com/mojzis/pycoati/issues/63) Guide: drop .pycoati-mutation.toml, report mutation results instead (1d)
+- [#63](https://github.com/mojzis/pycoati/issues/63) Guide: drop .pycoati-mutation.toml, report mutation results instead (2d)
 
 
 
@@ -263,9 +271,9 @@ Python | ★0 | 3 issues
 
 **Open issues (3):**
 
-- [#17](https://github.com/mojzis/deedum/issues/17) layout: overflow reported for content inside a scrolling ancestor (5d)
-- [#15](https://github.com/mojzis/deedum/issues/15) poe fix reformats Python quoted in docs/research/*.md (13d)
-- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (16d)
+- [#17](https://github.com/mojzis/deedum/issues/17) layout: overflow reported for content inside a scrolling ancestor (6d)
+- [#15](https://github.com/mojzis/deedum/issues/15) poe fix reformats Python quoted in docs/research/*.md (14d)
+- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (17d)
 
 
 
@@ -350,7 +358,7 @@ Rust | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (18d)
+- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (19d)
 
 
 
@@ -439,7 +447,7 @@ Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
 
 **Open issues (1):**
 
-- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (182d)
+- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (183d)
 
 
 
@@ -488,7 +496,7 @@ Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/madoqua/)
 
 **Open issues (1):**
 
-- [#40](https://github.com/mojzis/madoqua/issues/40) Warn when a step nears its timeout_s, and hint at how to find the slow part (15d)
+- [#40](https://github.com/mojzis/madoqua/issues/40) Warn when a step nears its timeout_s, and hint at how to find the slow part (16d)
 
 
 
@@ -545,7 +553,7 @@ Python | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#3](https://github.com/mojzis/relnotes/issues/3) body: notes of tags whose release failed are never published (13d)
+- [#3](https://github.com/mojzis/relnotes/issues/3) body: notes of tags whose release failed are never published (14d)
 
 
 
