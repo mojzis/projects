@@ -1,31 +1,40 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2026-12-31 13:40:21 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 51 | **Open issues:** 20
+**Generated:** 2027-01-01 14:09:41 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 51 | **Open issues:** 20
 
 ---
 
 
-## [zorilla](https://github.com/mojzis/zorilla)
+## [planes](https://github.com/mojzis/planes)
 
-Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/zorilla/)
-
-
-**Last commit:** `7e602e14` ZR003: recognise assertions made through a same-file helper (#80) (Mojzis, 2026-12-31 13:29:57+00:00)
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
 
 
-> ⚠️ **Untagged release:** main has 1 commit without a tag.
+**Last commit:** `429750ae` Steady rubber band launcher page: low rails, band ends below the track (#46) (Mojzis, 2027-01-01 13:47:57+00:00)
+
 
 
 **CI:** PASS
 
 
-**Open PRs (2):** [#78](https://github.com/mojzis/zorilla/pull/78), [#76](https://github.com/mojzis/zorilla/pull/76)
+**Open PRs (2):** [#32](https://github.com/mojzis/planes/pull/32), [#30](https://github.com/mojzis/planes/pull/30)
 
 
 
-**Open issues (1):**
 
-- [#79](https://github.com/mojzis/zorilla/issues/79) ZR003: recognise assertions made through a helper function (0d, enhancement)
+---
+
+
+## [ls](https://github.com/mojzis/ls)
+
+HTML | ★0 | 0 issues | [Pages](https://mojzis.github.io/ls/)
+
+
+**Last commit:** `b34bbdb3` camera: live view through the phone's camera (#2) (Mojzis, 2027-01-01 12:33:43+00:00)
+
+
+
+**CI:** PASS
 
 
 
@@ -73,6 +82,34 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
 ---
 
 
+## [zorilla](https://github.com/mojzis/zorilla)
+
+Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/zorilla/)
+
+
+**Last commit:** `7e602e14` ZR003: recognise assertions made through a same-file helper (#80) (Mojzis, 2026-12-31 13:29:57+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#78](https://github.com/mojzis/zorilla/pull/78), [#76](https://github.com/mojzis/zorilla/pull/76)
+
+
+
+**Open issues (1):**
+
+- [#81](https://github.com/mojzis/zorilla/issues/81) ZR003: recognise assertion helpers imported from test modules (0d)
+
+
+
+
+---
+
+
 ## [introspect](https://github.com/mojzis/introspect)
 
 Python | ★4 | 2 issues | [Pages](https://mojzis.github.io/introspect/)
@@ -91,8 +128,8 @@ Python | ★4 | 2 issues | [Pages](https://mojzis.github.io/introspect/)
 
 **Open issues (2):**
 
-- [#128](https://github.com/mojzis/introspect/issues/128) Say that timestamps are naive UTC; casting to TIMESTAMPTZ silently shifts them (6d)
-- [#127](https://github.com/mojzis/introspect/issues/127) session_stats: add tool time per session with overlapping calls merged (6d)
+- [#128](https://github.com/mojzis/introspect/issues/128) Say that timestamps are naive UTC; casting to TIMESTAMPTZ silently shifts them (7d)
+- [#127](https://github.com/mojzis/introspect/issues/127) session_stats: add tool time per session with overlapping calls merged (7d)
 
 
 
@@ -141,9 +178,9 @@ Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
 
 **Open issues (3):**
 
-- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (24d)
-- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (196d)
-- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (196d)
+- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (25d)
+- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (197d)
+- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (197d)
 
 
 
@@ -172,12 +209,12 @@ Python | ★0 | 6 issues | [Pages](https://mojzis.github.io/orch/)
 
 **Open issues (6):**
 
-- [#36](https://github.com/mojzis/orch/issues/36) QA holds up phases: repeated quiet-machine timings while other checkers load the machine (6d)
-- [#35](https://github.com/mojzis/orch/issues/35) Lead steps lose the prompt cache whenever the role changes (6d)
-- [#34](https://github.com/mojzis/orch/issues/34) Gate blames a session for a protected-file commit a human made while the phase waited for answers (6d)
-- [#30](https://github.com/mojzis/orch/issues/30) Flaky CI: a run with parallel review and QA sometimes ends failed (8d)
-- [#28](https://github.com/mojzis/orch/issues/28) needs-replan after plan review can't be resumed: orch run replays the cached review (8d)
-- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (42d)
+- [#36](https://github.com/mojzis/orch/issues/36) QA holds up phases: repeated quiet-machine timings while other checkers load the machine (7d)
+- [#35](https://github.com/mojzis/orch/issues/35) Lead steps lose the prompt cache whenever the role changes (7d)
+- [#34](https://github.com/mojzis/orch/issues/34) Gate blames a session for a protected-file commit a human made while the phase waited for answers (7d)
+- [#30](https://github.com/mojzis/orch/issues/30) Flaky CI: a run with parallel review and QA sometimes ends failed (9d)
+- [#28](https://github.com/mojzis/orch/issues/28) needs-replan after plan review can't be resumed: orch run replays the cached review (9d)
+- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (43d)
 
 
 
@@ -205,27 +242,7 @@ Rust | ★1 | 1 issues | [Pages](https://mojzis.github.io/pycoati/)
 
 **Open issues (1):**
 
-- [#63](https://github.com/mojzis/pycoati/issues/63) Guide: drop .pycoati-mutation.toml, report mutation results instead (2d)
-
-
-
-
----
-
-
-## [planes](https://github.com/mojzis/planes)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
-
-
-**Last commit:** `82ee5752` Add planes for square origami paper (#31) (Mojzis, 2026-12-23 15:21:50+00:00)
-
-
-
-**CI: FAIL** (CI)
-
-
-**Open PRs (2):** [#32](https://github.com/mojzis/planes/pull/32), [#30](https://github.com/mojzis/planes/pull/30)
+- [#63](https://github.com/mojzis/pycoati/issues/63) Guide: drop .pycoati-mutation.toml, report mutation results instead (3d)
 
 
 
@@ -271,9 +288,9 @@ Python | ★0 | 3 issues
 
 **Open issues (3):**
 
-- [#17](https://github.com/mojzis/deedum/issues/17) layout: overflow reported for content inside a scrolling ancestor (6d)
-- [#15](https://github.com/mojzis/deedum/issues/15) poe fix reformats Python quoted in docs/research/*.md (14d)
-- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (17d)
+- [#17](https://github.com/mojzis/deedum/issues/17) layout: overflow reported for content inside a scrolling ancestor (7d)
+- [#15](https://github.com/mojzis/deedum/issues/15) poe fix reformats Python quoted in docs/research/*.md (15d)
+- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (18d)
 
 
 
@@ -358,7 +375,7 @@ Rust | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (19d)
+- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (20d)
 
 
 
@@ -447,7 +464,7 @@ Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
 
 **Open issues (1):**
 
-- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (183d)
+- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (184d)
 
 
 
@@ -496,7 +513,7 @@ Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/madoqua/)
 
 **Open issues (1):**
 
-- [#40](https://github.com/mojzis/madoqua/issues/40) Warn when a step nears its timeout_s, and hint at how to find the slow part (16d)
+- [#40](https://github.com/mojzis/madoqua/issues/40) Warn when a step nears its timeout_s, and hint at how to find the slow part (17d)
 
 
 
@@ -553,7 +570,7 @@ Python | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#3](https://github.com/mojzis/relnotes/issues/3) body: notes of tags whose release failed are never published (14d)
+- [#3](https://github.com/mojzis/relnotes/issues/3) body: notes of tags whose release failed are never published (15d)
 
 
 
@@ -802,26 +819,6 @@ HTML | ★0 | 0 issues | [Pages](https://mojzis.github.io/ajina/)
 
 
 **Orphan branches (1):** `wip/exe-vm-2026-11-15`
-
-
----
-
-
-## [model2data](https://github.com/mojzis/model2data)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `9af96f50` adding codecov (#2) (jarichb, 2025-12-19 21:50:07+00:00)
-
-
-> ⚠️ **Untagged release:** main has 2 commits without a tag.
-
-
-
-
-
-**Orphan branches (4):** `add-poe-tasks`, `claude/determined-turing-qmjlou`, `feat/add-examples`, `feature/dev-tooling`
 
 
 ---
