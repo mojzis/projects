@@ -1,6 +1,189 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2027-01-02 12:47:40 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 51 | **Open issues:** 24
+**Generated:** 2027-01-02 14:12:30 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 54 | **Open issues:** 29
+
+---
+
+
+## [aesop](https://github.com/mojzis/aesop)
+
+CSS | ★0 | 0 issues | [Pages](https://mojzis.github.io/aesop/)
+
+
+**Last commit:** `6e35c6ae` Bump zorilla to 0.2.14 (#17) (Mojzis, 2027-01-02 12:12:04+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+**Orphan branches (1):** `deedum-from-pypi`
+
+
+---
+
+
+## [projects](https://github.com/mojzis/projects)
+
+Python | ★0 | 1 issues | [Pages](https://mojzis.github.io/projects/)
+
+
+**Last commit:** `f8610c70` bump-tools: roll out tools that are not on the aesop page (#45) (Mojzis, 2027-01-02 14:09:46+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#41](https://github.com/mojzis/projects/pull/41)
+
+
+
+**Open issues (1):**
+
+- [#44](https://github.com/mojzis/projects/issues/44) bump-tools.sh: local tests fail in repos whose tests need extras (0d)
+
+
+
+
+---
+
+
+## [fuj-drills](https://github.com/mojzis/fuj-drills)
+
+JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/fuj-drills/)
+
+
+**Last commit:** `b00b3a5d` Merge pull request #4 from mojzis/titulni-stranka (Mojzis, 2026-12-24 15:10:22+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+**Orphan branches (1):** `deedum-from-pypi`
+
+
+---
+
+
+## [planes](https://github.com/mojzis/planes)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
+
+
+**Last commit:** `26c3e5ec` Bump zorilla to 0.2.14 (#48) (Mojzis, 2027-01-02 12:10:34+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#32](https://github.com/mojzis/planes/pull/32), [#30](https://github.com/mojzis/planes/pull/30)
+
+
+
+
+**Orphan branches (1):** `deedum-from-pypi`
+
+
+---
+
+
+## [deedum](https://github.com/mojzis/deedum)
+
+Python | ★0 | 3 issues
+
+
+**Last commit:** `94c7c36d` Release on PyPI: workflow, release notes, install docs (#20) (Mojzis, 2027-01-02 14:06:27+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#18](https://github.com/mojzis/deedum/pull/18), [#16](https://github.com/mojzis/deedum/pull/16)
+
+
+
+**Open issues (3):**
+
+- [#17](https://github.com/mojzis/deedum/issues/17) layout: overflow reported for content inside a scrolling ancestor (8d)
+- [#15](https://github.com/mojzis/deedum/issues/15) poe fix reformats Python quoted in docs/research/*.md (16d)
+- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (19d)
+
+
+
+
+---
+
+
+## [biston](https://github.com/mojzis/biston)
+
+Rust | ★0 | 3 issues | [Pages](https://mojzis.github.io/biston/)
+
+
+**Last commit:** `1f120c2a` Configure orch: gate command and automatic PRs (#72) (Mojzis, 2027-01-02 10:56:44+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#75](https://github.com/mojzis/biston/pull/75), [#71](https://github.com/mojzis/biston/pull/71)
+
+
+
+**Open issues (3):**
+
+- [#74](https://github.com/mojzis/biston/issues/74) A docstring line starting with `# biston: ignore` suppresses the function (0d)
+- [#73](https://github.com/mojzis/biston/issues/73) `# biston: ignore` above an indented def (method, nested function) has no effect (0d)
+- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (185d)
+
+
+
+
+---
+
+
+## [ty-find](https://github.com/mojzis/ty-find)
+
+Rust | ★4 | 6 issues | [Pages](https://mojzis.github.io/ty-find/)
+
+
+**Last commit:** `b038dc29` Configure orch: gate command and automatic PRs (#180) (Mojzis, 2027-01-02 10:57:35+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+**Open PRs (4):** [#185](https://github.com/mojzis/ty-find/pull/185), [#183](https://github.com/mojzis/ty-find/pull/183), [#179](https://github.com/mojzis/ty-find/pull/179), [#143](https://github.com/mojzis/ty-find/pull/143)
+
+
+
+**Open issues (6):**
+
+- [#184](https://github.com/mojzis/ty-find/issues/184) docs: the 'Pipe from list' examples for refs --stdin do not work (0d)
+- [#182](https://github.com/mojzis/ty-find/issues/182) Symbols in files created after the daemon opened a workspace are not found (0d)
+- [#181](https://github.com/mojzis/ty-find/issues/181) --file with a dotted name never matches, even for a real member (0d)
+- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (26d)
+- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (198d)
+- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (198d)
+
+
+
+
+**Orphan branches (3):** `bumpver`, `claude/inspiring-planck-oq7q47`, `claude/inspiring-thompson-b63rfp`
+
 
 ---
 
@@ -92,32 +275,6 @@ Python | ★0 | 0 issues
 ---
 
 
-## [projects](https://github.com/mojzis/projects)
-
-Python | ★0 | 1 issues | [Pages](https://mojzis.github.io/projects/)
-
-
-**Last commit:** `aad849aa` Bump zorilla to 0.2.14 (#43) (Mojzis, 2027-01-02 12:10:52+00:00)
-
-
-
-**CI:** UNKNOWN
-
-
-**Open PRs (1):** [#41](https://github.com/mojzis/projects/pull/41)
-
-
-
-**Open issues (1):**
-
-- [#44](https://github.com/mojzis/projects/issues/44) bump-tools.sh: local tests fail in repos whose tests need extras (0d)
-
-
-
-
----
-
-
 ## [clauding](https://github.com/mojzis/clauding)
 
 Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/clauding/)
@@ -141,23 +298,6 @@ Python | ★0 | 0 issues
 
 
 **Last commit:** `9d8c697f` Bump zorilla to 0.2.14 (#7) (Mojzis, 2027-01-02 12:12:13+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [aesop](https://github.com/mojzis/aesop)
-
-CSS | ★0 | 0 issues | [Pages](https://mojzis.github.io/aesop/)
-
-
-**Last commit:** `6e35c6ae` Bump zorilla to 0.2.14 (#17) (Mojzis, 2027-01-02 12:12:04+00:00)
 
 
 
@@ -249,7 +389,7 @@ Python | ★0 | 6 issues | [Pages](https://mojzis.github.io/orch/)
 - [#36](https://github.com/mojzis/orch/issues/36) QA holds up phases: repeated quiet-machine timings while other checkers load the machine (8d)
 - [#35](https://github.com/mojzis/orch/issues/35) Lead steps lose the prompt cache whenever the role changes (8d)
 - [#34](https://github.com/mojzis/orch/issues/34) Gate blames a session for a protected-file commit a human made while the phase waited for answers (8d)
-- [#30](https://github.com/mojzis/orch/issues/30) Flaky CI: a run with parallel review and QA sometimes ends failed (9d)
+- [#30](https://github.com/mojzis/orch/issues/30) Flaky CI: a run with parallel review and QA sometimes ends failed (10d)
 - [#28](https://github.com/mojzis/orch/issues/28) needs-replan after plan review can't be resumed: orch run replays the cached review (10d)
 - [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (44d)
 
@@ -291,26 +431,6 @@ HTML | ★0 | 0 issues | [Pages](https://mojzis.github.io/model-comparison/)
 
 
 **Orphan branches (2):** `claude/nifty-thompson-7so8pc`, `tool-bump/gerenuk-0.5.5_madoqua-0.2.8_pycoati-0.2.12`
-
-
----
-
-
-## [planes](https://github.com/mojzis/planes)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
-
-
-**Last commit:** `26c3e5ec` Bump zorilla to 0.2.14 (#48) (Mojzis, 2027-01-02 12:10:34+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#32](https://github.com/mojzis/planes/pull/32), [#30](https://github.com/mojzis/planes/pull/30)
-
-
 
 
 ---
@@ -390,34 +510,6 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/happytube/)
 ---
 
 
-## [deedum](https://github.com/mojzis/deedum)
-
-Python | ★0 | 3 issues
-
-
-**Last commit:** `f05bd003` Bump zorilla to 0.2.14 (#19) (Mojzis, 2027-01-02 12:09:45+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#18](https://github.com/mojzis/deedum/pull/18), [#16](https://github.com/mojzis/deedum/pull/16)
-
-
-
-**Open issues (3):**
-
-- [#17](https://github.com/mojzis/deedum/issues/17) layout: overflow reported for content inside a scrolling ancestor (8d)
-- [#15](https://github.com/mojzis/deedum/issues/15) poe fix reformats Python quoted in docs/research/*.md (16d)
-- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (19d)
-
-
-
-
----
-
-
 ## [comicforge](https://github.com/mojzis/comicforge)
 
 Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/comicforge/)
@@ -460,39 +552,6 @@ Rust | ★0 | 3 issues | [Pages](https://mojzis.github.io/zorilla/)
 - [#81](https://github.com/mojzis/zorilla/issues/81) ZR003: recognise assertion helpers imported from test modules (1d)
 
 
-
-
----
-
-
-## [ty-find](https://github.com/mojzis/ty-find)
-
-Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
-
-
-**Last commit:** `b038dc29` Configure orch: gate command and automatic PRs (#180) (Mojzis, 2027-01-02 10:57:35+00:00)
-
-
-> ⚠️ **Untagged release:** main has 1 commit without a tag.
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#179](https://github.com/mojzis/ty-find/pull/179), [#143](https://github.com/mojzis/ty-find/pull/143)
-
-
-
-**Open issues (3):**
-
-- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (26d)
-- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (198d)
-- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (198d)
-
-
-
-
-**Orphan branches (3):** `bumpver`, `claude/inspiring-planck-oq7q47`, `claude/inspiring-thompson-b63rfp`
 
 
 ---
@@ -602,34 +661,6 @@ Rust | ★2 | 0 issues | [Pages](https://mojzis.github.io/dermestes/)
 ---
 
 
-## [biston](https://github.com/mojzis/biston)
-
-Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
-
-
-**Last commit:** `1f120c2a` Configure orch: gate command and automatic PRs (#72) (Mojzis, 2027-01-02 10:56:44+00:00)
-
-
-> ⚠️ **Untagged release:** main has 1 commit without a tag.
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#71](https://github.com/mojzis/biston/pull/71)
-
-
-
-**Open issues (1):**
-
-- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (185d)
-
-
-
-
----
-
-
 ## [ls](https://github.com/mojzis/ls)
 
 HTML | ★0 | 0 issues | [Pages](https://mojzis.github.io/ls/)
@@ -700,23 +731,6 @@ JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/bounceflow/)
 
 
 **Open PRs (1):** [#22](https://github.com/mojzis/bounceflow/pull/22)
-
-
-
-
----
-
-
-## [fuj-drills](https://github.com/mojzis/fuj-drills)
-
-JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/fuj-drills/)
-
-
-**Last commit:** `b00b3a5d` Merge pull request #4 from mojzis/titulni-stranka (Mojzis, 2026-12-24 15:10:22+00:00)
-
-
-
-**CI:** PASS
 
 
 
