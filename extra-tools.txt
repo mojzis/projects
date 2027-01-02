@@ -1,0 +1,3 @@
+# PyPI packages of ours that bump-tools.sh rolls out too, though the aesop page
+# doesn't list them. One name per line.
+deedum

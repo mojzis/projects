@@ -6,7 +6,7 @@ argument-hint: <owner> [--dry-run] [--tool NAME] [--no-test] [--no-merge] [repo 
 
 # Bump our own tools everywhere
 
-After releasing a tool listed in `<owner>/aesop` `content/tools.yaml`, bring every
+After releasing a tool listed in `<owner>/aesop` `content/tools.yaml` or `extra-tools.txt`, bring every
 dependent repo up to it. Mechanical, so it is a script; no LLM per repo.
 
 ## When to use
