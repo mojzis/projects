@@ -1,6 +1,396 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2027-01-02 11:57:47 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 51 | **Open issues:** 23
+**Generated:** 2027-01-02 12:13:31 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 53 | **Open issues:** 23
+
+---
+
+
+## [saints-calendar](https://github.com/mojzis/saints-calendar)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/saints-calendar/)
+
+
+**Last commit:** `c9864163` Bump zorilla to 0.2.14 (#16) (Mojzis, 2027-01-02 12:11:10+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
+
+
+---
+
+
+## [relnotes](https://github.com/mojzis/relnotes)
+
+Python | ★0 | 1 issues
+
+
+**Last commit:** `6d48d8ca` Bump zorilla to 0.2.14 (#4) (Mojzis, 2027-01-02 12:11:00+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** UNKNOWN
+
+
+
+**Open issues (1):**
+
+- [#3](https://github.com/mojzis/relnotes/issues/3) body: notes of tags whose release failed are never published (16d)
+
+
+
+
+---
+
+
+## [python-template](https://github.com/mojzis/python-template)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `889c25bb` Bump zorilla to 0.2.14 (#18) (Mojzis, 2027-01-02 12:10:56+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#17](https://github.com/mojzis/python-template/pull/17)
+
+
+
+
+**Orphan branches (1):** `claude/update-deps-clauding`
+
+
+---
+
+
+## [orch](https://github.com/mojzis/orch)
+
+Python | ★0 | 6 issues | [Pages](https://mojzis.github.io/orch/)
+
+
+**Last commit:** `ab9f7057` Release 0.1.2 (github-actions[bot], 2027-01-02 12:10:55+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (5):** [#38](https://github.com/mojzis/orch/pull/38), [#37](https://github.com/mojzis/orch/pull/37), [#27](https://github.com/mojzis/orch/pull/27), [#26](https://github.com/mojzis/orch/pull/26), [#10](https://github.com/mojzis/orch/pull/10)
+
+
+
+**Open issues (6):**
+
+- [#36](https://github.com/mojzis/orch/issues/36) QA holds up phases: repeated quiet-machine timings while other checkers load the machine (8d)
+- [#35](https://github.com/mojzis/orch/issues/35) Lead steps lose the prompt cache whenever the role changes (8d)
+- [#34](https://github.com/mojzis/orch/issues/34) Gate blames a session for a protected-file commit a human made while the phase waited for answers (8d)
+- [#30](https://github.com/mojzis/orch/issues/30) Flaky CI: a run with parallel review and QA sometimes ends failed (9d)
+- [#28](https://github.com/mojzis/orch/issues/28) needs-replan after plan review can't be resumed: orch run replays the cached review (10d)
+- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (44d)
+
+
+
+
+---
+
+
+## [projects](https://github.com/mojzis/projects)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
+
+
+**Last commit:** `aad849aa` Bump zorilla to 0.2.14 (#43) (Mojzis, 2027-01-02 12:10:52+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
+**Open PRs (1):** [#41](https://github.com/mojzis/projects/pull/41)
+
+
+
+
+---
+
+
+## [podcast-template](https://github.com/mojzis/podcast-template)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `e7f4c295` Bump zorilla to 0.2.14 (#3) (Mojzis, 2027-01-02 12:10:43+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [model-comparison](https://github.com/mojzis/model-comparison)
+
+HTML | ★0 | 0 issues | [Pages](https://mojzis.github.io/model-comparison/)
+
+
+**Last commit:** `e64d223c` AA snapshot 2027-01-02 (github-actions[bot], 2027-01-02 12:10:37+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+**Orphan branches (2):** `claude/nifty-thompson-7so8pc`, `tool-bump/gerenuk-0.5.5_madoqua-0.2.8_pycoati-0.2.12`
+
+
+---
+
+
+## [planes](https://github.com/mojzis/planes)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
+
+
+**Last commit:** `26c3e5ec` Bump zorilla to 0.2.14 (#48) (Mojzis, 2027-01-02 12:10:34+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#32](https://github.com/mojzis/planes/pull/32), [#30](https://github.com/mojzis/planes/pull/30)
+
+
+
+
+---
+
+
+## [introspect](https://github.com/mojzis/introspect)
+
+Python | ★4 | 2 issues | [Pages](https://mojzis.github.io/introspect/)
+
+
+**Last commit:** `e668169c` Bump zorilla to 0.2.14 (#130) (Mojzis, 2027-01-02 12:10:14+00:00)
+
+
+> ⚠️ **Untagged release:** main has 2 commits without a tag.
+
+
+**CI:** PASS
+
+
+**Open PRs (3):** [#124](https://github.com/mojzis/introspect/pull/124), [#85](https://github.com/mojzis/introspect/pull/85), [#48](https://github.com/mojzis/introspect/pull/48)
+
+
+
+**Open issues (2):**
+
+- [#128](https://github.com/mojzis/introspect/issues/128) Say that timestamps are naive UTC; casting to TIMESTAMPTZ silently shifts them (8d)
+- [#127](https://github.com/mojzis/introspect/issues/127) session_stats: add tool time per session with overlapping calls merged (8d)
+
+
+
+
+**Orphan branches (6):** `claude/bold-hamilton-il3ol5`, `claude/pypi-description-missing-9i4win`, `claude/terminal-ui-redesign`, `claude/tokenscape-v1`, `ideas` +1 more
+
+
+---
+
+
+## [lepisma](https://github.com/mojzis/lepisma)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `2f6666ec` Bump zorilla to 0.2.14 (#23) (Mojzis, 2027-01-02 12:10:09+00:00)
+
+
+> ⚠️ **Untagged release:** main has 2 commits without a tag.
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [happytube](https://github.com/mojzis/happytube)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/happytube/)
+
+
+**Last commit:** `46ea6259` Bump zorilla to 0.2.14 (#23) (Mojzis, 2027-01-02 12:10:03+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#16](https://github.com/mojzis/happytube/pull/16)
+
+
+
+
+**Orphan branches (1):** `claude/create-plans-directory-011CUxT5BqRSHhhftYNsbD1y`
+
+
+---
+
+
+## [deedum](https://github.com/mojzis/deedum)
+
+Python | ★0 | 3 issues
+
+
+**Last commit:** `f05bd003` Bump zorilla to 0.2.14 (#19) (Mojzis, 2027-01-02 12:09:45+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#18](https://github.com/mojzis/deedum/pull/18), [#16](https://github.com/mojzis/deedum/pull/16)
+
+
+
+**Open issues (3):**
+
+- [#17](https://github.com/mojzis/deedum/issues/17) layout: overflow reported for content inside a scrolling ancestor (8d)
+- [#15](https://github.com/mojzis/deedum/issues/15) poe fix reformats Python quoted in docs/research/*.md (16d)
+- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (19d)
+
+
+
+
+---
+
+
+## [comicforge](https://github.com/mojzis/comicforge)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/comicforge/)
+
+
+**Last commit:** `0cbe3c3b` Bump zorilla to 0.2.14 (#29) (Mojzis, 2027-01-02 12:09:39+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [typer-agentic](https://github.com/mojzis/typer-agentic)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `72688bd3` Bump zorilla to 0.2.14 (#22) (Mojzis, 2027-01-02 12:11:29+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#21](https://github.com/mojzis/typer-agentic/pull/21), [#20](https://github.com/mojzis/typer-agentic/pull/20)
+
+
+
+
+---
+
+
+## [trains-de](https://github.com/mojzis/trains-de)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/trains-de/)
+
+
+**Last commit:** `711af951` Bump zorilla to 0.2.14 (#9) (Mojzis, 2027-01-02 12:11:19+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
+
+
+---
+
+
+## [clauding](https://github.com/mojzis/clauding)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/clauding/)
+
+
+**Last commit:** `2d9ef8d3` Bump zorilla to 0.2.9 (#8) (Mojzis, 2026-12-14 00:14:15+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#9](https://github.com/mojzis/clauding/pull/9)
+
+
+
+
+---
+
+
+## [catpin](https://github.com/mojzis/catpin)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `63b93286` Bump zorilla to 0.2.9 (#6) (Mojzis, 2026-12-14 00:14:11+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#7](https://github.com/mojzis/catpin/pull/7)
+
+
+
+
+---
+
+
+## [aesop](https://github.com/mojzis/aesop)
+
+CSS | ★0 | 0 issues | [Pages](https://mojzis.github.io/aesop/)
+
+
+**Last commit:** `6e35c6ae` Bump zorilla to 0.2.14 (#17) (Mojzis, 2027-01-02 12:12:04+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
+
 
 ---
 
@@ -28,58 +418,6 @@ Rust | ★0 | 3 issues | [Pages](https://mojzis.github.io/zorilla/)
 - [#81](https://github.com/mojzis/zorilla/issues/81) ZR003: recognise assertion helpers imported from test modules (1d)
 
 
-
-
----
-
-
-## [projects](https://github.com/mojzis/projects)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
-
-
-**Last commit:** `ab9ae2c6` Add page listing all open and closed issues (#42) (Mojzis, 2027-01-02 11:49:37+00:00)
-
-
-
-**CI:** UNKNOWN
-
-
-**Open PRs (1):** [#41](https://github.com/mojzis/projects/pull/41)
-
-
-
-
----
-
-
-## [introspect](https://github.com/mojzis/introspect)
-
-Python | ★4 | 2 issues | [Pages](https://mojzis.github.io/introspect/)
-
-
-**Last commit:** `d7d3752e` Configure orch: gate command and automatic PRs (#129) (Mojzis, 2027-01-02 10:57:40+00:00)
-
-
-> ⚠️ **Untagged release:** main has 1 commit without a tag.
-
-
-**CI:** PASS
-
-
-**Open PRs (3):** [#124](https://github.com/mojzis/introspect/pull/124), [#85](https://github.com/mojzis/introspect/pull/85), [#48](https://github.com/mojzis/introspect/pull/48)
-
-
-
-**Open issues (2):**
-
-- [#128](https://github.com/mojzis/introspect/issues/128) Say that timestamps are naive UTC; casting to TIMESTAMPTZ silently shifts them (8d)
-- [#127](https://github.com/mojzis/introspect/issues/127) session_stats: add tool time per session with overlapping calls merged (8d)
-
-
-
-
-**Orphan branches (6):** `claude/bold-hamilton-il3ol5`, `claude/pypi-description-missing-9i4win`, `claude/terminal-ui-redesign`, `claude/tokenscape-v1`, `ideas` +1 more
 
 
 ---
@@ -113,23 +451,6 @@ Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
 
 
 **Orphan branches (3):** `bumpver`, `claude/inspiring-planck-oq7q47`, `claude/inspiring-thompson-b63rfp`
-
-
----
-
-
-## [aesop](https://github.com/mojzis/aesop)
-
-CSS | ★0 | 0 issues | [Pages](https://mojzis.github.io/aesop/)
-
-
-**Last commit:** `44d269fb` Configure orch: gate command and automatic PRs (#16) (Mojzis, 2027-01-02 10:57:29+00:00)
-
-
-
-**CI:** UNKNOWN
-
-
 
 
 ---
@@ -214,25 +535,6 @@ Rust | ★0 | 0 issues | [Pages](https://mojzis.github.io/gerenuk/)
 ---
 
 
-## [lepisma](https://github.com/mojzis/lepisma)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `a365d84f` Configure orch: gate command and automatic PRs (#22) (Mojzis, 2027-01-02 10:57:04+00:00)
-
-
-> ⚠️ **Untagged release:** main has 1 commit without a tag.
-
-
-**CI:** PASS
-
-
-
-
----
-
-
 ## [dermestes](https://github.com/mojzis/dermestes)
 
 Rust | ★2 | 0 issues | [Pages](https://mojzis.github.io/dermestes/)
@@ -278,7 +580,7 @@ Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
 
 **Open issues (1):**
 
-- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (184d)
+- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (185d)
 
 
 
@@ -323,26 +625,6 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
 ---
 
 
-## [planes](https://github.com/mojzis/planes)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
-
-
-**Last commit:** `44ba7711` Launcher: why the band ends sit low, and tilt the track up with a book under the front (#47) (Mojzis, 2027-01-01 16:17:52+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#32](https://github.com/mojzis/planes/pull/32), [#30](https://github.com/mojzis/planes/pull/30)
-
-
-
-
----
-
-
 ## [brick-racer](https://github.com/mojzis/brick-racer)
 
 TypeScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/brick-racer/)
@@ -356,37 +638,6 @@ TypeScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/brick-racer/)
 
 
 **Open PRs (1):** [#7](https://github.com/mojzis/brick-racer/pull/7)
-
-
-
-
----
-
-
-## [orch](https://github.com/mojzis/orch)
-
-Python | ★0 | 6 issues | [Pages](https://mojzis.github.io/orch/)
-
-
-**Last commit:** `4cd78db2` Release 0.1.1 (github-actions[bot], 2026-12-23 20:08:40+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (5):** [#38](https://github.com/mojzis/orch/pull/38), [#37](https://github.com/mojzis/orch/pull/37), [#27](https://github.com/mojzis/orch/pull/27), [#26](https://github.com/mojzis/orch/pull/26), [#10](https://github.com/mojzis/orch/pull/10)
-
-
-
-**Open issues (6):**
-
-- [#36](https://github.com/mojzis/orch/issues/36) QA holds up phases: repeated quiet-machine timings while other checkers load the machine (8d)
-- [#35](https://github.com/mojzis/orch/issues/35) Lead steps lose the prompt cache whenever the role changes (8d)
-- [#34](https://github.com/mojzis/orch/issues/34) Gate blames a session for a protected-file commit a human made while the phase waited for answers (8d)
-- [#30](https://github.com/mojzis/orch/issues/30) Flaky CI: a run with parallel review and QA sometimes ends failed (9d)
-- [#28](https://github.com/mojzis/orch/issues/28) needs-replan after plan review can't be resumed: orch run replays the cached review (10d)
-- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (44d)
 
 
 
@@ -414,34 +665,6 @@ JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/bounceflow/)
 ---
 
 
-## [deedum](https://github.com/mojzis/deedum)
-
-Python | ★0 | 3 issues
-
-
-**Last commit:** `615a359c` Merge pull request #14 from mojzis/layout-photo-checks (Mojzis, 2026-12-16 22:18:35+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#18](https://github.com/mojzis/deedum/pull/18), [#16](https://github.com/mojzis/deedum/pull/16)
-
-
-
-**Open issues (3):**
-
-- [#17](https://github.com/mojzis/deedum/issues/17) layout: overflow reported for content inside a scrolling ancestor (8d)
-- [#15](https://github.com/mojzis/deedum/issues/15) poe fix reformats Python quoted in docs/research/*.md (16d)
-- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (19d)
-
-
-
-
----
-
-
 ## [fuj-drills](https://github.com/mojzis/fuj-drills)
 
 JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/fuj-drills/)
@@ -452,46 +675,6 @@ JavaScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/fuj-drills/)
 
 
 **CI:** PASS
-
-
-
-
----
-
-
-## [model-comparison](https://github.com/mojzis/model-comparison)
-
-HTML | ★0 | 0 issues | [Pages](https://mojzis.github.io/model-comparison/)
-
-
-**Last commit:** `55d0aa4e` AA snapshot 2026-12-22 (github-actions[bot], 2026-12-22 07:38:56+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
-**Orphan branches (2):** `claude/nifty-thompson-7so8pc`, `tool-bump/gerenuk-0.5.5_madoqua-0.2.8_pycoati-0.2.12`
-
-
----
-
-
-## [typer-agentic](https://github.com/mojzis/typer-agentic)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `f776b7ee` Release v0.1.13 (mojzis, 2026-12-14 21:08:27+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#21](https://github.com/mojzis/typer-agentic/pull/21), [#20](https://github.com/mojzis/typer-agentic/pull/20)
 
 
 
@@ -547,69 +730,6 @@ Python | ★0 | 0 issues
 ---
 
 
-## [python-template](https://github.com/mojzis/python-template)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `eca2d156` Bump zorilla to 0.2.9 (#15) (Mojzis, 2026-12-14 00:13:01+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#17](https://github.com/mojzis/python-template/pull/17)
-
-
-
-
-**Orphan branches (1):** `claude/update-deps-clauding`
-
-
----
-
-
-## [comicforge](https://github.com/mojzis/comicforge)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/comicforge/)
-
-
-**Last commit:** `5be3ed5b` Release v0.2.13 (mojzis, 2026-12-14 21:08:50+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [relnotes](https://github.com/mojzis/relnotes)
-
-Python | ★0 | 1 issues
-
-
-**Last commit:** `3b112f42` Release v0.1.3 (mojzis, 2026-12-14 21:08:35+00:00)
-
-
-
-**CI:** PASS
-
-
-
-**Open issues (1):**
-
-- [#3](https://github.com/mojzis/relnotes/issues/3) body: notes of tags whose release failed are never published (16d)
-
-
-
-
----
-
-
 ## [talkshape](https://github.com/mojzis/talkshape)
 
 JavaScript | ★0 | 0 issues
@@ -648,114 +768,6 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/braindump/)
 **Open PRs (10):** [#131](https://github.com/mojzis/braindump/pull/131), [#130](https://github.com/mojzis/braindump/pull/130), [#129](https://github.com/mojzis/braindump/pull/129), [#128](https://github.com/mojzis/braindump/pull/128), [#127](https://github.com/mojzis/braindump/pull/127), [#126](https://github.com/mojzis/braindump/pull/126), [#125](https://github.com/mojzis/braindump/pull/125), [#124](https://github.com/mojzis/braindump/pull/124), [#123](https://github.com/mojzis/braindump/pull/123), [#122](https://github.com/mojzis/braindump/pull/122)
 
 
-
-
----
-
-
-## [clauding](https://github.com/mojzis/clauding)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/clauding/)
-
-
-**Last commit:** `2d9ef8d3` Bump zorilla to 0.2.9 (#8) (Mojzis, 2026-12-14 00:14:15+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [catpin](https://github.com/mojzis/catpin)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `63b93286` Bump zorilla to 0.2.9 (#6) (Mojzis, 2026-12-14 00:14:11+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [trains-de](https://github.com/mojzis/trains-de)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/trains-de/)
-
-
-**Last commit:** `813186cb` Bump zorilla to 0.2.9 (#8) (Mojzis, 2026-12-14 00:13:24+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [saints-calendar](https://github.com/mojzis/saints-calendar)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/saints-calendar/)
-
-
-**Last commit:** `46b045fd` Bump zorilla to 0.2.9 (#15) (Mojzis, 2026-12-14 00:13:15+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [podcast-template](https://github.com/mojzis/podcast-template)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `bdab11e7` Bump zorilla to 0.2.9 (#2) (Mojzis, 2026-12-14 00:12:52+00:00)
-
-
-
-**CI:** UNKNOWN
-
-
-
-
----
-
-
-## [happytube](https://github.com/mojzis/happytube)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/happytube/)
-
-
-**Last commit:** `b4dd8c94` Bump zorilla to 0.2.9 (#22) (Mojzis, 2026-12-14 00:12:22+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#16](https://github.com/mojzis/happytube/pull/16)
-
-
-
-
-**Orphan branches (1):** `claude/create-plans-directory-011CUxT5BqRSHhhftYNsbD1y`
 
 
 ---
