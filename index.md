@@ -1,6 +1,34 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2027-01-02 11:51:38 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 51 | **Open issues:** 20
+**Generated:** 2027-01-02 11:57:47 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 51 | **Open issues:** 23
+
+---
+
+
+## [zorilla](https://github.com/mojzis/zorilla)
+
+Rust | ★0 | 3 issues | [Pages](https://mojzis.github.io/zorilla/)
+
+
+**Last commit:** `a520f3e2` Release v0.2.14 (mojzis, 2027-01-02 11:54:24+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#78](https://github.com/mojzis/zorilla/pull/78), [#76](https://github.com/mojzis/zorilla/pull/76)
+
+
+
+**Open issues (3):**
+
+- [#84](https://github.com/mojzis/zorilla/issues/84) ZR003: an import inside the test should hide a same-named module helper (0d)
+- [#83](https://github.com/mojzis/zorilla/issues/83) ZR003: follow a same-file helper called through super() (0d)
+- [#81](https://github.com/mojzis/zorilla/issues/81) ZR003: recognise assertion helpers imported from test modules (1d)
+
+
+
 
 ---
 
@@ -99,7 +127,7 @@ CSS | ★0 | 0 issues | [Pages](https://mojzis.github.io/aesop/)
 
 
 
-**CI:** PASS
+**CI:** UNKNOWN
 
 
 
@@ -109,7 +137,7 @@ CSS | ★0 | 0 issues | [Pages](https://mojzis.github.io/aesop/)
 
 ## [pycoati](https://github.com/mojzis/pycoati)
 
-Rust | ★1 | 1 issues | [Pages](https://mojzis.github.io/pycoati/)
+Rust | ★1 | 2 issues | [Pages](https://mojzis.github.io/pycoati/)
 
 
 **Last commit:** `0013b138` Configure orch: gate command and automatic PRs (#64) (Mojzis, 2027-01-02 10:57:23+00:00)
@@ -125,8 +153,9 @@ Rust | ★1 | 1 issues | [Pages](https://mojzis.github.io/pycoati/)
 
 
 
-**Open issues (1):**
+**Open issues (2):**
 
+- [#65](https://github.com/mojzis/pycoati/issues/65) --fixture-timing: report null, not [], when collection fails (0d)
 - [#63](https://github.com/mojzis/pycoati/issues/63) Guide: drop .pycoati-mutation.toml, report mutation results instead (4d)
 
 
@@ -197,34 +226,6 @@ Python | ★0 | 0 issues
 
 
 **CI:** PASS
-
-
-
-
----
-
-
-## [zorilla](https://github.com/mojzis/zorilla)
-
-Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/zorilla/)
-
-
-**Last commit:** `39ec5558` Configure orch: gate command and automatic PRs (#82) (Mojzis, 2027-01-02 10:56:57+00:00)
-
-
-> ⚠️ **Untagged release:** main has 2 commits without a tag.
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#78](https://github.com/mojzis/zorilla/pull/78), [#76](https://github.com/mojzis/zorilla/pull/76)
-
-
-
-**Open issues (1):**
-
-- [#81](https://github.com/mojzis/zorilla/issues/81) ZR003: recognise assertion helpers imported from test modules (1d)
 
 
 
