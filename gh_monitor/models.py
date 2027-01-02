@@ -84,6 +84,14 @@ class Issue:
 
 
 @dataclass
+class OwnerIssue(Issue):
+    """An open or closed issue in the owner-wide list, where the repo must be named."""
+
+    repo: str = ""
+    closed_at: datetime | None = None
+
+
+@dataclass
 class CIRun:
     """Represents a CI/CD run."""
 

@@ -4,7 +4,7 @@ from collections.abc import Callable
 from datetime import UTC, datetime
 
 from .collector import GitHubCollector
-from .models import CIRun, CIStatus, Commit, Issue, PullRequest, Repository
+from .models import CIRun, CIStatus, Commit, Issue, OwnerIssue, PullRequest, Repository
 
 
 class ProjectMonitor:
@@ -44,6 +44,41 @@ class ProjectMonitor:
                 progress_callback(int((idx + 1) / total * 100))
 
         return repositories
+
+    def collect_all_issues(self) -> tuple[list[OwnerIssue], list[OwnerIssue]]:
+        """Collect (open, closed) issues of all public repos, regardless of repo activity.
+
+        Open issues are sorted newest first, closed ones by most recently closed.
+        """
+        open_issues = self._search_issues("open")
+        closed_issues = self._search_issues("closed")
+        open_issues.sort(key=lambda i: i.created_at, reverse=True)
+        closed_issues.sort(key=lambda i: i.closed_at or i.created_at, reverse=True)
+        return open_issues, closed_issues
+
+    def _search_issues(self, state: str) -> list[OwnerIssue]:
+        """Get the owner's issues in the given state as OwnerIssue objects."""
+        issues = []
+        for issue in self.collector.search_issues(self.owner, state):
+            created_at = datetime.fromisoformat(issue["createdAt"].replace("Z", "+00:00"))
+            closed_at = None
+            if state == "closed" and issue.get("closedAt"):
+                closed_at = datetime.fromisoformat(issue["closedAt"].replace("Z", "+00:00"))
+
+            issues.append(
+                OwnerIssue(
+                    number=issue["number"],
+                    title=issue["title"],
+                    created_at=created_at,
+                    author=(issue.get("author") or {}).get("login") or "Unknown",
+                    age_days=(datetime.now(UTC) - created_at).days,
+                    url=issue["url"],
+                    labels=[label["name"] for label in issue.get("labels") or []],
+                    repo=issue["repository"]["name"],
+                    closed_at=closed_at,
+                )
+            )
+        return issues
 
     def _collect_repo_data(self, repo_name: str, repo_info: dict) -> Repository:
         """Collect all data for a single repository."""

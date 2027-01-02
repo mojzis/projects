@@ -8,6 +8,7 @@ import pytest
 
 from gh_monitor.generators import (
     generate_html_report,
+    generate_issues_page,
     generate_markdown_report,
     generate_toon_report,
 )
@@ -17,6 +18,7 @@ from gh_monitor.models import (
     Commit,
     Issue,
     MonitorReport,
+    OwnerIssue,
     PullRequest,
     Repository,
 )
@@ -334,6 +336,37 @@ class TestHTMLGenerator:
             content = output_path.read_text()
             assert "PASS" in content
             assert "FAIL" in content
+
+
+class TestIssuesPage:
+    """The page listing open and closed issues of all repos."""
+
+    def test_lists_open_and_closed(self, tmp_path):
+        def issue(number, title, closed_at=None):
+            return OwnerIssue(
+                number=number,
+                title=title,
+                created_at=datetime(2025, 1, 10, tzinfo=UTC),
+                author="janedoe",
+                age_days=5,
+                url=f"https://github.com/o/r/issues/{number}",
+                repo="r",
+                closed_at=closed_at,
+            )
+
+        path = tmp_path / "issues.html"
+        generate_issues_page(
+            [issue(1, "Broken <script>")],
+            [issue(2, "Done", datetime(2025, 1, 12, tzinfo=UTC))],
+            datetime(2025, 1, 15, tzinfo=UTC),
+            path,
+        )
+        open_part, closed_part = path.read_text().split('id="closed"')
+
+        assert "Broken &lt;script&gt;" in open_part, "open issue listed, title escaped"
+        assert "issues/2" not in open_part, "closed issue stays out of the open list"
+        assert "issues/2" in closed_part, "closed issue listed"
+        assert "2025-01-12" in closed_part, "closing date"
 
 
 class TestOpenIssues:

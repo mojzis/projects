@@ -45,7 +45,8 @@ gh_monitor/
 │   ├── __init__.py       # Exports all generators
 │   ├── toon_gen.py       # TOON format output (uses toon_format library)
 │   ├── markdown_gen.py   # Markdown output (Jinja2 templates)
-│   └── html_gen.py       # HTML output (Jinja2 templates)
+│   ├── html_gen.py       # HTML output (Jinja2 templates)
+│   └── issues_gen.py     # Page with all open and closed issues
 ├── templates/
 │   ├── report.md         # Jinja2 markdown template
 │   └── report.html       # Jinja2 HTML template
@@ -89,6 +90,7 @@ CLI (Typer)
    - `get_last_commit()`: Fetch latest commit on main/master
    - `get_open_prs()`: List open pull requests
    - `get_open_issues()`: List open issues (`[]` when issues are disabled)
+   - `search_issues()`: Owner-wide open/closed issues, public repos only (raises on failure)
    - `get_branches()` / `get_pr_branches()`: Branch tracking
    - `get_github_pages()`: Pages status detection
    - `get_ci_runs()`: CI/CD workflow runs
@@ -124,6 +126,8 @@ CLI (Typer)
    - `generate_toon_report()`: Uses `toon_format.encode()`
    - `generate_markdown_report()`: Jinja2 with `report.md` template
    - `generate_html_report()`: Jinja2 with `report.html` template
+   - `generate_issues_page()`: `issues.html`, all open + closed issues of the owner's public
+     repos (any activity date); generated with the HTML format, published next to `index.html`
 
 ## CLI Interface
 
@@ -307,6 +311,9 @@ gh pr list --repo OWNER/REPO --state open --json number,title,createdAt,author,u
 
 # Open issues
 gh issue list --repo OWNER/REPO --state open --json number,title,createdAt,author,url,labels --limit 100
+
+# All issues of the owner, open and closed (issues page)
+gh search issues --owner OWNER --state open|closed --visibility public --sort created --json number,title,createdAt,closedAt,author,url,labels,repository --limit 1000
 
 # All branches
 gh api repos/OWNER/REPO/branches --paginate

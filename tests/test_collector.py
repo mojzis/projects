@@ -223,6 +223,30 @@ class TestGetOpenPRs:
             assert result == []
 
 
+class TestSearchIssues:
+    """Tests for search_issues method."""
+
+    def test_searches_public_repos_only(self):
+        """The result is published, so private repos must be excluded."""
+        mock_result = MagicMock(returncode=0, stdout='[{"number": 1}]')
+        with patch("subprocess.run", return_value=mock_result) as run:
+            assert GitHubCollector().search_issues("owner", "closed") == [{"number": 1}]
+
+        args = run.call_args.args[0]
+        assert args[:3] == ["gh", "search", "issues"]
+        assert args[args.index("--visibility") + 1] == "public"
+        assert args[args.index("--state") + 1] == "closed"
+
+    def test_error_is_raised(self):
+        """A failed search must not look like an empty list."""
+        mock_result = MagicMock(returncode=1, stdout="", stderr="rate limited")
+        with (
+            patch("subprocess.run", return_value=mock_result),
+            pytest.raises(GitHubCLIError, match="rate limited"),
+        ):
+            GitHubCollector().search_issues("owner", "open")
+
+
 class TestGetOpenIssues:
     """Tests for get_open_issues method."""
 

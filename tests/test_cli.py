@@ -137,6 +137,7 @@ class TestMonitorCommand:
         with patch("gh_monitor.cli.ProjectMonitor") as MockMonitor:
             mock_instance = MagicMock()
             mock_instance.collect_all_data.return_value = [mock_repository]
+            mock_instance.collect_all_issues.return_value = ([], [])
             MockMonitor.return_value = mock_instance
 
             with tempfile.TemporaryDirectory() as tmpdir:
@@ -147,6 +148,7 @@ class TestMonitorCommand:
 
                 assert result.exit_code == 0
                 assert (Path(tmpdir) / "report.html").exists()
+                assert (Path(tmpdir) / "issues.html").exists()
                 assert not (Path(tmpdir) / "report.toon").exists()
 
     def test_monitor_custom_days(self, mock_repository):
@@ -314,8 +316,11 @@ class TestPublishToGhPages:
         markdown_path = tmp_path / "report.md"
         markdown_path.write_text("# Report\n\nbot-friendly content")
 
+        issues_path = tmp_path / "issues.html"
+        issues_path.write_text("all issues")
+
         monkeypatch.chdir(repo)
-        _publish_to_gh_pages(html_path, markdown_path)
+        _publish_to_gh_pages(html_path, markdown_path, issues_path=issues_path)
 
         # Inspect the gh-pages branch contents without checking it out
         def show(filename: str) -> str:
@@ -330,6 +335,7 @@ class TestPublishToGhPages:
         assert "report" in show("index.html")
         assert "bot-friendly content" in show("index.md")
         assert "bot-friendly content" in show("llms.txt")
+        assert "all issues" in show("issues.html")
 
     def test_publishes_html_only_when_no_markdown(self, tmp_path, monkeypatch):
         """Markdown files are skipped when no Markdown report is available."""
@@ -371,7 +377,7 @@ class TestHelpCommand:
         result = runner.invoke(app, ["monitor", "--help"])
         assert result.exit_code == 0
         output = strip_ansi(result.stdout)
-        assert "--output" in output
-        assert "--days" in output
-        assert "--format" in output
-        assert "--verbose" in output
+        assert "--output" in output, "--output"
+        assert "--days" in output, "--days"
+        assert "--format" in output, "--format"
+        assert "--verbose" in output, "--verbose"

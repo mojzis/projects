@@ -5,6 +5,9 @@ import subprocess
 from datetime import UTC, datetime, timedelta
 from typing import Any
 
+# GitHub's search API never returns more than this many results
+SEARCH_LIMIT = 1000
+
 
 class GitHubCLIError(Exception):
     """Raised when GitHub CLI command fails."""
@@ -115,6 +118,33 @@ class GitHubCollector:
         except GitHubCLIError:
             # Also covers repos with issues disabled
             return []
+
+    def search_issues(self, owner: str, state: str) -> list[dict]:
+        """Get all issues ("open" or "closed") across the owner's public repositories.
+
+        Private repositories are excluded because the result is published on GitHub Pages.
+        Unlike the per-repo getters this raises on failure, so that a failed search is not
+        published as an empty list.
+        """
+        issues = self._run_gh(
+            [
+                "search",
+                "issues",
+                "--owner",
+                owner,
+                "--state",
+                state,
+                "--visibility",
+                "public",
+                "--sort",
+                "created",
+                "--json",
+                "number,title,createdAt,closedAt,author,url,labels,repository",
+                "--limit",
+                str(SEARCH_LIMIT),
+            ]
+        )
+        return issues if isinstance(issues, list) else []
 
     def get_branches(self, owner: str, repo: str) -> list[str]:
         """Get all branch names."""
