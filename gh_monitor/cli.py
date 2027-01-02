@@ -13,6 +13,7 @@ from typer_agentic import agent_errors
 
 from .generators import (
     generate_html_report,
+    generate_issues_page,
     generate_list_report,
     generate_markdown_report,
     generate_toon_report,
@@ -94,8 +95,28 @@ def _generate_reports(
     return outputs, errors
 
 
+def _generate_issues_page(
+    proj_monitor: ProjectMonitor,
+    generated_at: datetime,
+    output_dir: Path,
+    outputs: list[tuple[str, Path]],
+    errors: list[tuple[str, Exception]],
+) -> None:
+    """Generate the page listing all open and closed issues, recording success or error."""
+    path = output_dir / "issues.html"
+    try:
+        open_issues, closed_issues = proj_monitor.collect_all_issues()
+        generate_issues_page(open_issues, closed_issues, generated_at, path)
+        outputs.append(("Issues", path))
+    except Exception as e:
+        errors.append(("Issues", e))
+
+
 def _publish_to_gh_pages(
-    html_path: Path, markdown_path: Path | None = None, verbose: bool = False
+    html_path: Path,
+    markdown_path: Path | None = None,
+    verbose: bool = False,
+    issues_path: Path | None = None,
 ) -> None:
     """Publish HTML report (and optional Markdown version) to gh-pages branch.
 
@@ -108,6 +129,7 @@ def _publish_to_gh_pages(
         html_path: Path to the HTML report file
         markdown_path: Optional path to the Markdown report file
         verbose: Enable verbose output
+        issues_path: Optional path to the issues page, published as ``issues.html``
 
     Raises:
         RuntimeError: If git operations fail
@@ -159,6 +181,10 @@ def _publish_to_gh_pages(
                 shutil.copy2(markdown_path, repo_root / bot_filename)
                 run_git("add", bot_filename)
 
+        if issues_path is not None:
+            shutil.copy2(issues_path, repo_root / "issues.html")
+            run_git("add", "issues.html")
+
         # Check if there are changes to commit
         status = run_git("status", "--porcelain")
 
@@ -208,10 +234,12 @@ def _display_and_publish_results(
     if publish:
         html_path = output_dir / "report.html"
         markdown_path = output_dir / "report.md"
+        # Only from this run: after a failed search keep the published page as it is
+        issues_path = dict(outputs).get("Issues")
         if html_path.exists():
             console.print("\n[bold blue]Publishing to gh-pages...[/bold blue]")
             try:
-                _publish_to_gh_pages(html_path, markdown_path, verbose)
+                _publish_to_gh_pages(html_path, markdown_path, verbose, issues_path)
                 console.print("[green]✓[/green] Published to gh-pages branch")
             except RuntimeError as e:
                 error_console.print(f"[yellow]Warning:[/yellow] Failed to publish: {e}")
@@ -272,6 +300,8 @@ def monitor(
 
         # Output based on format
         outputs, errors = _generate_reports(report, output_dir, fmt)
+        if fmt in ("html", "all"):
+            _generate_issues_page(proj_monitor, report.generated_at, output_dir, outputs, errors)
 
         # Display results and optionally publish
         _display_and_publish_results(report, outputs, errors, output_dir, publish, verbose)

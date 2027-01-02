@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Issues - GitHub Project Monitor</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+            margin: 0 auto;
+            padding: 20px;
+            max-width: 1100px;
+            background-color: #f6f8fa;
+            color: #24292f;
+        }
+        h1, h2 { color: #1f2328; }
+        a { color: #0969da; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .header { border-bottom: 1px solid #d0d7de; padding-bottom: 16px; margin-bottom: 24px; }
+        .header p { color: #57606a; margin: 4px 0; font-size: 14px; }
+        .card { background: white; padding: 20px; border-radius: 6px; margin-bottom: 24px; border: 1px solid #d0d7de; overflow-x: auto; }
+        .card h2 { margin-top: 0; }
+        table { width: 100%; border-collapse: collapse; font-size: 14px; }
+        th, td { padding: 8px 12px; text-align: left; border-bottom: 1px solid #d0d7de; }
+        th { background-color: #f6f8fa; }
+        .nowrap { white-space: nowrap; }
+        .label {
+            display: inline-block;
+            font-size: 11px;
+            padding: 1px 6px;
+            border: 1px solid #d0d7de;
+            border-radius: 10px;
+            color: #57606a;
+        }
+    </style>
+</head>
+<body>
+    {% macro issue_list(id, heading, issues, show_closed) %}
+    <section class="card" id="{{ id }}">
+        <h2>{{ heading }} ({{ issues|length }})</h2>
+        {% if issues %}
+        <table>
+            <thead>
+                <tr><th>Repo</th><th>#</th><th>Title</th><th>Labels</th><th>Author</th><th>Opened</th>{% if show_closed %}<th>Closed</th>{% endif %}</tr>
+            </thead>
+            <tbody>
+            {% for issue in issues %}
+                <tr>
+                    <td class="nowrap">{{ issue.repo }}</td>
+                    <td><a href="{{ issue.url }}">#{{ issue.number }}</a></td>
+                    <td><a href="{{ issue.url }}">{{ issue.title }}</a></td>
+                    <td>{% for label in issue.labels %}<span class="label">{{ label }}</span> {% endfor %}</td>
+                    <td class="nowrap">@{{ issue.author }}</td>
+                    <td class="nowrap">{{ issue.created_at.strftime('%Y-%m-%d') }}</td>
+                    {% if show_closed %}<td class="nowrap">{{ issue.closed_at.strftime('%Y-%m-%d') if issue.closed_at }}</td>{% endif %}
+                </tr>
+            {% endfor %}
+            </tbody>
+        </table>
+        {% else %}
+        <p>None.</p>
+        {% endif %}
+    </section>
+    {% endmacro %}
+
+    <div class="header">
+        <p><a href="index.html">&larr; Projects</a></p>
+        <h1>All Issues</h1>
+        <p>{{ timestamp }} | <a href="#open">Open ({{ open_issues|length }})</a> | <a href="#closed">Closed ({{ closed_issues|length }})</a></p>
+    </div>
+
+    {{ issue_list("open", "Open", open_issues, false) }}
+    {{ issue_list("closed", "Closed", closed_issues, true) }}
+</body>
+</html>

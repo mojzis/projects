@@ -50,6 +50,7 @@ reports/
 # Script logs
 logs/
 *.html
+!gh_monitor/templates/*.html
 *.md.generated
 
 # OS

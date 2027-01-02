@@ -10,7 +10,7 @@ from ..models import CIStatus, MonitorReport
 def generate_html_report(report: MonitorReport, output_path: Path) -> None:
     """Generate HTML report using Jinja2 template."""
     template_dir = Path(__file__).parent.parent / "templates"
-    env = Environment(loader=FileSystemLoader(str(template_dir)))
+    env = Environment(loader=FileSystemLoader(str(template_dir)), autoescape=True)
     template = env.get_template("report.html")
 
     # Calculate summary stats

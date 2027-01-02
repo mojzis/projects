@@ -171,6 +171,43 @@ class TestGetOpenPRs:
             assert result[0].author == "Unknown"
 
 
+class TestCollectAllIssues:
+    """Tests for collect_all_issues method."""
+
+    def test_open_and_closed_sorted(self):
+        """Open issues sort by creation, closed ones by closing date."""
+
+        def raw(number, created, closed="0001-01-01T00:00:00Z"):
+            return {
+                "number": number,
+                "title": f"Issue {number}",
+                "createdAt": created,
+                "closedAt": closed,
+                "author": {"login": "someone"},
+                "url": f"https://github.com/test-owner/repo/issues/{number}",
+                "labels": [{"name": "bug"}],
+                "repository": {"name": "repo"},
+            }
+
+        data = {
+            "open": [raw(1, "2025-01-01T00:00:00Z"), raw(2, "2025-01-05T00:00:00Z")],
+            "closed": [
+                raw(3, "2025-01-04T00:00:00Z", "2025-01-06T00:00:00Z"),
+                raw(4, "2025-01-02T00:00:00Z", "2025-01-09T00:00:00Z"),
+            ],
+        }
+        monitor = ProjectMonitor("test-owner")
+        with patch.object(
+            monitor.collector, "search_issues", side_effect=lambda _owner, state: data[state]
+        ):
+            open_issues, closed_issues = monitor.collect_all_issues()
+
+        assert [i.number for i in open_issues] == [2, 1], "open order"
+        assert [i.closed_at for i in open_issues] == [None, None], "open issues never closed"
+        assert [i.number for i in closed_issues] == [4, 3], "closed order"
+        assert closed_issues[0].repo == "repo", "repo name"
+
+
 class TestGetOpenIssues:
     """Tests for _get_open_issues method."""
 
