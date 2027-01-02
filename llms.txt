@@ -1,45 +1,67 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2027-01-02 12:13:31 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 53 | **Open issues:** 23
+**Generated:** 2027-01-02 12:47:40 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 51 | **Open issues:** 24
 
 ---
 
 
-## [saints-calendar](https://github.com/mojzis/saints-calendar)
+## [imgen](https://github.com/mojzis/imgen)
 
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/saints-calendar/)
-
-
-**Last commit:** `c9864163` Bump zorilla to 0.2.14 (#16) (Mojzis, 2027-01-02 12:11:10+00:00)
+Python | ★0 | 0 issues
 
 
-
-**CI:** UNKNOWN
-
-
-
-
----
-
-
-## [relnotes](https://github.com/mojzis/relnotes)
-
-Python | ★0 | 1 issues
-
-
-**Last commit:** `6d48d8ca` Bump zorilla to 0.2.14 (#4) (Mojzis, 2027-01-02 12:11:00+00:00)
+**Last commit:** `cb8f8df7` Bump pillow to 13.1.0 (GHSA-rr9w-vmjp-9cg9) and zorilla to 0.2.14 (#30) (Mojzis, 2027-01-02 12:14:56+00:00)
 
 
 > ⚠️ **Untagged release:** main has 1 commit without a tag.
 
 
-**CI:** UNKNOWN
+**CI:** PASS
+
+
+**Open PRs (2):** [#31](https://github.com/mojzis/imgen/pull/31), [#28](https://github.com/mojzis/imgen/pull/28)
 
 
 
-**Open issues (1):**
 
-- [#3](https://github.com/mojzis/relnotes/issues/3) body: notes of tags whose release failed are never published (16d)
+---
+
+
+## [braindump](https://github.com/mojzis/braindump)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/braindump/)
+
+
+**Last commit:** `1b21285c` Bump zorilla to 0.2.14 (#132) (Mojzis, 2027-01-02 12:14:13+00:00)
+
+
+
+**CI:** PASS
+
+
+**Open PRs (10):** [#131](https://github.com/mojzis/braindump/pull/131), [#130](https://github.com/mojzis/braindump/pull/130), [#129](https://github.com/mojzis/braindump/pull/129), [#128](https://github.com/mojzis/braindump/pull/128), [#127](https://github.com/mojzis/braindump/pull/127), [#126](https://github.com/mojzis/braindump/pull/126), [#125](https://github.com/mojzis/braindump/pull/125), [#124](https://github.com/mojzis/braindump/pull/124), [#123](https://github.com/mojzis/braindump/pull/123), [#122](https://github.com/mojzis/braindump/pull/122)
+
+
+
+
+---
+
+
+## [typer-agentic](https://github.com/mojzis/typer-agentic)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `72688bd3` Bump zorilla to 0.2.14 (#22) (Mojzis, 2027-01-02 12:11:29+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI: FAIL** (CI)
+
+
+**Open PRs (2):** [#23](https://github.com/mojzis/typer-agentic/pull/23), [#20](https://github.com/mojzis/typer-agentic/pull/20)
 
 
 
@@ -59,12 +81,148 @@ Python | ★0 | 0 issues
 **CI:** PASS
 
 
-**Open PRs (1):** [#17](https://github.com/mojzis/python-template/pull/17)
+**Open PRs (1):** [#19](https://github.com/mojzis/python-template/pull/19)
 
 
 
 
 **Orphan branches (1):** `claude/update-deps-clauding`
+
+
+---
+
+
+## [projects](https://github.com/mojzis/projects)
+
+Python | ★0 | 1 issues | [Pages](https://mojzis.github.io/projects/)
+
+
+**Last commit:** `aad849aa` Bump zorilla to 0.2.14 (#43) (Mojzis, 2027-01-02 12:10:52+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
+**Open PRs (1):** [#41](https://github.com/mojzis/projects/pull/41)
+
+
+
+**Open issues (1):**
+
+- [#44](https://github.com/mojzis/projects/issues/44) bump-tools.sh: local tests fail in repos whose tests need extras (0d)
+
+
+
+
+---
+
+
+## [clauding](https://github.com/mojzis/clauding)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/clauding/)
+
+
+**Last commit:** `9c0f934d` Bump zorilla to 0.2.14 (#9) (Mojzis, 2027-01-02 12:12:18+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [catpin](https://github.com/mojzis/catpin)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `9d8c697f` Bump zorilla to 0.2.14 (#7) (Mojzis, 2027-01-02 12:12:13+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [aesop](https://github.com/mojzis/aesop)
+
+CSS | ★0 | 0 issues | [Pages](https://mojzis.github.io/aesop/)
+
+
+**Last commit:** `6e35c6ae` Bump zorilla to 0.2.14 (#17) (Mojzis, 2027-01-02 12:12:04+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [trains-de](https://github.com/mojzis/trains-de)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/trains-de/)
+
+
+**Last commit:** `711af951` Bump zorilla to 0.2.14 (#9) (Mojzis, 2027-01-02 12:11:19+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [saints-calendar](https://github.com/mojzis/saints-calendar)
+
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/saints-calendar/)
+
+
+**Last commit:** `c9864163` Bump zorilla to 0.2.14 (#16) (Mojzis, 2027-01-02 12:11:10+00:00)
+
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [relnotes](https://github.com/mojzis/relnotes)
+
+Python | ★0 | 1 issues
+
+
+**Last commit:** `6d48d8ca` Bump zorilla to 0.2.14 (#4) (Mojzis, 2027-01-02 12:11:00+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+
+**Open issues (1):**
+
+- [#3](https://github.com/mojzis/relnotes/issues/3) body: notes of tags whose release failed are never published (16d)
+
+
 
 
 ---
@@ -101,26 +259,6 @@ Python | ★0 | 6 issues | [Pages](https://mojzis.github.io/orch/)
 ---
 
 
-## [projects](https://github.com/mojzis/projects)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
-
-
-**Last commit:** `aad849aa` Bump zorilla to 0.2.14 (#43) (Mojzis, 2027-01-02 12:10:52+00:00)
-
-
-
-**CI:** UNKNOWN
-
-
-**Open PRs (1):** [#41](https://github.com/mojzis/projects/pull/41)
-
-
-
-
----
-
-
 ## [podcast-template](https://github.com/mojzis/podcast-template)
 
 Python | ★0 | 0 issues
@@ -130,7 +268,7 @@ Python | ★0 | 0 issues
 
 
 
-**CI:** PASS
+**CI:** UNKNOWN
 
 
 
@@ -292,102 +430,6 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/comicforge/)
 
 
 **CI:** PASS
-
-
-
-
----
-
-
-## [typer-agentic](https://github.com/mojzis/typer-agentic)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `72688bd3` Bump zorilla to 0.2.14 (#22) (Mojzis, 2027-01-02 12:11:29+00:00)
-
-
-> ⚠️ **Untagged release:** main has 1 commit without a tag.
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#21](https://github.com/mojzis/typer-agentic/pull/21), [#20](https://github.com/mojzis/typer-agentic/pull/20)
-
-
-
-
----
-
-
-## [trains-de](https://github.com/mojzis/trains-de)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/trains-de/)
-
-
-**Last commit:** `711af951` Bump zorilla to 0.2.14 (#9) (Mojzis, 2027-01-02 12:11:19+00:00)
-
-
-
-**CI:** UNKNOWN
-
-
-
-
----
-
-
-## [clauding](https://github.com/mojzis/clauding)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/clauding/)
-
-
-**Last commit:** `2d9ef8d3` Bump zorilla to 0.2.9 (#8) (Mojzis, 2026-12-14 00:14:15+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#9](https://github.com/mojzis/clauding/pull/9)
-
-
-
-
----
-
-
-## [catpin](https://github.com/mojzis/catpin)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `63b93286` Bump zorilla to 0.2.9 (#6) (Mojzis, 2026-12-14 00:14:11+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#7](https://github.com/mojzis/catpin/pull/7)
-
-
-
-
----
-
-
-## [aesop](https://github.com/mojzis/aesop)
-
-CSS | ★0 | 0 issues | [Pages](https://mojzis.github.io/aesop/)
-
-
-**Last commit:** `6e35c6ae` Bump zorilla to 0.2.14 (#17) (Mojzis, 2027-01-02 12:12:04+00:00)
-
-
-
-**CI:** UNKNOWN
 
 
 
@@ -710,26 +752,6 @@ Rust | ★0 | 1 issues
 ---
 
 
-## [imgen](https://github.com/mojzis/imgen)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `30d45f28` Release v0.1.9 (mojzis, 2026-12-14 21:08:20+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#29](https://github.com/mojzis/imgen/pull/29), [#28](https://github.com/mojzis/imgen/pull/28)
-
-
-
-
----
-
-
 ## [talkshape](https://github.com/mojzis/talkshape)
 
 JavaScript | ★0 | 0 issues
@@ -748,26 +770,6 @@ JavaScript | ★0 | 0 issues
 
 
 **Orphan branches (1):** `wip/exe-vm-2026-11-15`
-
-
----
-
-
-## [braindump](https://github.com/mojzis/braindump)
-
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/braindump/)
-
-
-**Last commit:** `cecb5b90` Bump zorilla to 0.2.9 (#121) (Mojzis, 2026-12-14 00:16:25+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (10):** [#131](https://github.com/mojzis/braindump/pull/131), [#130](https://github.com/mojzis/braindump/pull/130), [#129](https://github.com/mojzis/braindump/pull/129), [#128](https://github.com/mojzis/braindump/pull/128), [#127](https://github.com/mojzis/braindump/pull/127), [#126](https://github.com/mojzis/braindump/pull/126), [#125](https://github.com/mojzis/braindump/pull/125), [#124](https://github.com/mojzis/braindump/pull/124), [#123](https://github.com/mojzis/braindump/pull/123), [#122](https://github.com/mojzis/braindump/pull/122)
-
-
 
 
 ---
