@@ -1,23 +1,283 @@
 # GitHub Project Monitor Report
 
-**Generated:** 2027-01-01 14:09:41 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 51 | **Open issues:** 20
+**Generated:** 2027-01-02 11:51:38 UTC | **Period:** Last 90 days | **Repos:** 38 | **Open PRs:** 51 | **Open issues:** 20
 
 ---
 
 
-## [planes](https://github.com/mojzis/planes)
+## [projects](https://github.com/mojzis/projects)
 
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
 
 
-**Last commit:** `429750ae` Steady rubber band launcher page: low rails, band ends below the track (#46) (Mojzis, 2027-01-01 13:47:57+00:00)
+**Last commit:** `ab9ae2c6` Add page listing all open and closed issues (#42) (Mojzis, 2027-01-02 11:49:37+00:00)
+
+
+
+**CI:** UNKNOWN
+
+
+**Open PRs (1):** [#41](https://github.com/mojzis/projects/pull/41)
+
+
+
+
+---
+
+
+## [introspect](https://github.com/mojzis/introspect)
+
+Python | ★4 | 2 issues | [Pages](https://mojzis.github.io/introspect/)
+
+
+**Last commit:** `d7d3752e` Configure orch: gate command and automatic PRs (#129) (Mojzis, 2027-01-02 10:57:40+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+**Open PRs (3):** [#124](https://github.com/mojzis/introspect/pull/124), [#85](https://github.com/mojzis/introspect/pull/85), [#48](https://github.com/mojzis/introspect/pull/48)
+
+
+
+**Open issues (2):**
+
+- [#128](https://github.com/mojzis/introspect/issues/128) Say that timestamps are naive UTC; casting to TIMESTAMPTZ silently shifts them (8d)
+- [#127](https://github.com/mojzis/introspect/issues/127) session_stats: add tool time per session with overlapping calls merged (8d)
+
+
+
+
+**Orphan branches (6):** `claude/bold-hamilton-il3ol5`, `claude/pypi-description-missing-9i4win`, `claude/terminal-ui-redesign`, `claude/tokenscape-v1`, `ideas` +1 more
+
+
+---
+
+
+## [ty-find](https://github.com/mojzis/ty-find)
+
+Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
+
+
+**Last commit:** `b038dc29` Configure orch: gate command and automatic PRs (#180) (Mojzis, 2027-01-02 10:57:35+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#179](https://github.com/mojzis/ty-find/pull/179), [#143](https://github.com/mojzis/ty-find/pull/143)
+
+
+
+**Open issues (3):**
+
+- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (26d)
+- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (198d)
+- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (198d)
+
+
+
+
+**Orphan branches (3):** `bumpver`, `claude/inspiring-planck-oq7q47`, `claude/inspiring-thompson-b63rfp`
+
+
+---
+
+
+## [aesop](https://github.com/mojzis/aesop)
+
+CSS | ★0 | 0 issues | [Pages](https://mojzis.github.io/aesop/)
+
+
+**Last commit:** `44d269fb` Configure orch: gate command and automatic PRs (#16) (Mojzis, 2027-01-02 10:57:29+00:00)
 
 
 
 **CI:** PASS
 
 
-**Open PRs (2):** [#32](https://github.com/mojzis/planes/pull/32), [#30](https://github.com/mojzis/planes/pull/30)
+
+
+---
+
+
+## [pycoati](https://github.com/mojzis/pycoati)
+
+Rust | ★1 | 1 issues | [Pages](https://mojzis.github.io/pycoati/)
+
+
+**Last commit:** `0013b138` Configure orch: gate command and automatic PRs (#64) (Mojzis, 2027-01-02 10:57:23+00:00)
+
+
+> ⚠️ **Untagged release:** main has 2 commits without a tag.
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#61](https://github.com/mojzis/pycoati/pull/61)
+
+
+
+**Open issues (1):**
+
+- [#63](https://github.com/mojzis/pycoati/issues/63) Guide: drop .pycoati-mutation.toml, report mutation results instead (4d)
+
+
+
+
+---
+
+
+## [madoqua](https://github.com/mojzis/madoqua)
+
+Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/madoqua/)
+
+
+**Last commit:** `72d77262` Configure orch: gate command and automatic PRs (#43) (Mojzis, 2027-01-02 10:57:17+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#42](https://github.com/mojzis/madoqua/pull/42)
+
+
+
+**Open issues (1):**
+
+- [#40](https://github.com/mojzis/madoqua/issues/40) Warn when a step nears its timeout_s, and hint at how to find the slow part (18d)
+
+
+
+
+---
+
+
+## [gerenuk](https://github.com/mojzis/gerenuk)
+
+Rust | ★0 | 0 issues | [Pages](https://mojzis.github.io/gerenuk/)
+
+
+**Last commit:** `8e6382de` Configure orch: gate command and automatic PRs (#57) (Mojzis, 2027-01-02 10:57:11+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#56](https://github.com/mojzis/gerenuk/pull/56)
+
+
+
+
+---
+
+
+## [lepisma](https://github.com/mojzis/lepisma)
+
+Python | ★0 | 0 issues
+
+
+**Last commit:** `a365d84f` Configure orch: gate command and automatic PRs (#22) (Mojzis, 2027-01-02 10:57:04+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+
+
+---
+
+
+## [zorilla](https://github.com/mojzis/zorilla)
+
+Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/zorilla/)
+
+
+**Last commit:** `39ec5558` Configure orch: gate command and automatic PRs (#82) (Mojzis, 2027-01-02 10:56:57+00:00)
+
+
+> ⚠️ **Untagged release:** main has 2 commits without a tag.
+
+
+**CI:** PASS
+
+
+**Open PRs (2):** [#78](https://github.com/mojzis/zorilla/pull/78), [#76](https://github.com/mojzis/zorilla/pull/76)
+
+
+
+**Open issues (1):**
+
+- [#81](https://github.com/mojzis/zorilla/issues/81) ZR003: recognise assertion helpers imported from test modules (1d)
+
+
+
+
+---
+
+
+## [dermestes](https://github.com/mojzis/dermestes)
+
+Rust | ★2 | 0 issues | [Pages](https://mojzis.github.io/dermestes/)
+
+
+**Last commit:** `1e41f6a0` Configure orch: gate command and automatic PRs (#30) (Mojzis, 2027-01-02 10:56:51+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#29](https://github.com/mojzis/dermestes/pull/29)
+
+
+
+
+**Orphan branches (1):** `claude/nifty-fermat-pg64gg`
+
+
+---
+
+
+## [biston](https://github.com/mojzis/biston)
+
+Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
+
+
+**Last commit:** `1f120c2a` Configure orch: gate command and automatic PRs (#72) (Mojzis, 2027-01-02 10:56:44+00:00)
+
+
+> ⚠️ **Untagged release:** main has 1 commit without a tag.
+
+
+**CI:** PASS
+
+
+**Open PRs (1):** [#71](https://github.com/mojzis/biston/pull/71)
+
+
+
+**Open issues (1):**
+
+- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (184d)
 
 
 
@@ -30,7 +290,7 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
 HTML | ★0 | 0 issues | [Pages](https://mojzis.github.io/ls/)
 
 
-**Last commit:** `b34bbdb3` camera: live view through the phone's camera (#2) (Mojzis, 2027-01-01 12:33:43+00:00)
+**Last commit:** `4e0cd65e` puzzle-maker: kids type words, get a word search or crossword to print (#6) (Mojzis, 2027-01-02 10:27:09+00:00)
 
 
 
@@ -62,79 +322,21 @@ Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/newsparser/)
 ---
 
 
-## [projects](https://github.com/mojzis/projects)
+## [planes](https://github.com/mojzis/planes)
 
-Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/projects/)
-
-
-**Last commit:** `d7b615ec` Bump zorilla to 0.2.9 (#40) (Mojzis, 2026-12-14 00:12:56+00:00)
+Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/planes/)
 
 
-
-**CI:** UNKNOWN
-
-
-**Open PRs (1):** [#41](https://github.com/mojzis/projects/pull/41)
-
-
-
-
----
-
-
-## [zorilla](https://github.com/mojzis/zorilla)
-
-Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/zorilla/)
-
-
-**Last commit:** `7e602e14` ZR003: recognise assertions made through a same-file helper (#80) (Mojzis, 2026-12-31 13:29:57+00:00)
-
-
-> ⚠️ **Untagged release:** main has 1 commit without a tag.
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#78](https://github.com/mojzis/zorilla/pull/78), [#76](https://github.com/mojzis/zorilla/pull/76)
-
-
-
-**Open issues (1):**
-
-- [#81](https://github.com/mojzis/zorilla/issues/81) ZR003: recognise assertion helpers imported from test modules (0d)
-
-
-
-
----
-
-
-## [introspect](https://github.com/mojzis/introspect)
-
-Python | ★4 | 2 issues | [Pages](https://mojzis.github.io/introspect/)
-
-
-**Last commit:** `8e2e3dbc` Release v0.3.15 (mojzis, 2026-12-17 07:54:25+00:00)
+**Last commit:** `44ba7711` Launcher: why the band ends sit low, and tilt the track up with a book under the front (#47) (Mojzis, 2027-01-01 16:17:52+00:00)
 
 
 
 **CI:** PASS
 
 
-**Open PRs (3):** [#124](https://github.com/mojzis/introspect/pull/124), [#85](https://github.com/mojzis/introspect/pull/85), [#48](https://github.com/mojzis/introspect/pull/48)
+**Open PRs (2):** [#32](https://github.com/mojzis/planes/pull/32), [#30](https://github.com/mojzis/planes/pull/30)
 
 
-
-**Open issues (2):**
-
-- [#128](https://github.com/mojzis/introspect/issues/128) Say that timestamps are naive UTC; casting to TIMESTAMPTZ silently shifts them (7d)
-- [#127](https://github.com/mojzis/introspect/issues/127) session_stats: add tool time per session with overlapping calls merged (7d)
-
-
-
-
-**Orphan branches (6):** `claude/bold-hamilton-il3ol5`, `claude/pypi-description-missing-9i4win`, `claude/terminal-ui-redesign`, `claude/tokenscape-v1`, `ideas` +1 more
 
 
 ---
@@ -160,37 +362,6 @@ TypeScript | ★0 | 0 issues | [Pages](https://mojzis.github.io/brick-racer/)
 ---
 
 
-## [ty-find](https://github.com/mojzis/ty-find)
-
-Rust | ★4 | 3 issues | [Pages](https://mojzis.github.io/ty-find/)
-
-
-**Last commit:** `0a687a41` Release v0.5.7 (mojzis, 2026-12-12 09:59:22+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (2):** [#179](https://github.com/mojzis/ty-find/pull/179), [#143](https://github.com/mojzis/ty-find/pull/143)
-
-
-
-**Open issues (3):**
-
-- [#166](https://github.com/mojzis/ty-find/issues/166) Subclasses / overrides command (type hierarchy), without raising the ty floor (25d)
-- [#126](https://github.com/mojzis/ty-find/issues/126) `--format json|csv|paths` emits English prose on "not found" instead of valid empty output (197d)
-- [#125](https://github.com/mojzis/ty-find/issues/125) `tyf` exits 0 when no symbol is found — inconsistent with `grep` / Unix convention (197d)
-
-
-
-
-**Orphan branches (3):** `bumpver`, `claude/inspiring-planck-oq7q47`, `claude/inspiring-thompson-b63rfp`
-
-
----
-
-
 ## [orch](https://github.com/mojzis/orch)
 
 Python | ★0 | 6 issues | [Pages](https://mojzis.github.io/orch/)
@@ -209,40 +380,12 @@ Python | ★0 | 6 issues | [Pages](https://mojzis.github.io/orch/)
 
 **Open issues (6):**
 
-- [#36](https://github.com/mojzis/orch/issues/36) QA holds up phases: repeated quiet-machine timings while other checkers load the machine (7d)
-- [#35](https://github.com/mojzis/orch/issues/35) Lead steps lose the prompt cache whenever the role changes (7d)
-- [#34](https://github.com/mojzis/orch/issues/34) Gate blames a session for a protected-file commit a human made while the phase waited for answers (7d)
+- [#36](https://github.com/mojzis/orch/issues/36) QA holds up phases: repeated quiet-machine timings while other checkers load the machine (8d)
+- [#35](https://github.com/mojzis/orch/issues/35) Lead steps lose the prompt cache whenever the role changes (8d)
+- [#34](https://github.com/mojzis/orch/issues/34) Gate blames a session for a protected-file commit a human made while the phase waited for answers (8d)
 - [#30](https://github.com/mojzis/orch/issues/30) Flaky CI: a run with parallel review and QA sometimes ends failed (9d)
-- [#28](https://github.com/mojzis/orch/issues/28) needs-replan after plan review can't be resumed: orch run replays the cached review (9d)
-- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (43d)
-
-
-
-
----
-
-
-## [pycoati](https://github.com/mojzis/pycoati)
-
-Rust | ★1 | 1 issues | [Pages](https://mojzis.github.io/pycoati/)
-
-
-**Last commit:** `fa92ec53` Per-fixture setup time (--fixture-timing) (#62) (Mojzis, 2026-12-23 12:39:52+00:00)
-
-
-> ⚠️ **Untagged release:** main has 1 commit without a tag.
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#61](https://github.com/mojzis/pycoati/pull/61)
-
-
-
-**Open issues (1):**
-
-- [#63](https://github.com/mojzis/pycoati/issues/63) Guide: drop .pycoati-mutation.toml, report mutation results instead (3d)
+- [#28](https://github.com/mojzis/orch/issues/28) needs-replan after plan review can't be resumed: orch run replays the cached review (10d)
+- [#9](https://github.com/mojzis/orch/issues/9) QA checks assume bash; break when the session shell is zsh (44d)
 
 
 
@@ -288,9 +431,9 @@ Python | ★0 | 3 issues
 
 **Open issues (3):**
 
-- [#17](https://github.com/mojzis/deedum/issues/17) layout: overflow reported for content inside a scrolling ancestor (7d)
-- [#15](https://github.com/mojzis/deedum/issues/15) poe fix reformats Python quoted in docs/research/*.md (15d)
-- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (18d)
+- [#17](https://github.com/mojzis/deedum/issues/17) layout: overflow reported for content inside a scrolling ancestor (8d)
+- [#15](https://github.com/mojzis/deedum/issues/15) poe fix reformats Python quoted in docs/research/*.md (16d)
+- [#7](https://github.com/mojzis/deedum/issues/7) favicons: apple-touch-icon.png keeps transparency, iOS shows it on black (19d)
 
 
 
@@ -375,7 +518,7 @@ Rust | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (20d)
+- [#9](https://github.com/mojzis/rust-template/issues/9) Crate pin-project-lite 0.2.17 is yanked (21d)
 
 
 
@@ -396,75 +539,6 @@ Python | ★0 | 0 issues
 
 
 **Open PRs (2):** [#29](https://github.com/mojzis/imgen/pull/29), [#28](https://github.com/mojzis/imgen/pull/28)
-
-
-
-
----
-
-
-## [dermestes](https://github.com/mojzis/dermestes)
-
-Rust | ★2 | 0 issues | [Pages](https://mojzis.github.io/dermestes/)
-
-
-**Last commit:** `99f99e05` Release v0.1.7 (mojzis, 2026-12-12 09:59:43+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#29](https://github.com/mojzis/dermestes/pull/29)
-
-
-
-
-**Orphan branches (1):** `claude/nifty-fermat-pg64gg`
-
-
----
-
-
-## [gerenuk](https://github.com/mojzis/gerenuk)
-
-Rust | ★0 | 0 issues | [Pages](https://mojzis.github.io/gerenuk/)
-
-
-**Last commit:** `9a569cf5` Release v0.5.14 (Test, 2026-12-16 15:10:47+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#56](https://github.com/mojzis/gerenuk/pull/56)
-
-
-
-
----
-
-
-## [biston](https://github.com/mojzis/biston)
-
-Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/biston/)
-
-
-**Last commit:** `f45636b0` Release v0.7.10 (mojzis, 2026-12-12 15:02:01+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#71](https://github.com/mojzis/biston/pull/71)
-
-
-
-**Open issues (1):**
-
-- [#26](https://github.com/mojzis/biston/issues/26) Inline suppression must be on a standalone line (184d)
 
 
 
@@ -495,55 +569,12 @@ Python | ★0 | 0 issues
 ---
 
 
-## [madoqua](https://github.com/mojzis/madoqua)
-
-Rust | ★0 | 1 issues | [Pages](https://mojzis.github.io/madoqua/)
-
-
-**Last commit:** `3e866f51` Release v0.2.15 (mojzis, 2026-12-14 21:08:13+00:00)
-
-
-
-**CI:** PASS
-
-
-**Open PRs (1):** [#42](https://github.com/mojzis/madoqua/pull/42)
-
-
-
-**Open issues (1):**
-
-- [#40](https://github.com/mojzis/madoqua/issues/40) Warn when a step nears its timeout_s, and hint at how to find the slow part (17d)
-
-
-
-
----
-
-
 ## [comicforge](https://github.com/mojzis/comicforge)
 
 Python | ★0 | 0 issues | [Pages](https://mojzis.github.io/comicforge/)
 
 
 **Last commit:** `5be3ed5b` Release v0.2.13 (mojzis, 2026-12-14 21:08:50+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [lepisma](https://github.com/mojzis/lepisma)
-
-Python | ★0 | 0 issues
-
-
-**Last commit:** `5f2c2380` Release v0.1.10 (mojzis, 2026-12-14 21:08:42+00:00)
 
 
 
@@ -570,7 +601,7 @@ Python | ★0 | 1 issues
 
 **Open issues (1):**
 
-- [#3](https://github.com/mojzis/relnotes/issues/3) body: notes of tags whose release failed are never published (15d)
+- [#3](https://github.com/mojzis/relnotes/issues/3) body: notes of tags whose release failed are never published (16d)
 
 
 
@@ -644,23 +675,6 @@ Python | ★0 | 0 issues
 
 
 **Last commit:** `63b93286` Bump zorilla to 0.2.9 (#6) (Mojzis, 2026-12-14 00:14:11+00:00)
-
-
-
-**CI:** PASS
-
-
-
-
----
-
-
-## [aesop](https://github.com/mojzis/aesop)
-
-CSS | ★0 | 0 issues | [Pages](https://mojzis.github.io/aesop/)
-
-
-**Last commit:** `7a86c4e0` Bump zorilla to 0.2.9 (#15) (Mojzis, 2026-12-14 00:14:06+00:00)
 
 
 
