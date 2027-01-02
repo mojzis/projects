@@ -2,8 +2,8 @@
 # Roll new releases of our own tools out to every repo that depends on them.
 #
 # "Our own tools" = the PyPI packages listed in <owner>/aesop content/tools.yaml
-# (the agentic-python showcase). For each of the owner's repos whose
-# pyproject.toml lists one of them and is behind the latest PyPI release:
+# (the agentic-python showcase), plus extra-tools.txt here. For each of the owner's
+# repos whose pyproject.toml lists one of them and is behind the latest PyPI release:
 #
 #   1. clone into a throwaway temp dir, branch tool-bump/<tool>-<version>
 #   2. bump exactly the stale tools: rewrite a ">=X" floor in pyproject.toml to
@@ -115,10 +115,13 @@ has_dep() { grep -qP "^\s*\"$1(\[[^\]]*\])?\s*([<>=~!;,][^\"]*)?\",?\s*(#.*)?$";
 mapfile -t tools < <(raw "$owner/aesop" content/tools.yaml \
   | grep -oP 'pypi\.org/project/\K[^/\s"]+' | sort -u)
 [[ ${#tools[@]} -gt 0 ]] || { echo "no tools found in $owner/aesop content/tools.yaml" >&2; exit 1; }
+# Ours too, but not on the aesop page.
+[[ -f "$root/extra-tools.txt" ]] \
+  && mapfile -t -O "${#tools[@]}" tools < <(grep -Ev '^\s*(#|$)' "$root/extra-tools.txt")
 if [[ ${#only_tools[@]} -gt 0 ]]; then
   for t in "${only_tools[@]}"; do
     printf '%s\n' "${tools[@]}" | grep -qxF "$t" \
-      || { echo "not an aesop tool: $t (known: ${tools[*]})" >&2; exit 2; }
+      || { echo "not one of our tools: $t (known: ${tools[*]})" >&2; exit 2; }
   done
   tools=("${only_tools[@]}")
 fi
